@@ -9,66 +9,50 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 jobs:
   validate:
+    name: Validate
     if: github.event_name != 'schedule' && github.event_name != 'workflow_dispatch'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    concurrency:
+      group: holiday-data-validate-${{ github.ref }}
+      cancel-in-progress: true
     steps:
-      - uses: actions/checkout@v4
-      - uses: subosito/flutter-action@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          flutter-version: "3.29.2"
-          cache: true
-      - uses: astral-sh/setup-uv@v6
-      - name: Install FVM
-        run: dart pub global activate fvm
-      - name: Install Flutter dependencies
-        run: fvm flutter pub get
-      - name: Install data tooling
-        run: |
-          uv venv .venv
-          uv pip install --python .venv/bin/python \
-            "basedpyright>=1.37,<2" \
-            "holidays>=0.102,<1" \
-            "pydantic>=2.12,<3" \
-            "pytest>=9,<10" \
-            "ruff>=0.14,<1" \
-            "typer>=0.21,<1"
-      - name: Validate generated data
-        run: uv run --no-project tool/sync_holidays.py --check
-      - name: Validate Python tooling
-        run: |
-          .venv/bin/ruff check tool
-          .venv/bin/ruff format --check tool
-          .venv/bin/basedpyright --pythonpath .venv/bin/python tool
-          .venv/bin/python -m pytest -q tool/tests
-      - name: Validate Dart package
-        run: |
-          fvm dart format --output=none --set-exit-if-changed \
-            lib/world_holidays.dart \
-            lib/src/models \
-            lib/src/world_holidays.dart \
-            test \
-            example
-          fvm flutter analyze --no-pub
-          fvm flutter test --no-pub
-          fvm flutter pub publish --dry-run
+          persist-credentials: false
+      - name: Validate package and holiday data
+        uses: ./.github/actions/validate
 
   synchronize:
+    name: Synchronize
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    concurrency:
+      group: holiday-data-synchronize
+      cancel-in-progress: false
+    # Only this job opens the update pull request, so only it may write.
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
-      - name: Generate rolling holiday horizon
-        run: |
-          uv run --no-project tool/sync_holidays.py \
-            --current-year "$(date -u +%Y)"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Pick the UTC year
+        id: year
+        run: echo "value=$(date -u +%Y)" >> "$GITHUB_OUTPUT"
+      # Generates in this checkout, then validates the same tree with the same
+      # explicit year. A failure stops the job before the pull request step.
+      - name: Generate and validate rolling holiday horizon
+        uses: ./.github/actions/validate
+        with:
+          current-year: ${{ steps.year.outputs.value }}
+          generate: "true"
       - name: Open reviewed data update
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           branch: automation/holiday-data
           delete-branch: true
@@ -76,6 +60,8 @@ jobs:
           title: "chore: 공휴일 데이터 자동 동기화"
           body: |
             `python-holidays` 계산 결과와 프로젝트 보정 데이터를 병합했습니다.
+            이 브랜치는 생성 직후 같은 트리에서 `--current-year ${{ steps.year.outputs.value }}`로
+            전체 검증(`.github/actions/validate/check.sh`)을 통과했습니다.
             `data/curated-drift.json`에 신규 날짜가 있으면 공식 출처를 확인하고
             override로 승인한 뒤 병합해 주세요.
             병합 전에 국가별 임시·대체 공휴일과 설명을 검토해 주세요.

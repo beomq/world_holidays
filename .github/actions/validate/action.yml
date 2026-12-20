@@ -1,0 +1,135 @@
+name: Validate holiday package
+description: >-
+  Install the pinned Flutter (FVM, .fvmrc), Node, uv and Python tooling, optionally
+  regenerate the holiday data for an explicit year, then run check.sh on that same
+  working tree. Any failing check, or any change validation makes to that tree, fails the step.
+
+inputs:
+  current-year:
+    description: >-
+      Four-digit UTC year. When set, check.sh validates with --current-year.
+      Required when generate is "true".
+    required: false
+    default: ""
+  generate:
+    description: Regenerate the holiday data for current-year before validating ("true" or "false").
+    required: false
+    default: "false"
+
+runs:
+  using: composite
+  steps:
+    - name: Check inputs
+      shell: bash
+      env:
+        CURRENT_YEAR: ${{ inputs.current-year }}
+        GENERATE: ${{ inputs.generate }}
+      run: |
+        set -euo pipefail
+        if [[ -n "$CURRENT_YEAR" && ! "$CURRENT_YEAR" =~ ^[0-9]{4}$ ]]; then
+          echo "::error::current-year must be a four-digit year" >&2
+          exit 2
+        fi
+        case "$GENERATE" in
+          true) [[ -n "$CURRENT_YEAR" ]] || { echo "::error::generate needs current-year" >&2; exit 2; } ;;
+          false) ;;
+          *) echo "::error::generate must be true or false" >&2; exit 2 ;;
+        esac
+
+    - name: Set up Flutter from .fvmrc
+      uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+      with:
+        flutter-version-file: .fvmrc
+        cache: true
+
+    - name: Cache FVM SDKs
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ~/fvm/versions
+        key: fvm-${{ runner.os }}-${{ hashFiles('.fvmrc') }}
+
+    - name: Install FVM and the pinned Flutter SDK
+      shell: bash
+      run: |
+        set -euo pipefail
+        dart pub global activate fvm 4.3.2
+        pub_bin="${PUB_CACHE:-$HOME/.pub-cache}/bin"
+        echo "$pub_bin" >> "$GITHUB_PATH"
+        version="$(jq -r .flutter .fvmrc)"
+        [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::bad .fvmrc flutter: $version" >&2; exit 1; }
+        # Install by explicit version: a bare `fvm install` links the project and
+        # rewrites .gitignore, which would leak into the automated pull request.
+        "$pub_bin/fvm" install "$version" --skip-pub-get
+        "$pub_bin/fvm" flutter --version
+
+    - name: Set up Node
+      uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: "26"
+
+    - name: Set up uv
+      uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      with:
+        version: "0.14.0"
+        python-version: "3.12"
+        enable-cache: true
+        cache-dependency-glob: tool/sync_holidays.py
+
+    # The venv lives outside the checkout so it can never enter the package.
+    - name: Install Python tooling
+      id: tooling
+      shell: bash
+      run: |
+        set -euo pipefail
+        venv="$RUNNER_TEMP/holiday-tooling"
+        uv venv --python 3.12 "$venv"
+        # Assigned first so a check.sh failure stops this step (set -e).
+        deps="$(PYTHON="$venv/bin/python" bash "$GITHUB_ACTION_PATH/check.sh" --print-generator-deps)"
+        mapfile -t generator_deps <<<"$deps"
+        uv pip install --python "$venv/bin/python" \
+          "${generator_deps[@]}" \
+          "basedpyright==1.40.2" \
+          "pytest==9.2.0" \
+          "ruff==0.17.8"
+        echo "python=$venv/bin/python" >> "$GITHUB_OUTPUT"
+
+    - name: Generate holiday data
+      if: inputs.generate == 'true'
+      shell: bash
+      env:
+        CURRENT_YEAR: ${{ inputs.current-year }}
+        PYTHONDONTWRITEBYTECODE: "1"
+      run: |
+        set -euo pipefail
+        log="$(mktemp "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/holiday-generate.XXXXXX")"
+        trap 'rm -f -- "$log"' EXIT
+        status=0
+        uv run --no-project tool/sync_holidays.py --current-year "$CURRENT_YEAR" 2>"$log" || status=$?
+        cat "$log" >&2
+        if ((status != 0)) && [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
+          # Include only generator diagnostics, omitting uv logs and Pydantic input dumps.
+          awk -v status="$status" '
+            BEGIN { printf "## Holiday data generation failed (exit %d)\n\n", status }
+            /^invalid input:/ { diagnostic = 1 }
+            diagnostic && (/^invalid input:/ || /^countries\.[A-Z][A-Z]$/ || /^  .* \[type=/) {
+              sub(/ \[type=.*/, "")
+              gsub(/[[:cntrl:]]/, " ")
+              print "    " substr($0, 1, 1000)
+              if (++lines == 20) exit
+            }
+            END { if (!lines) print "See the generation step log for details." }
+          ' "$log" >>"$GITHUB_STEP_SUMMARY" || echo "Could not write the generation failure summary" >&2
+        fi
+        exit "$status"
+
+    # check.sh also fails if validation changed any candidate file or the index.
+    - name: Validate this working tree
+      shell: bash
+      env:
+        PYTHON: ${{ steps.tooling.outputs.python }}
+        CURRENT_YEAR: ${{ inputs.current-year }}
+      run: |
+        set -euo pipefail
+        args=()
+        [[ -z "$CURRENT_YEAR" ]] || args=(--current-year "$CURRENT_YEAR")
+        bash "$GITHUB_ACTION_PATH/check.sh" "${args[@]}"
