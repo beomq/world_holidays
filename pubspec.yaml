@@ -1,6 +1,6 @@
 name: world_holidays
 description: Generated multi-country holiday information with offline-first lookup and optional hosted updates.
-version: 2.1.2
+version: 2.2.0
 homepage: https://beomq.github.io/world_holidays/
 repository: https://github.com/beomq/world_holidays
 issue_tracker: https://github.com/beomq/world_holidays/issues
@@ -25,4 +25,6 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^5.0.0
+  flutter_lints: ">=5.0.0 <7.0.0"
+  # Only for tests that inject a failing preferences store.
+  shared_preferences_platform_interface: ^2.4.1

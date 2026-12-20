@@ -82,8 +82,10 @@ class Holiday {
   String get dateString => date.toIso8601String().split('T')[0];
 
   /// Get description in specified language
+  ///
+  /// Returns null when there is no description or the map is empty.
   String? getDescription(String language) {
-    if (description == null) return null;
+    if (description == null || description!.isEmpty) return null;
     return description![language] ??
         description!['en'] ??
         description!.values.first;

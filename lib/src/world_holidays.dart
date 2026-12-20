@@ -5,6 +5,7 @@ import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'generated/holiday_data.g.dart';
+import 'holiday_cache.dart';
 import 'models/holiday.dart';
 import 'models/update_outcome.dart';
 
@@ -16,8 +17,16 @@ class WorldHolidays {
   /// Cache key prefix for SharedPreferences.
   static const String _cachePrefix = 'world_holidays_';
 
-  /// Cache duration: seven days.
-  static const int _cacheExpiryMs = 7 * 24 * 60 * 60 * 1000;
+  /// Maximum concurrent requests in one [updateAllHolidays] call.
+  static const int _maxConcurrentUpdates = 4;
+
+  /// Parsed cache records per country, shared by every instance in this
+  /// isolate. Each entry is reused only while SharedPreferences still holds
+  /// the exact text it was parsed from.
+  static final Map<String, HolidayCacheEntry> _parsedCache = {};
+
+  /// Immutable views of the bundled data.
+  static final Map<String, List<Holiday>> _bundledViews = {};
 
   final http.Client _httpClient;
   final bool _ownsHttpClient;
@@ -41,19 +50,17 @@ class WorldHolidays {
   ///
   /// Returns cached data if available, otherwise returns local fallback data
   Future<List<Holiday>> getHolidays(String countryCode, {int? year}) async {
-    try {
-      // Try to get cached data first
-      final cachedHolidays = await _getCachedHolidays(countryCode);
-      if (cachedHolidays.isNotEmpty) {
-        return _filterByYear(cachedHolidays, year);
-      }
-    } catch (e) {
-      debugPrint('Failed to get cached holidays: $e');
+    final code = countryCode.toUpperCase();
+    if (!bundledHolidayData.containsKey(code)) return const [];
+
+    // Try to get cached data first
+    final cachedHolidays = await _getCachedHolidays(code);
+    if (cachedHolidays.isNotEmpty) {
+      return _filterByYear(cachedHolidays, year);
     }
 
-    // Fallback to local data
-    final localHolidays = _getLocalHolidays(countryCode);
-    return _filterByYear(localHolidays, year);
+    // Fallback to local data, built only on a cache miss
+    return _filterByYear(_getLocalHolidays(code), year);
   }
 
   /// Update holiday data from online source
@@ -72,13 +79,12 @@ class WorldHolidays {
   /// Updates one country and reports its actual source.
   Future<CountryUpdateOutcome> updateCountryHolidays(String countryCode) async {
     final normalizedCode = countryCode.toUpperCase();
-    final bundled = _filterByYear(_getLocalHolidays(normalizedCode), null);
 
     if (!bundledHolidayData.containsKey(normalizedCode)) {
       return CountryUpdateOutcome(
         countryCode: normalizedCode,
         source: HolidayDataSource.bundled,
-        holidays: bundled,
+        holidays: const [],
         error: 'Unsupported country code: $normalizedCode',
       );
     }
@@ -95,19 +101,33 @@ class WorldHolidays {
       return CountryUpdateOutcome(
         countryCode: normalizedCode,
         source: HolidayDataSource.bundled,
-        holidays: bundled,
+        holidays: _getLocalHolidays(normalizedCode),
         error: error.toString(),
       );
     }
   }
 
   /// Attempts every supported country and reports partial failures.
+  ///
+  /// Up to four requests run at once. Requests start in supported-country
+  /// order and results keep that order regardless of completion order.
   Future<BulkUpdateOutcome> updateAllHolidays() async {
-    final results = <CountryUpdateOutcome>[];
-    for (final countryCode in getSupportedCountries()) {
-      results.add(await updateCountryHolidays(countryCode));
+    final countries = getSupportedCountries();
+    final results = List<CountryUpdateOutcome?>.filled(countries.length, null);
+    var nextIndex = 0;
+
+    Future<void> worker() async {
+      while (nextIndex < countries.length) {
+        final index = nextIndex++;
+        results[index] = await updateCountryHolidays(countries[index]);
+      }
     }
-    return BulkUpdateOutcome(results);
+
+    final workerCount = countries.length < _maxConcurrentUpdates
+        ? countries.length
+        : _maxConcurrentUpdates;
+    await Future.wait([for (var i = 0; i < workerCount; i++) worker()]);
+    return BulkUpdateOutcome(results.cast<CountryUpdateOutcome>());
   }
 
   /// Cache-aware asynchronous holiday check.
@@ -127,12 +147,7 @@ class WorldHolidays {
     DateTime? from,
   }) async {
     final referenceDate = from ?? DateTime.now();
-    final holidays = await getHolidays(countryCode);
-    final upcoming = holidays
-        .where((holiday) => holiday.date.isAfter(referenceDate))
-        .toList()
-      ..sort((a, b) => a.date.compareTo(b.date));
-    return upcoming.isEmpty ? null : upcoming.first;
+    return earliestHolidayAfter(await getHolidays(countryCode), referenceDate);
   }
 
   /// Cache-aware inclusive date-range query.
@@ -175,14 +190,7 @@ class WorldHolidays {
   /// [from] - Optional reference date (defaults to now)
   Holiday? getNextHoliday(String countryCode, {DateTime? from}) {
     final referenceDate = from ?? DateTime.now();
-    final holidays = _getLocalHolidays(countryCode);
-
-    final upcomingHolidays = holidays
-        .where((holiday) => holiday.date.isAfter(referenceDate))
-        .toList()
-      ..sort((a, b) => a.date.compareTo(b.date));
-
-    return upcomingHolidays.isNotEmpty ? upcomingHolidays.first : null;
+    return earliestHolidayAfter(_getLocalHolidays(countryCode), referenceDate);
   }
 
   /// Get list of supported country codes
@@ -199,83 +207,91 @@ class WorldHolidays {
   Future<List<Holiday>> _updateSingleCountry(String countryCode) async {
     final url = '$_baseUrl/holidays/${countryCode.toLowerCase()}.json';
 
-    final response = await _httpClient.get(Uri.parse(url), headers: {
-      'Content-Type': 'application/json'
+    // A plain GET: no Content-Type, so browsers send no CORS preflight.
+    final response = await _httpClient.get(Uri.parse(url), headers: const {
+      'Accept': 'application/json',
     }).timeout(const Duration(seconds: 10));
 
-    if (response.statusCode == 200) {
-      final data = json.decode(response.body) as Map<String, dynamic>;
-      final holidaysList = data['holidays'] as List<dynamic>;
-
-      final holidays = holidaysList
-          .map((json) => Holiday.fromJson(json as Map<String, dynamic>))
-          .toList(growable: false);
-
-      // Cache the updated data
-      await _cacheHolidays(countryCode, holidays);
-
-      return List.unmodifiable(holidays);
-    } else {
+    if (response.statusCode != 200) {
       throw Exception(
         'Failed to update holidays for $countryCode: ${response.statusCode}',
       );
     }
+
+    // Validate everything before touching the cache.
+    final holidays = parseHolidayPayload(
+      json.decode(utf8.decode(response.bodyBytes)),
+      expectedCountry: countryCode,
+    );
+    await _cacheHolidays(countryCode, holidays);
+    return holidays;
   }
 
-  /// Get local hardcoded holiday data
+  /// Immutable bundled holidays, or an empty list for unsupported codes.
   List<Holiday> _getLocalHolidays(String countryCode) {
-    return bundledHolidayData[countryCode.toUpperCase()] ?? const [];
+    final code = countryCode.toUpperCase();
+    final bundled = bundledHolidayData[code];
+    if (bundled == null) return const [];
+    return _bundledViews.putIfAbsent(code, () => List.unmodifiable(bundled));
   }
 
-  /// Filter holidays by year
+  /// Filter already immutable holidays by year
   List<Holiday> _filterByYear(List<Holiday> holidays, int? year) {
-    if (year == null) return List.unmodifiable(holidays);
+    if (year == null) return holidays;
     return List.unmodifiable(holidays.where((holiday) => holiday.year == year));
   }
+
+  static String _cacheKey(String countryCode) =>
+      '$_cachePrefix${countryCode.toLowerCase()}';
 
   /// Cache holidays to local storage
   Future<void> _cacheHolidays(
     String countryCode,
     List<Holiday> holidays,
   ) async {
+    final cacheKey = _cacheKey(countryCode);
     try {
       final prefs = await SharedPreferences.getInstance();
-      final cacheKey = '$_cachePrefix${countryCode.toLowerCase()}';
-      final cacheData = {
+      final savedAt = DateTime.now().millisecondsSinceEpoch;
+      final raw = json.encode({
         'holidays': holidays.map((h) => h.toJson()).toList(),
-        'timestamp': DateTime.now().millisecondsSinceEpoch,
-      };
+        'timestamp': savedAt,
+      });
 
-      await prefs.setString(cacheKey, json.encode(cacheData));
+      if (await prefs.setString(cacheKey, raw)) {
+        _parsedCache[cacheKey] =
+            HolidayCacheEntry.written(raw, savedAt, holidays);
+      } else {
+        // Not persisted: later reads decode whatever SharedPreferences holds.
+        _parsedCache.remove(cacheKey);
+        debugPrint('Failed to cache holidays: write for $cacheKey not saved');
+      }
     } catch (e) {
+      _parsedCache.remove(cacheKey);
       debugPrint('Failed to cache holidays: $e');
     }
   }
 
-  /// Get cached holidays from local storage
+  /// Get cached holidays from local storage, decoding only changed records.
   Future<List<Holiday>> _getCachedHolidays(String countryCode) async {
+    final cacheKey = _cacheKey(countryCode);
     try {
       final prefs = await SharedPreferences.getInstance();
-      final cacheKey = '$_cachePrefix${countryCode.toLowerCase()}';
-      final cachedString = prefs.getString(cacheKey);
-
-      if (cachedString == null) return [];
-
-      final cacheData = json.decode(cachedString) as Map<String, dynamic>;
-      final timestamp = cacheData['timestamp'] as int;
-
-      // Check if cache is expired
-      if (DateTime.now().millisecondsSinceEpoch - timestamp > _cacheExpiryMs) {
-        return [];
+      final raw = prefs.getString(cacheKey);
+      if (raw == null) {
+        _parsedCache.remove(cacheKey);
+        return const [];
       }
 
-      final holidaysList = cacheData['holidays'] as List<dynamic>;
-      return holidaysList
-          .map((json) => Holiday.fromJson(json as Map<String, dynamic>))
-          .toList(growable: false);
+      var entry = _parsedCache[cacheKey];
+      if (entry == null || entry.raw != raw) {
+        entry = HolidayCacheEntry.decode(raw);
+        _parsedCache[cacheKey] = entry;
+      }
+      return entry.holidaysAt(DateTime.now().millisecondsSinceEpoch);
     } catch (e) {
       debugPrint('Failed to get cached holidays: $e');
-      return [];
+      return const [];
     }
   }
 
@@ -285,7 +301,8 @@ class WorldHolidays {
       final prefs = await SharedPreferences.getInstance();
       final keys = prefs.getKeys().where((key) => key.startsWith(_cachePrefix));
 
-      for (final key in keys) {
+      for (final key in keys.toList()) {
+        _parsedCache.remove(key);
         await prefs.remove(key);
       }
     } catch (e) {

@@ -1,0 +1,27 @@
+name: world_holidays_example
+description: Flutter demo app for the world_holidays package.
+publish_to: none
+version: 1.0.0
+
+# The example uses the standalone material_ui package, which requires a newer
+# Flutter than the world_holidays package itself (see ../pubspec.yaml).
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  world_holidays:
+    path: ..
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  shared_preferences: ^2.5.0
+  shared_preferences_platform_interface: ^2.4.1
+
+flutter:
+  uses-material-design: true
