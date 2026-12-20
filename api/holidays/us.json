@@ -1,7 +1,7 @@
 {
   "country": "US",
   "countryName": "United States",
-  "lastUpdated": "2026-08-21T00:00:00.000Z",
+  "lastUpdated": "2026-12-20T00:00:00.000Z",
   "supportedYears": [
     2024,
     2025,
@@ -9,7 +9,7 @@
     2027,
     2028
   ],
-  "totalHolidays": 62,
+  "totalHolidays": 61,
   "holidays": [
     {
       "name": "New Year's Day",
@@ -102,15 +102,6 @@
       }
     },
     {
-      "name": "Christmas Eve",
-      "date": "2024-12-24",
-      "type": "OBSERVANCE",
-      "description": {
-        "en": "Christmas Eve",
-        "ko": "크리스마스 이브"
-      }
-    },
-    {
       "name": "Christmas Day",
       "date": "2024-12-25",
       "type": "NATIONAL",
@@ -129,21 +120,12 @@
       }
     },
     {
-      "name": "National Day of Mourning for Jimmy Carter",
-      "date": "2025-01-09",
-      "type": "NATIONAL",
-      "description": {
-        "en": "National Day of Mourning for Jimmy Carter",
-        "ko": "지미 카터 추모일"
-      }
-    },
-    {
-      "name": "Martin Luther King Jr. Day / Inauguration Day",
+      "name": "Martin Luther King Jr. Day",
       "date": "2025-01-20",
       "type": "NATIONAL",
       "description": {
-        "en": "Martin Luther King Jr. Day / Inauguration Day (DC, MD*, VA*)",
-        "ko": "마틴 루터 킹 주니어 기념일 / 대통령 취임식"
+        "en": "Martin Luther King Jr. Day",
+        "ko": "마틴 루터 킹 주니어 기념일"
       }
     },
     {
@@ -282,6 +264,15 @@
       }
     },
     {
+      "name": "Independence Day",
+      "date": "2026-07-04",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Independence Day",
+        "ko": "독립기념일"
+      }
+    },
+    {
       "name": "Labor Day",
       "date": "2026-09-07",
       "type": "NATIONAL",
@@ -332,7 +323,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day",
-        "ko": "New Year's Day"
+        "ko": "신정"
       }
     },
     {
@@ -341,7 +332,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Martin Luther King Jr. Day",
-        "ko": "Martin Luther King Jr. Day"
+        "ko": "마틴 루터 킹 주니어 기념일"
       }
     },
     {
@@ -350,7 +341,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Washington's Birthday",
-        "ko": "Washington's Birthday"
+        "ko": "대통령의 날"
       }
     },
     {
@@ -359,7 +350,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Memorial Day",
-        "ko": "Memorial Day"
+        "ko": "현충일"
       }
     },
     {
@@ -368,7 +359,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Juneteenth National Independence Day (observed)",
-        "ko": "Juneteenth National Independence Day (observed)"
+        "ko": "준틴스 대체 휴일"
       }
     },
     {
@@ -377,7 +368,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Juneteenth National Independence Day",
-        "ko": "Juneteenth National Independence Day"
+        "ko": "준틴스"
       }
     },
     {
@@ -386,7 +377,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Independence Day",
-        "ko": "Independence Day"
+        "ko": "독립기념일"
       }
     },
     {
@@ -395,7 +386,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Independence Day (observed)",
-        "ko": "Independence Day (observed)"
+        "ko": "독립기념일 대체 휴일"
       }
     },
     {
@@ -404,7 +395,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Labor Day",
-        "ko": "Labor Day"
+        "ko": "노동절"
       }
     },
     {
@@ -413,7 +404,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Columbus Day",
-        "ko": "Columbus Day"
+        "ko": "콜럼버스의 날"
       }
     },
     {
@@ -422,7 +413,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Veterans Day",
-        "ko": "Veterans Day"
+        "ko": "재향군인의 날"
       }
     },
     {
@@ -431,7 +422,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Thanksgiving Day",
-        "ko": "Thanksgiving Day"
+        "ko": "추수감사절"
       }
     },
     {
@@ -440,7 +431,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Christmas Day (observed)",
-        "ko": "Christmas Day (observed)"
+        "ko": "크리스마스 대체 휴일"
       }
     },
     {
@@ -449,7 +440,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Christmas Day",
-        "ko": "Christmas Day"
+        "ko": "크리스마스"
       }
     },
     {
@@ -458,7 +449,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day (observed)",
-        "ko": "New Year's Day (observed)"
+        "ko": "신정 대체 휴일"
       }
     },
     {
@@ -467,7 +458,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day",
-        "ko": "New Year's Day"
+        "ko": "신정"
       }
     },
     {
@@ -476,7 +467,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Martin Luther King Jr. Day",
-        "ko": "Martin Luther King Jr. Day"
+        "ko": "마틴 루터 킹 주니어 기념일"
       }
     },
     {
@@ -485,7 +476,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Washington's Birthday",
-        "ko": "Washington's Birthday"
+        "ko": "대통령의 날"
       }
     },
     {
@@ -494,7 +485,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Memorial Day",
-        "ko": "Memorial Day"
+        "ko": "현충일"
       }
     },
     {
@@ -503,7 +494,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Juneteenth National Independence Day",
-        "ko": "Juneteenth National Independence Day"
+        "ko": "준틴스"
       }
     },
     {
@@ -512,7 +503,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Independence Day",
-        "ko": "Independence Day"
+        "ko": "독립기념일"
       }
     },
     {
@@ -521,7 +512,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Labor Day",
-        "ko": "Labor Day"
+        "ko": "노동절"
       }
     },
     {
@@ -530,7 +521,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Columbus Day",
-        "ko": "Columbus Day"
+        "ko": "콜럼버스의 날"
       }
     },
     {
@@ -539,7 +530,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Veterans Day (observed)",
-        "ko": "Veterans Day (observed)"
+        "ko": "재향군인의 날 대체 휴일"
       }
     },
     {
@@ -548,7 +539,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Veterans Day",
-        "ko": "Veterans Day"
+        "ko": "재향군인의 날"
       }
     },
     {
@@ -557,7 +548,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Thanksgiving Day",
-        "ko": "Thanksgiving Day"
+        "ko": "추수감사절"
       }
     },
     {
@@ -566,7 +557,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Christmas Day",
-        "ko": "Christmas Day"
+        "ko": "크리스마스"
       }
     }
   ]

@@ -1,0 +1,212 @@
+{
+  "country": "TH",
+  "years": {
+    "2024": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.soc.go.th/wp-content/uploads//2023/10/v_66_435.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Cabinet 24 Oct 2023 (นร 0505/ว 435): 2024 government holiday overview with substitutes (22 Jul is the Buddhist Lent substitute), 30 Dec special day, 2 Jan substitute moved into 2023; Royal Ploughing date left to the Royal Household; no Labour Day or Children's Day"
+        },
+        {
+          "url": "https://www.soc.go.th/wp-content/uploads//2024/02/%E0%B8%A7-81-1.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Cabinet 13 Feb 2024 (นร 0505/ว 81): Friday 12 Apr 2024 additional special government holiday"
+        },
+        {
+          "url": "https://ratchakitcha.soc.go.th/documents/29334.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Royal Gazette 141/16 ข (7 May 2024), Royal Household schedule 10/2567: ploughing ceremony Friday 10 May 2024 at Sanam Luang (the Royal Ploughing government holiday)"
+        },
+        {
+          "url": "https://www.bot.or.th/content/bot/en/financial-institutions-holiday/jcr:content/root/container/holidaycalendar.model.2024.json",
+          "verifiedOn": "2026-12-20",
+          "scope": "Bank of Thailand 2024 list: National Labour Day is a financial-institution holiday only (bank scope, negative evidence for the government list)"
+        }
+      ],
+      "dates": [
+        "2024-01-01",
+        "2024-02-24",
+        "2024-02-26",
+        "2024-04-06",
+        "2024-04-08",
+        {"start": "2024-04-12", "end": "2024-04-16"},
+        "2024-05-04",
+        "2024-05-06",
+        "2024-05-10",
+        "2024-05-22",
+        "2024-06-03",
+        {"start": "2024-07-20", "end": "2024-07-22"},
+        {"start": "2024-07-28", "end": "2024-07-29"},
+        "2024-08-12",
+        {"start": "2024-10-13", "end": "2024-10-14"},
+        "2024-10-23",
+        "2024-12-05",
+        "2024-12-10",
+        {"start": "2024-12-30", "end": "2024-12-31"}
+      ],
+      "excluded": [
+        {"date": "2024-01-02", "reason": "New Year's Eve 2023 substitute moved to 29 Dec 2023 (นร 0505/ว 435)"},
+        {"date": "2024-01-13", "reason": "National Children's Day: observance, not on the 2024 government holiday list"},
+        {"date": "2024-05-01", "reason": "National Labour Day: bank and private-sector holiday only, not on the 2024 government holiday list"}
+      ]
+    },
+    "2025": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.soc.go.th/wp-content/uploads//2024/11/2567-OPM-0505-%E0%B8%A7-497-1.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Cabinet 12 Nov 2024 (นร 0505/ว 497): 2025 government holiday overview (21 days plus substitutes) including special days 2 Jun and 11 Aug; no Labour Day or Children's Day"
+        }
+      ],
+      "dates": [
+        "2025-01-01",
+        "2025-02-12",
+        {"start": "2025-04-06", "end": "2025-04-07"},
+        {"start": "2025-04-13", "end": "2025-04-16"},
+        {"start": "2025-05-04", "end": "2025-05-05"},
+        "2025-05-09",
+        {"start": "2025-05-11", "end": "2025-05-12"},
+        {"start": "2025-06-02", "end": "2025-06-03"},
+        {"start": "2025-07-10", "end": "2025-07-11"},
+        "2025-07-28",
+        {"start": "2025-08-11", "end": "2025-08-12"},
+        "2025-10-13",
+        "2025-10-23",
+        "2025-12-05",
+        "2025-12-10",
+        "2025-12-31"
+      ],
+      "excluded": [
+        {"date": "2025-01-11", "reason": "National Children's Day: observance, not on the 2025 government holiday list"},
+        {"date": "2025-05-01", "reason": "National Labour Day: bank and private-sector holiday only, not on the 2025 government holiday list"}
+      ]
+    },
+    "2026": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.soc.go.th/?p=33672",
+          "verifiedOn": "2026-12-20",
+          "scope": "Cabinet Secretariat 2026 government holiday calendar (Calendar-2569, data as of 5 Jan 2026), based on the Prime Minister's Office announcement on annual government holidays and the Cabinet resolution of 12 Nov 2024 (2 Jan special day)"
+        },
+        {
+          "url": "https://www.soc.go.th/wp-content/uploads//2026/11/V1204-69.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Cabinet 10 Nov 2026 (นร 0505/ว 1204): Wednesday 16 Dec 2026 special government holiday for the Royal Cremation of Queen Sirikit, no area limit"
+        },
+        {
+          "url": "https://ratchakitcha.soc.go.th/documents/138491.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Royal Gazette 143 special 273 ง (16 Nov 2026), Bank of Thailand notice 61/2569 quoting the Cabinet resolution of 10 Nov 2026 that made 16 Dec 2026 a special government holiday"
+        },
+        {
+          "url": "https://www.soc.go.th/wp-content/uploads//2026/10/V945-69.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Cabinet circular นร 0505/ว 945 (index title): flood special holiday limited to Bangkok, Nonthaburi, Pathum Thani and Samut Prakan (regional, negative evidence)"
+        },
+        {
+          "url": "https://www.bot.or.th/content/bot/en/financial-institutions-holiday/jcr:content/root/container/holidaycalendar.model.2026.json",
+          "verifiedOn": "2026-12-20",
+          "scope": "Bank of Thailand 2026 list: 16 Oct 'Additional special holiday in Bangkok' (regional) and National Labour Day (bank scope)"
+        }
+      ],
+      "dates": [
+        {"start": "2026-01-01", "end": "2026-01-02"},
+        "2026-03-03",
+        "2026-04-06",
+        {"start": "2026-04-13", "end": "2026-04-15"},
+        "2026-05-04",
+        "2026-05-13",
+        {"start": "2026-05-31", "end": "2026-06-01"},
+        "2026-06-03",
+        {"start": "2026-07-28", "end": "2026-07-30"},
+        "2026-08-12",
+        "2026-10-13",
+        "2026-10-23",
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-10",
+        "2026-12-16",
+        "2026-12-31"
+      ],
+      "excluded": [
+        {"date": "2026-01-10", "reason": "National Children's Day: observance, not on the 2026 government holiday calendar"},
+        {"date": "2026-05-01", "reason": "National Labour Day: bank and private-sector holiday only, not on the 2026 government holiday calendar"},
+        {"date": "2026-10-16", "reason": "Flood special holiday for Bangkok and three nearby provinces only (นร 0505/ว 945): regional"}
+      ]
+    },
+    "2027": {
+      "status": "provisional",
+      "sources": [
+        {
+          "url": "https://www.bot.or.th/content/bot/en/financial-institutions-holiday/jcr:content/root/container/holidaycalendar.model.2027.json",
+          "verifiedOn": "2026-12-20",
+          "scope": "Bank of Thailand 2027 notice (bank scope). Used only to date the 2027 events that are on the standing government list: lunar days Makha Bucha 21 Feb, Visakha Bucha 20 May, Asarnha Bucha 18 Jul, and the fixed days. Its substitutes are bank decisions and are not asserted for the government list."
+        },
+        {
+          "url": "https://www.soc.go.th/?p=33672",
+          "verifiedOn": "2026-12-20",
+          "scope": "Standing annual government holiday list (Prime Minister's Office announcement cited on the Cabinet Secretariat calendar). No 2027 Cabinet overview was published by 2026-12-20: substitutes (22 Feb, 25 Oct, 6 Dec) and Buddhist Lent Day (19 Jul, day after Asarnha Bucha) follow the rule and are not asserted; the Asarnha Bucha substitute (20 Jul) is unconfirmed and left out; the Royal Ploughing day is set later by the Royal Household and is not in the output."
+        },
+        {
+          "url": "https://www.soc.go.th/wp-content/uploads//2026/08/P_416078_1.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Cabinet circular นร 0508/ว 579 (2026, index title): 12 August remains an annual government holiday (Queen Sirikit's birthday anniversary and Mother's Day)"
+        }
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-02-21",
+        "2027-04-06",
+        {"start": "2027-04-13", "end": "2027-04-15"},
+        "2027-05-04",
+        "2027-05-20",
+        "2027-06-03",
+        "2027-07-18",
+        "2027-07-28",
+        "2027-08-12",
+        "2027-10-13",
+        "2027-10-23",
+        "2027-12-05",
+        "2027-12-10",
+        "2027-12-31"
+      ],
+      "excluded": [
+        {"date": "2027-01-09", "reason": "National Children's Day: observance, never on the government holiday list (2024-2026 lists)"},
+        {"date": "2027-05-01", "reason": "National Labour Day: bank and private-sector holiday only, never on the government holiday list (2024-2026 lists)"},
+        {"date": "2027-05-03", "reason": "National Labour Day substitute: Bank of Thailand 2027 list only (bank scope)"}
+      ],
+      "differences": [
+        {
+          "direction": "baselineOnly",
+          "date": "2027-07-20",
+          "name": "Asarnha Bucha (in lieu)",
+          "reason": "Unconfirmed: in 2024 the Cabinet gave a single substitute for the Asarnha Bucha and Buddhist Lent weekend pair (นร 0505/ว 435), and the Bank of Thailand 2027 list has no 20 Jul substitute; wait for the 2027 Cabinet overview",
+          "sourceIndex": 0
+        }
+      ]
+    },
+    "2028": {
+      "status": "provisional",
+      "sources": [
+        {
+          "url": "https://www.soc.go.th/?p=33672",
+          "verifiedOn": "2026-12-20",
+          "scope": "Standing annual government holiday list (Prime Minister's Office announcement cited on the Cabinet Secretariat calendar). No 2028 Cabinet overview or Bank of Thailand 2028 list exists by 2026-12-20, so no 2028 date is asserted: lunar dates (10 Feb, 8 May, 6-7 Jul) are holidays 0.111 calculations, substitutes follow the rule, and the Royal Ploughing day is not yet set."
+        },
+        {
+          "url": "https://www.soc.go.th/wp-content/uploads//2026/08/P_416078_1.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Cabinet circular นร 0508/ว 579 (2026, index title): 12 August remains an annual government holiday"
+        }
+      ],
+      "excluded": [
+        {"date": "2028-01-08", "reason": "National Children's Day: observance, never on the government holiday list (2024-2026 lists)"},
+        {"date": "2028-05-01", "reason": "National Labour Day: bank and private-sector holiday only, never on the government holiday list (2024-2026 lists)"}
+      ]
+    }
+  }
+}

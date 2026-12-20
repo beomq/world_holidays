@@ -1,0 +1,414 @@
+{
+  "country": "VN",
+  "years": {
+    "2024": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/lich-nghi-tet-nguyen-dan-giap-thin-2024",
+          "verifiedOn": "2026-12-20",
+          "scope": "Provincial government portal report of the labour ministry notice: Tet 8/2 (29 Chạp) to 14/2 = 5 Tet days + 2 nghỉ bù days"
+        },
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/thong-bao-lich-nghi-le-quoc-khanh-29-nam-2024",
+          "verifiedOn": "2026-12-20",
+          "scope": "Provincial government portal: National Day 2024 for the state sector 31/8-3/9 = 2/9 + 3/9 and 2 weekly rest days; private employers choose 1/9 or 3/9"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-chien-thang-30-4-va-quoc-te-lao-dong-1-5-2024-119240412195459548.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal report of 1570/TB-BLĐTBXH: state-sector swap of Mon 29/4/2024 worked back on Sat 4/5/2024 (five-day break 27/4-1/5 for civil servants and public employees only)"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-gio-to-hung-vuong-30-4-1-5-quoc-khanh-2-9-nam-2026-119260222115822151.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal: Labour Code 2019 Art.112 list (1/1, 5 Tet days, 30/4, 1/5, 2 National Day days, Hung Kings 10/3 lunar); Art.111 nghỉ bù on the next working day when a holiday falls on the weekly rest day; 2026 Hung Kings Sun 26/4 with nghỉ bù Mon 27/4 (Công văn 3383/BNV-CVL); 2026 National Day 1/9 + 2/9, state-sector swap 31/8 worked back on Sat 22/8 (9441/TB-BNV)"
+        },
+        {
+          "url": "https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2024c.txt",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lunar cross-check: 三月初十 2024-04-18 (Hung Kings)"
+        }
+      ],
+      "dates": [
+        "2024-01-01",
+        {
+          "start": "2024-02-08",
+          "end": "2024-02-14"
+        },
+        "2024-04-18",
+        {
+          "start": "2024-04-30",
+          "end": "2024-05-01"
+        },
+        {
+          "start": "2024-09-02",
+          "end": "2024-09-03"
+        }
+      ],
+      "excluded": [
+        {
+          "date": "2024-04-29",
+          "reason": "state-sector-only swapped day (civil servants and public employees), not a nationwide holiday"
+        },
+        {
+          "date": "2024-05-04",
+          "reason": "Saturday make-up working day for the state-sector 29/4 swap"
+        },
+        {
+          "date": "2024-08-31",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2024-09-01",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        }
+      ]
+    },
+    "2025": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nguyen-dan-at-ty-2025-119241127052424956.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal report of 6150/TB-BLĐTBXH (3/12/2024): Tet 25/1-2/2 for the state sector (5 Tet days + 4 weekly rest days); 30/4-4/5 with the 2/5 swap worked back on Sat 26/4 for civil servants; National Day 30/8-2/9 (1/9 + 2/9)"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-gio-to-hung-vuong-30-4-1-5-quoc-khanh-2-9-nam-2026-119260222115822151.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal: Labour Code 2019 Art.112 list (1/1, 5 Tet days, 30/4, 1/5, 2 National Day days, Hung Kings 10/3 lunar); Art.111 nghỉ bù on the next working day when a holiday falls on the weekly rest day; 2026 Hung Kings Sun 26/4 with nghỉ bù Mon 27/4 (Công văn 3383/BNV-CVL); 2026 National Day 1/9 + 2/9, state-sector swap 31/8 worked back on Sat 22/8 (9441/TB-BNV)"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-quoc-khanh-2-9-va-ngay-van-hoa-viet-nam-24-11-2026-119260504103718299.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal: the resolution making 24/11 Vietnam Culture Day a paid day off takes effect 1/7/2026 (Resolution 28/2026/QH16 Art.2)"
+        },
+        {
+          "url": "https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lunar cross-check: 三月初十 2025-04-07 (Hung Kings)"
+        }
+      ],
+      "dates": [
+        "2025-01-01",
+        {
+          "start": "2025-01-27",
+          "end": "2025-01-31"
+        },
+        "2025-04-07",
+        {
+          "start": "2025-04-30",
+          "end": "2025-05-01"
+        },
+        {
+          "start": "2025-09-01",
+          "end": "2025-09-02"
+        }
+      ],
+      "excluded": [
+        {
+          "date": "2025-01-25",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2025-01-26",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2025-02-01",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2025-02-02",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2025-04-26",
+          "reason": "Saturday make-up working day for the civil-servant swap of 2/5 (Working Day for May 2)"
+        },
+        {
+          "date": "2025-05-02",
+          "reason": "state-sector-only swapped day (civil servants), not a nationwide holiday"
+        },
+        {
+          "date": "2025-08-30",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2025-08-31",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2025-11-24",
+          "reason": "Vietnam Culture Day is a paid day off only from 1/7/2026; not retroactive"
+        }
+      ]
+    },
+    "2026": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-gio-to-hung-vuong-30-4-1-5-quoc-khanh-2-9-nam-2026-119260222115822151.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal: Labour Code 2019 Art.112 list (1/1, 5 Tet days, 30/4, 1/5, 2 National Day days, Hung Kings 10/3 lunar); Art.111 nghỉ bù on the next working day when a holiday falls on the weekly rest day; 2026 Hung Kings Sun 26/4 with nghỉ bù Mon 27/4 (Công văn 3383/BNV-CVL); 2026 National Day 1/9 + 2/9, state-sector swap 31/8 worked back on Sat 22/8 (9441/TB-BNV)"
+        },
+        {
+          "url": "https://hatinh.gov.vn/vi/bai-viet/thong-bao-chi-tiet-lich-nghi-tet-nguyen-dan-nghi-quoc-khanh-nam-2026",
+          "verifiedOn": "2026-12-20",
+          "scope": "Provincial government portal report of the home affairs ministry notice: Tet Mon 16/2 (29 Chạp) to Fri 20/2 = 5 statutory days, 4 weekly rest days around them; National Day 1/9 + 2/9, swap 31/8 worked back 22/8"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-quoc-khanh-2-9-va-ngay-van-hoa-viet-nam-24-11-2026-119260504103718299.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal: Thông báo 9441/TB-BNV National Day 2026 (1/9 + 2/9 for the state sector; private employers 2/9 + 1/9 or 3/9); resolution on developing Vietnamese culture in force 1/7/2026 makes 24/11 a paid day off (Resolution 28/2026/QH16 Art.2)"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/cong-chuc-vien-chuc-nghi-tet-duong-lich-2026-lien-tuc-4-ngay-119251225092146478.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal: New Year 2026 swap of Fri 2/1 to Sat 10/1 for the state sector; private employers only encouraged"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/bo-sung-2-ngay-nghi-le-duoc-huong-nguyen-luong-119261121140345748.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal: law amending the Labour Code passed 21/11/2026, in force 1/3/2027, adds 27/7 (Ngày Tổ quốc tri ân - Ngày Thương binh, liệt sĩ) and 24/11 (Ngày Văn hóa Việt Nam) as paid holidays (Law 52/2026/QH16)"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/nq28phattrienvanhoa.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Official text of Resolution 28/2026/QH16 (National Assembly) Art.2: effective 2026-07-01, 24/11 Vietnam Culture Day is a paid public holiday from 2026; not retroactive to 2025"
+        },
+        {
+          "url": "https://moha.gov.vn/tin-tuc/bo-noi-vu-thong-bao-ve-viec-nghi-tet-am-lich-nghi----oid57695",
+          "verifiedOn": "2026-12-20",
+          "scope": "Ministry of Home Affairs notice for 2026: Tet 16/2-20/2 and National Day 1/9 + 2/9 are the statutory days; 31/8 off with 22/8 worked back is an exchange for civil servants and public employees only"
+        }
+      ],
+      "dates": [
+        "2026-01-01",
+        {
+          "start": "2026-02-16",
+          "end": "2026-02-20"
+        },
+        {
+          "start": "2026-04-26",
+          "end": "2026-04-27"
+        },
+        {
+          "start": "2026-04-30",
+          "end": "2026-05-01"
+        },
+        {
+          "start": "2026-09-01",
+          "end": "2026-09-02"
+        },
+        "2026-11-24"
+      ],
+      "excluded": [
+        {
+          "date": "2026-01-02",
+          "reason": "state-sector-only swapped day, private employers only encouraged; not a nationwide holiday"
+        },
+        {
+          "date": "2026-01-10",
+          "reason": "Saturday make-up working day for the state-sector 2/1 swap"
+        },
+        {
+          "date": "2026-02-14",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2026-02-15",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2026-02-21",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2026-02-22",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2026-04-25",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2026-07-27",
+          "reason": "27/7 is a paid holiday only from the law in force 1/3/2027; not retroactive"
+        },
+        {
+          "date": "2026-08-22",
+          "reason": "Saturday make-up working day for the state-sector 31/8 swap"
+        },
+        {
+          "date": "2026-08-29",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2026-08-30",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2026-08-31",
+          "reason": "state-sector-only swapped day; not a nationwide holiday"
+        }
+      ]
+    },
+    "2027": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal 2027 schedule: 1/1 (Fri); Tet 4/2-10/2 = 5 Tet days + 2 nghỉ bù; Hung Kings 16/4; 30/4-3/5 declared as one 4-day break (1/5 Sat with nghỉ bù 3/5); National Day 2/9 + 3/9; Culture Day 24/11"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/de-xuat-2-phuong-an-nghi-tet-nguyen-dan-2027-tet-dinh-mui-11926080513033257.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal report of Thông báo 11483/TB-BNV (9/10/2026): Tet 4/2 (28 Chạp) to 10/2 (mùng 5); National Day 2/9 + 3/9, 4/9-5/9 weekly rest"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/bo-sung-2-ngay-nghi-le-duoc-huong-nguyen-luong-119261121140345748.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal: law amending the Labour Code passed 21/11/2026, in force 1/3/2027, adds 27/7 (Ngày Tổ quốc tri ân - Ngày Thương binh, liệt sĩ) and 24/11 (Ngày Văn hóa Việt Nam) as paid holidays (Law 52/2026/QH16)"
+        },
+        {
+          "url": "https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lunar cross-check: 正月初一 2027-02-06, 三月初十 2027-04-16"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso52suadoibosungmotsodieucuablld_luat.signed.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Official signed text of Law 52/2026/QH16 amending the Labour Code: Art.1(8) adds 27/7 and 24/11 to Art.112(1) paid holidays; Art.6(1) effective 2027-03-01"
+        },
+        {
+          "url": "https://laichau.gov.vn/tin-tuc-su-kien/chuyen-de/tin-trong-nuoc/lich-nghi-tet-nguyen-dan-dinh-mui-nghi-le-quoc-khanh-20272.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "Provincial government portal report of the 2027 schedule: Tet 4/2-10/2 = five mandated Tet days plus two nghỉ bù days for the days falling on the weekly rest day, not the adjacent weekend"
+        }
+      ],
+      "dates": [
+        "2027-01-01",
+        {
+          "start": "2027-02-04",
+          "end": "2027-02-10"
+        },
+        "2027-04-16",
+        {
+          "start": "2027-04-30",
+          "end": "2027-05-03"
+        },
+        "2027-07-27",
+        {
+          "start": "2027-09-02",
+          "end": "2027-09-03"
+        },
+        "2027-11-24"
+      ],
+      "excluded": [
+        {
+          "date": "2027-01-02",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2027-01-03",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2027-04-17",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2027-04-18",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2027-09-04",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        },
+        {
+          "date": "2027-09-05",
+          "reason": "ordinary weekly rest day next to the holiday days, not a statutory or nghỉ bù day"
+        }
+      ]
+    },
+    "2028": {
+      "status": "provisional",
+      "sources": [
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/bo-sung-2-ngay-nghi-le-duoc-huong-nguyen-luong-119261121140345748.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal: law amending the Labour Code passed 21/11/2026, in force 1/3/2027, adds 27/7 (Ngày Tổ quốc tri ân - Ngày Thương binh, liệt sĩ) and 24/11 (Ngày Văn hóa Việt Nam) as paid holidays (Law 52/2026/QH16)"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-le-gio-to-hung-vuong-30-4-1-5-quoc-khanh-2-9-nam-2026-119260222115822151.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Government portal: Labour Code 2019 Art.112 list (1/1, 5 Tet days, 30/4, 1/5, 2 National Day days, Hung Kings 10/3 lunar); Art.111 nghỉ bù on the next working day when a holiday falls on the weekly rest day; 2026 Hung Kings Sun 26/4 with nghỉ bù Mon 27/4 (Công văn 3383/BNV-CVL); 2026 National Day 1/9 + 2/9, state-sector swap 31/8 worked back on Sat 22/8 (9441/TB-BNV)"
+        },
+        {
+          "url": "https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lunar cross-check: last day of the year 2028-01-25 (廿九 of a 29-day 十二月; 2028-01-24 is 廿八), 正月初一 2028-01-26, 三月初十 2028-04-04. Only 25-27/1 are common to every Tet option (1+4, 2+3, 3+2); the 2028 Tet and National Day notices are not verified as of 2026-12-20"
+        },
+        {
+          "url": "https://xaydungchinhsach.chinhphu.vn/lich-nghi-tet-nghi-le-2027-119261115134738791.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Weekly-rest convention for the provisional 2028 dates: the government schedules are stated 'đối với người lao động có chế độ nghỉ thứ Bảy và Chủ nhật hằng tuần' (2027 schedule). Under that Saturday-Sunday rest, Labour Code Art.111(3) puts nghỉ bù on the next working day: 1/1/2028 (Sat) gives Mon 3/1, and 2/9/2028 (Sat) gives Mon 4/9 under either lawful Art.112 adjacent-day choice (1/9 Fri: nghỉ bù for 2/9 on 4/9; 3/9 Sun: nghỉ bù for 2/9 and 3/9 on 4/9 and 5/9). Both dates stand or fall together with this convention and stay provisional until the 2028 notices are verified; 1/9 and 3/9 are not chosen"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso52suadoibosungmotsodieucuablld_luat.signed.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Official signed text of Law 52/2026/QH16 amending the Labour Code: Art.1(8) adds 27/7 and 24/11 to Art.112(1) paid holidays; Art.6(1) effective 2027-03-01"
+        }
+      ],
+      "dates": [
+        "2028-01-01",
+        "2028-01-03",
+        {
+          "start": "2028-01-25",
+          "end": "2028-01-27"
+        },
+        "2028-04-04",
+        {
+          "start": "2028-04-30",
+          "end": "2028-05-02"
+        },
+        "2028-07-27",
+        "2028-09-02",
+        "2028-09-04",
+        "2028-11-24"
+      ],
+      "differences": [
+        {
+          "direction": "baselineOnly",
+          "date": "2028-01-24",
+          "name": "29 of Lunar New Year",
+          "reason": "Off only under the 3+2 option. The provider name is also nominally wrong: HKO gives 2028-01-24 = 廿八 (12th month has 29 days); if confirmed, label it 'Tet Holiday'. Labour Code Art.112(1) gives 5 Tet days whose placement is chosen per year (1+4, 2+3 or 3+2 around 正月初一 2028-01-26, as in 11483/TB-BNV and 6150/TB-BLĐTBXH); the 2028 Tet notice is not verified as of 2026-12-20. python-holidays places the days itself. Not common to every lawful option, so neither a confirmed holiday nor a confirmed working day: in neither dates nor excluded",
+          "sourceIndex": 1
+        },
+        {
+          "direction": "baselineOnly",
+          "date": "2028-01-28",
+          "name": "Third Day of Lunar New Year",
+          "reason": "Off under 1+4 and 2+3 but not under 3+2. Labour Code Art.112(1) gives 5 Tet days whose placement is chosen per year (1+4, 2+3 or 3+2 around 正月初一 2028-01-26, as in 11483/TB-BNV and 6150/TB-BLĐTBXH); the 2028 Tet notice is not verified as of 2026-12-20. python-holidays places the days itself. Not common to every lawful option, so neither a confirmed holiday nor a confirmed working day: in neither dates nor excluded",
+          "sourceIndex": 1
+        },
+        {
+          "direction": "baselineOnly",
+          "date": "2028-01-29",
+          "name": "Fourth Day of Lunar New Year",
+          "reason": "Saturday; a Tet day only under 1+4, otherwise an ordinary weekly rest day. Labour Code Art.112(1) gives 5 Tet days whose placement is chosen per year (1+4, 2+3 or 3+2 around 正月初一 2028-01-26, as in 11483/TB-BNV and 6150/TB-BLĐTBXH); the 2028 Tet notice is not verified as of 2026-12-20. python-holidays places the days itself. Not common to every lawful option, so neither a confirmed holiday nor a confirmed working day: in neither dates nor excluded",
+          "sourceIndex": 1
+        },
+        {
+          "direction": "baselineOnly",
+          "date": "2028-09-01",
+          "name": "National Day",
+          "reason": "Labour Code Art.112(1) gives National Day 2 days, 2/9 plus one adjacent day before or after it, and the employer chooses 1/9 or 3/9 (as in 9441/TB-BNV); the 2028 National Day notice is not verified as of 2026-12-20. python-holidays picks 1/9. Not a confirmed holiday and not a confirmed working day: in neither dates nor excluded. 4/9 is listed in dates because it is off under both choices",
+          "sourceIndex": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "country": "TH",
   "countryName": "Thailand",
-  "lastUpdated": "2026-08-21T00:00:00.000Z",
+  "lastUpdated": "2026-12-20T00:00:00.000Z",
   "supportedYears": [
     2024,
     2025,
@@ -9,7 +9,7 @@
     2027,
     2028
   ],
-  "totalHolidays": 111,
+  "totalHolidays": 120,
   "holidays": [
     {
       "name": "New Year's Day",
@@ -18,6 +18,15 @@
       "description": {
         "en": "New Year's Day",
         "ko": "신정"
+      }
+    },
+    {
+      "name": "Makha Bucha",
+      "date": "2024-02-24",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Makha Bucha",
+        "ko": "마카 부차"
       }
     },
     {
@@ -30,6 +39,15 @@
       }
     },
     {
+      "name": "Chakri Day",
+      "date": "2024-04-06",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Chakri Day",
+        "ko": "차크리 왕조 기념일"
+      }
+    },
+    {
       "name": "Chakri Day (Observed)",
       "date": "2024-04-08",
       "type": "NATIONAL",
@@ -39,12 +57,12 @@
       }
     },
     {
-      "name": "Songkran Holiday",
+      "name": "Bridge Public Holiday",
       "date": "2024-04-12",
       "type": "NATIONAL",
       "description": {
-        "en": "Songkran Holiday",
-        "ko": "송크란 연휴"
+        "en": "Bridge Public Holiday",
+        "ko": "브릿지 공휴일"
       }
     },
     {
@@ -53,7 +71,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Songkran (Thai New Year)",
-        "ko": "송크란 (태국 신정)"
+        "ko": "송크란 (태국 전통 설)"
       }
     },
     {
@@ -81,6 +99,15 @@
       "description": {
         "en": "Songkran Observed",
         "ko": "송크란 대체 휴일"
+      }
+    },
+    {
+      "name": "Coronation Day",
+      "date": "2024-05-04",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Coronation Day",
+        "ko": "대관식 기념일"
       }
     },
     {
@@ -120,12 +147,39 @@
       }
     },
     {
-      "name": "Asalha Bucha (Observed)",
+      "name": "Asalha Bucha",
+      "date": "2024-07-20",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Asalha Bucha",
+        "ko": "아살하 부차"
+      }
+    },
+    {
+      "name": "Buddhist Lent Day",
+      "date": "2024-07-21",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Buddhist Lent Day (Khao Phansa)",
+        "ko": "카오판사 (안거 시작일)"
+      }
+    },
+    {
+      "name": "Buddhist Lent Day (Observed)",
       "date": "2024-07-22",
       "type": "NATIONAL",
       "description": {
-        "en": "Asalha Bucha (Observed)",
-        "ko": "아살하 부차 대체 휴일"
+        "en": "Buddhist Lent Day (Observed)",
+        "ko": "카오판사 대체 휴일"
+      }
+    },
+    {
+      "name": "King Vajiralongkorn's Birthday",
+      "date": "2024-07-28",
+      "type": "NATIONAL",
+      "description": {
+        "en": "King Vajiralongkorn's Birthday",
+        "ko": "바지랄롱콘 국왕 생일"
       }
     },
     {
@@ -144,6 +198,15 @@
       "description": {
         "en": "The Queen Mother's Birthday",
         "ko": "왕대비 생일"
+      }
+    },
+    {
+      "name": "Anniversary of the Death of King Bhumibol",
+      "date": "2024-10-13",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Anniversary of the Death of King Bhumibol",
+        "ko": "푸미폰 국왕 서거 기념일"
       }
     },
     {
@@ -219,6 +282,15 @@
       }
     },
     {
+      "name": "Chakri Day",
+      "date": "2025-04-06",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Chakri Day",
+        "ko": "차크리 왕조 기념일"
+      }
+    },
+    {
       "name": "Chakri Day (Observed)",
       "date": "2025-04-07",
       "type": "NATIONAL",
@@ -233,7 +305,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Songkran (Thai New Year)",
-        "ko": "송크란 (태국 신정)"
+        "ko": "송크란 (태국 전통 설)"
       }
     },
     {
@@ -264,6 +336,15 @@
       }
     },
     {
+      "name": "Coronation Day",
+      "date": "2025-05-04",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Coronation Day",
+        "ko": "대관식 기념일"
+      }
+    },
+    {
       "name": "Coronation Day (Observed)",
       "date": "2025-05-05",
       "type": "NATIONAL",
@@ -279,6 +360,15 @@
       "description": {
         "en": "Royal Ploughing Ceremony Day",
         "ko": "왕실 쟁기질 의식의 날"
+      }
+    },
+    {
+      "name": "Visakha Bucha",
+      "date": "2025-05-11",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Visakha Bucha (Buddha's Birthday)",
+        "ko": "위사카 부차 (부처님 오신 날)"
       }
     },
     {
@@ -315,6 +405,15 @@
       "description": {
         "en": "Asalha Bucha",
         "ko": "아살하 부차"
+      }
+    },
+    {
+      "name": "Buddhist Lent Day",
+      "date": "2025-07-11",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Buddhist Lent Day (Khao Phansa)",
+        "ko": "카오판사 (안거 시작일)"
       }
     },
     {
@@ -431,7 +530,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Songkran (Thai New Year)",
-        "ko": "송크란 (태국 신정)"
+        "ko": "송크란 (태국 전통 설)"
       }
     },
     {
@@ -459,6 +558,24 @@
       "description": {
         "en": "Coronation Day",
         "ko": "대관식 기념일"
+      }
+    },
+    {
+      "name": "Royal Ploughing Ceremony Day",
+      "date": "2026-05-13",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Royal Ploughing Ceremony Day",
+        "ko": "왕실 쟁기질 의식의 날"
+      }
+    },
+    {
+      "name": "Visakha Bucha",
+      "date": "2026-05-31",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Visakha Bucha (Buddha's Birthday)",
+        "ko": "위사카 부차 (부처님 오신 날)"
       }
     },
     {
@@ -498,12 +615,21 @@
       }
     },
     {
+      "name": "Buddhist Lent Day",
+      "date": "2026-07-30",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Buddhist Lent Day (Khao Phansa)",
+        "ko": "카오판사 (안거 시작일)"
+      }
+    },
+    {
       "name": "The Queen Mother's Birthday",
       "date": "2026-08-12",
       "type": "NATIONAL",
       "description": {
-        "en": "The Queen Mother's Birthday",
-        "ko": "왕대비 생일"
+        "en": "Queen Sirikit The Queen Mother's Birthday Anniversary and Mother's Day",
+        "ko": "시리낏 왕대비 탄신 기념일 및 어머니의 날"
       }
     },
     {
@@ -552,6 +678,15 @@
       }
     },
     {
+      "name": "Royal Cremation Ceremony Holiday",
+      "date": "2026-12-16",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Special holiday for the Royal Cremation of Queen Sirikit The Queen Mother",
+        "ko": "시리낏 왕대비 국장(다비식) 특별 휴일"
+      }
+    },
+    {
       "name": "New Year's Eve",
       "date": "2026-12-31",
       "type": "NATIONAL",
@@ -566,16 +701,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day",
-        "ko": "New Year's Day"
-      }
-    },
-    {
-      "name": "National Children's Day",
-      "date": "2027-01-09",
-      "type": "NATIONAL",
-      "description": {
-        "en": "National Children's Day",
-        "ko": "National Children's Day"
+        "ko": "신정"
       }
     },
     {
@@ -584,7 +710,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Makha Bucha",
-        "ko": "Makha Bucha"
+        "ko": "마카 부차"
       }
     },
     {
@@ -593,7 +719,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Makha Bucha (in lieu)",
-        "ko": "Makha Bucha (in lieu)"
+        "ko": "마카 부차 대체 휴일"
       }
     },
     {
@@ -602,7 +728,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Chakri Memorial Day",
-        "ko": "Chakri Memorial Day"
+        "ko": "차크리 왕조 기념일"
       }
     },
     {
@@ -611,7 +737,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Songkran Festival",
-        "ko": "Songkran Festival"
+        "ko": "송크란 (태국 전통 설)"
       }
     },
     {
@@ -620,7 +746,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Songkran Festival",
-        "ko": "Songkran Festival"
+        "ko": "송크란 (태국 전통 설)"
       }
     },
     {
@@ -629,25 +755,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Songkran Festival",
-        "ko": "Songkran Festival"
-      }
-    },
-    {
-      "name": "National Labor Day",
-      "date": "2027-05-01",
-      "type": "NATIONAL",
-      "description": {
-        "en": "National Labor Day",
-        "ko": "National Labor Day"
-      }
-    },
-    {
-      "name": "National Labor Day (in lieu)",
-      "date": "2027-05-03",
-      "type": "NATIONAL",
-      "description": {
-        "en": "National Labor Day (in lieu)",
-        "ko": "National Labor Day (in lieu)"
+        "ko": "송크란 (태국 전통 설)"
       }
     },
     {
@@ -656,7 +764,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Coronation Day",
-        "ko": "Coronation Day"
+        "ko": "대관식 기념일"
       }
     },
     {
@@ -665,7 +773,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Visakha Bucha",
-        "ko": "Visakha Bucha"
+        "ko": "위사카 부차 (부처님 오신 날)"
       }
     },
     {
@@ -674,7 +782,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM Queen Suthida's Birthday",
-        "ko": "HM Queen Suthida's Birthday"
+        "ko": "수티다 왕비 생일"
       }
     },
     {
@@ -683,7 +791,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Asarnha Bucha",
-        "ko": "Asarnha Bucha"
+        "ko": "아살하 부차"
       }
     },
     {
@@ -692,16 +800,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Buddhist Lent Day",
-        "ko": "Buddhist Lent Day"
-      }
-    },
-    {
-      "name": "Asarnha Bucha (in lieu)",
-      "date": "2027-07-20",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Asarnha Bucha (in lieu)",
-        "ko": "Asarnha Bucha (in lieu)"
+        "ko": "카오판사 (안거 시작일)"
       }
     },
     {
@@ -710,7 +809,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM King Maha Vajiralongkorn's Birthday",
-        "ko": "HM King Maha Vajiralongkorn's Birthday"
+        "ko": "바지랄롱콘 국왕 생일"
       }
     },
     {
@@ -718,8 +817,8 @@
       "date": "2027-08-12",
       "type": "NATIONAL",
       "description": {
-        "en": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
-        "ko": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day"
+        "en": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
+        "ko": "시리낏 왕대비 탄신 기념일; 어머니의 날"
       }
     },
     {
@@ -728,7 +827,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM King Bhumibol Adulyadej Memorial Day",
-        "ko": "HM King Bhumibol Adulyadej Memorial Day"
+        "ko": "푸미폰 국왕 서거 기념일"
       }
     },
     {
@@ -737,7 +836,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM King Chulalongkorn Memorial Day",
-        "ko": "HM King Chulalongkorn Memorial Day"
+        "ko": "출라롱콘의 날"
       }
     },
     {
@@ -746,7 +845,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM King Chulalongkorn Memorial Day (in lieu)",
-        "ko": "HM King Chulalongkorn Memorial Day (in lieu)"
+        "ko": "출라롱콘의 날 대체 휴일"
       }
     },
     {
@@ -755,7 +854,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM King Bhumibol Adulyadej the Great's Birthday; National Day; National Father's Day",
-        "ko": "HM King Bhumibol Adulyadej the Great's Birthday; National Day; National Father's Day"
+        "ko": "푸미폰 국왕 생일; 국가의 날; 아버지의 날"
       }
     },
     {
@@ -764,7 +863,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM King Bhumibol Adulyadej the Great's Birthday (in lieu); National Day (in lieu); National Father's Day (in lieu)",
-        "ko": "HM King Bhumibol Adulyadej the Great's Birthday (in lieu); National Day (in lieu); National Father's Day (in lieu)"
+        "ko": "푸미폰 국왕 생일 대체 휴일; 국가의 날 대체 휴일; 아버지의 날 대체 휴일"
       }
     },
     {
@@ -773,7 +872,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Constitution Day",
-        "ko": "Constitution Day"
+        "ko": "헌법의 날"
       }
     },
     {
@@ -782,7 +881,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Eve",
-        "ko": "New Year's Eve"
+        "ko": "신정 전야"
       }
     },
     {
@@ -791,7 +890,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day",
-        "ko": "New Year's Day"
+        "ko": "신정"
       }
     },
     {
@@ -800,16 +899,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day (in lieu)",
-        "ko": "New Year's Day (in lieu)"
-      }
-    },
-    {
-      "name": "National Children's Day",
-      "date": "2028-01-08",
-      "type": "NATIONAL",
-      "description": {
-        "en": "National Children's Day",
-        "ko": "National Children's Day"
+        "ko": "신정 대체 휴일"
       }
     },
     {
@@ -818,7 +908,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Makha Bucha",
-        "ko": "Makha Bucha"
+        "ko": "마카 부차"
       }
     },
     {
@@ -827,7 +917,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Chakri Memorial Day",
-        "ko": "Chakri Memorial Day"
+        "ko": "차크리 왕조 기념일"
       }
     },
     {
@@ -836,7 +926,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Songkran Festival",
-        "ko": "Songkran Festival"
+        "ko": "송크란 (태국 전통 설)"
       }
     },
     {
@@ -845,7 +935,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Songkran Festival",
-        "ko": "Songkran Festival"
+        "ko": "송크란 (태국 전통 설)"
       }
     },
     {
@@ -854,7 +944,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Songkran Festival",
-        "ko": "Songkran Festival"
+        "ko": "송크란 (태국 전통 설)"
       }
     },
     {
@@ -863,16 +953,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Songkran Festival (in lieu)",
-        "ko": "Songkran Festival (in lieu)"
-      }
-    },
-    {
-      "name": "National Labor Day",
-      "date": "2028-05-01",
-      "type": "NATIONAL",
-      "description": {
-        "en": "National Labor Day",
-        "ko": "National Labor Day"
+        "ko": "송크란 (태국 전통 설) 대체 휴일"
       }
     },
     {
@@ -881,7 +962,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Coronation Day",
-        "ko": "Coronation Day"
+        "ko": "대관식 기념일"
       }
     },
     {
@@ -890,7 +971,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Visakha Bucha",
-        "ko": "Visakha Bucha"
+        "ko": "위사카 부차 (부처님 오신 날)"
       }
     },
     {
@@ -899,7 +980,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM Queen Suthida's Birthday",
-        "ko": "HM Queen Suthida's Birthday"
+        "ko": "수티다 왕비 생일"
       }
     },
     {
@@ -908,7 +989,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM Queen Suthida's Birthday (in lieu)",
-        "ko": "HM Queen Suthida's Birthday (in lieu)"
+        "ko": "수티다 왕비 생일 대체 휴일"
       }
     },
     {
@@ -917,7 +998,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Asarnha Bucha",
-        "ko": "Asarnha Bucha"
+        "ko": "아살하 부차"
       }
     },
     {
@@ -926,7 +1007,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Buddhist Lent Day",
-        "ko": "Buddhist Lent Day"
+        "ko": "카오판사 (안거 시작일)"
       }
     },
     {
@@ -935,7 +1016,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM King Maha Vajiralongkorn's Birthday",
-        "ko": "HM King Maha Vajiralongkorn's Birthday"
+        "ko": "바지랄롱콘 국왕 생일"
       }
     },
     {
@@ -943,8 +1024,8 @@
       "date": "2028-08-12",
       "type": "NATIONAL",
       "description": {
-        "en": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
-        "ko": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day"
+        "en": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
+        "ko": "시리낏 왕대비 탄신 기념일; 어머니의 날"
       }
     },
     {
@@ -952,8 +1033,8 @@
       "date": "2028-08-14",
       "type": "NATIONAL",
       "description": {
-        "en": "HM Queen Sirikit The Queen Mother's Birthday (in lieu); National Mother's Day (in lieu)",
-        "ko": "HM Queen Sirikit The Queen Mother's Birthday (in lieu); National Mother's Day (in lieu)"
+        "en": "HM Queen Sirikit The Queen Mother's Birthday Anniversary (in lieu); National Mother's Day (in lieu)",
+        "ko": "시리낏 왕대비 탄신 기념일 대체 휴일; 어머니의 날 대체 휴일"
       }
     },
     {
@@ -962,7 +1043,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM King Bhumibol Adulyadej Memorial Day",
-        "ko": "HM King Bhumibol Adulyadej Memorial Day"
+        "ko": "푸미폰 국왕 서거 기념일"
       }
     },
     {
@@ -971,7 +1052,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM King Chulalongkorn Memorial Day",
-        "ko": "HM King Chulalongkorn Memorial Day"
+        "ko": "출라롱콘의 날"
       }
     },
     {
@@ -980,7 +1061,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "HM King Bhumibol Adulyadej the Great's Birthday; National Day; National Father's Day",
-        "ko": "HM King Bhumibol Adulyadej the Great's Birthday; National Day; National Father's Day"
+        "ko": "푸미폰 국왕 생일; 국가의 날; 아버지의 날"
       }
     },
     {
@@ -989,7 +1070,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Constitution Day",
-        "ko": "Constitution Day"
+        "ko": "헌법의 날"
       }
     },
     {
@@ -998,7 +1079,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Constitution Day (in lieu)",
-        "ko": "Constitution Day (in lieu)"
+        "ko": "헌법의 날 대체 휴일"
       }
     },
     {
@@ -1007,7 +1088,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Eve",
-        "ko": "New Year's Eve"
+        "ko": "신정 전야"
       }
     }
   ]

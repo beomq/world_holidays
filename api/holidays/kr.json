@@ -1,7 +1,7 @@
 {
   "country": "KR",
   "countryName": "South Korea",
-  "lastUpdated": "2026-08-21T00:00:00.000Z",
+  "lastUpdated": "2026-12-20T00:00:00.000Z",
   "supportedYears": [
     2024,
     2025,
@@ -9,7 +9,7 @@
     2027,
     2028
   ],
-  "totalHolidays": 99,
+  "totalHolidays": 102,
   "holidays": [
     {
       "name": "신정",
@@ -147,6 +147,15 @@
       }
     },
     {
+      "name": "국군의 날",
+      "date": "2024-10-01",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Armed Forces Day (Temporary Public Holiday)",
+        "ko": "국군의 날 (임시공휴일)"
+      }
+    },
+    {
       "name": "개천절",
       "date": "2024-10-03",
       "type": "NATIONAL",
@@ -228,6 +237,15 @@
       }
     },
     {
+      "name": "삼일절 대체 휴일",
+      "date": "2025-03-03",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Independence Movement Day Substitute Holiday",
+        "ko": "삼일절 대체 휴일"
+      }
+    },
+    {
       "name": "부처님 오신 날 / 어린이날",
       "date": "2025-05-05",
       "type": "NATIONAL",
@@ -241,8 +259,17 @@
       "date": "2025-05-06",
       "type": "NATIONAL",
       "description": {
-        "en": "Children's Day Substitute Holiday",
-        "ko": "어린이날 대체 휴일"
+        "en": "Substitute Holiday (Buddha's Birthday / Children's Day)",
+        "ko": "대체 휴일 (부처님 오신 날·어린이날)"
+      }
+    },
+    {
+      "name": "대통령 선거일",
+      "date": "2025-06-03",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Presidential Election Day",
+        "ko": "제21대 대통령 선거일"
       }
     },
     {
@@ -376,8 +403,8 @@
       "date": "2026-03-02",
       "type": "NATIONAL",
       "description": {
-        "en": "Independence Movement Day",
-        "ko": "3.1 독립운동 기념일"
+        "en": "Independence Movement Day Substitute Holiday",
+        "ko": "삼일절 대체 휴일"
       }
     },
     {
@@ -412,8 +439,8 @@
       "date": "2026-05-25",
       "type": "NATIONAL",
       "description": {
-        "en": "Buddha's Birthday",
-        "ko": "부처님 오신 날"
+        "en": "Buddha's Birthday Substitute Holiday",
+        "ko": "부처님 오신 날 대체 휴일"
       }
     },
     {
@@ -421,8 +448,8 @@
       "date": "2026-06-03",
       "type": "NATIONAL",
       "description": {
-        "en": "Local election",
-        "ko": "2026 지방선거"
+        "en": "Local Election Day",
+        "ko": "제9회 전국동시지방선거"
       }
     },
     {
@@ -457,8 +484,8 @@
       "date": "2026-08-17",
       "type": "NATIONAL",
       "description": {
-        "en": "Liberation Day",
-        "ko": "광복절"
+        "en": "Liberation Day Substitute Holiday",
+        "ko": "광복절 대체 휴일"
       }
     },
     {
@@ -502,8 +529,8 @@
       "date": "2026-10-05",
       "type": "NATIONAL",
       "description": {
-        "en": "National Foundation Day",
-        "ko": "개천절"
+        "en": "National Foundation Day Substitute Holiday",
+        "ko": "개천절 대체 휴일"
       }
     },
     {
@@ -530,7 +557,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day",
-        "ko": "신정연휴"
+        "ko": "신정"
       }
     },
     {
@@ -611,7 +638,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Buddha's Birthday",
-        "ko": "부처님오신날"
+        "ko": "부처님 오신 날"
       }
     },
     {
@@ -746,7 +773,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day",
-        "ko": "신정연휴"
+        "ko": "신정"
       }
     },
     {
@@ -791,7 +818,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "National Assembly Election Day",
-        "ko": "국회의원 선거일"
+        "ko": "제23대 국회의원 선거일"
       }
     },
     {
@@ -809,7 +836,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Buddha's Birthday",
-        "ko": "부처님오신날"
+        "ko": "부처님 오신 날"
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-08-21T00:00:00.000Z",
+  "lastUpdated": "2026-12-20T00:00:00.000Z",
   "totalCountries": 10,
   "supportedCountries": [
     "KR",
@@ -20,7 +20,7 @@
     2027,
     2028
   ],
-  "totalHolidays": 842,
+  "totalHolidays": 839,
   "supportedLanguages": [
     "en",
     "ko"
@@ -31,7 +31,7 @@
       "code": "KR",
       "name": "South Korea",
       "flag": "🇰🇷",
-      "totalHolidays": 99,
+      "totalHolidays": 102,
       "dataUrl": "https://beomq.github.io/world_holidays/api/holidays/kr.json",
       "names": {
         "en": "South Korea",
@@ -42,7 +42,7 @@
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
-      "totalHolidays": 62,
+      "totalHolidays": 61,
       "dataUrl": "https://beomq.github.io/world_holidays/api/holidays/us.json",
       "names": {
         "en": "United States",
@@ -53,7 +53,7 @@
       "code": "JP",
       "name": "Japan",
       "flag": "🇯🇵",
-      "totalHolidays": 90,
+      "totalHolidays": 91,
       "dataUrl": "https://beomq.github.io/world_holidays/api/holidays/jp.json",
       "names": {
         "en": "Japan",
@@ -64,7 +64,7 @@
       "code": "CN",
       "name": "China",
       "flag": "🇨🇳",
-      "totalHolidays": 120,
+      "totalHolidays": 131,
       "dataUrl": "https://beomq.github.io/world_holidays/api/holidays/cn.json",
       "names": {
         "en": "China",
@@ -75,7 +75,7 @@
       "code": "VN",
       "name": "Vietnam",
       "flag": "🇻🇳",
-      "totalHolidays": 73,
+      "totalHolidays": 67,
       "dataUrl": "https://beomq.github.io/world_holidays/api/holidays/vn.json",
       "names": {
         "en": "Vietnam",
@@ -86,7 +86,7 @@
       "code": "MY",
       "name": "Malaysia",
       "flag": "🇲🇾",
-      "totalHolidays": 73,
+      "totalHolidays": 72,
       "dataUrl": "https://beomq.github.io/world_holidays/api/holidays/my.json",
       "names": {
         "en": "Malaysia",
@@ -97,7 +97,7 @@
       "code": "TH",
       "name": "Thailand",
       "flag": "🇹🇭",
-      "totalHolidays": 111,
+      "totalHolidays": 120,
       "dataUrl": "https://beomq.github.io/world_holidays/api/holidays/th.json",
       "names": {
         "en": "Thailand",
@@ -108,7 +108,7 @@
       "code": "CA",
       "name": "Canada",
       "flag": "🇨🇦",
-      "totalHolidays": 45,
+      "totalHolidays": 50,
       "dataUrl": "https://beomq.github.io/world_holidays/api/holidays/ca.json",
       "names": {
         "en": "Canada",
@@ -119,7 +119,7 @@
       "code": "BR",
       "name": "Brazil",
       "flag": "🇧🇷",
-      "totalHolidays": 71,
+      "totalHolidays": 50,
       "dataUrl": "https://beomq.github.io/world_holidays/api/holidays/br.json",
       "names": {
         "en": "Brazil",
@@ -130,7 +130,7 @@
       "code": "TW",
       "name": "Taiwan",
       "flag": "🇹🇼",
-      "totalHolidays": 98,
+      "totalHolidays": 95,
       "dataUrl": "https://beomq.github.io/world_holidays/api/holidays/tw.json",
       "names": {
         "en": "Taiwan",

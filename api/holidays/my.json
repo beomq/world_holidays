@@ -1,7 +1,7 @@
 {
   "country": "MY",
   "countryName": "Malaysia",
-  "lastUpdated": "2026-08-21T00:00:00.000Z",
+  "lastUpdated": "2026-12-20T00:00:00.000Z",
   "supportedYears": [
     2024,
     2025,
@@ -9,7 +9,7 @@
     2027,
     2028
   ],
-  "totalHolidays": 73,
+  "totalHolidays": 72,
   "holidays": [
     {
       "name": "Chinese New Year's Day",
@@ -17,7 +17,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Chinese New Year's Day",
-        "ko": "중국 신정"
+        "ko": "춘절 (음력 설)"
       }
     },
     {
@@ -25,17 +25,8 @@
       "date": "2024-02-11",
       "type": "NATIONAL",
       "description": {
-        "en": "Second Day of Chinese New Year (Most regions)",
-        "ko": "중국 신정 둘째 날 (대부분 지역)"
-      }
-    },
-    {
-      "name": "Chinese New Year Holiday",
-      "date": "2024-02-12",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Chinese New Year Holiday (Many regions)",
-        "ko": "중국 신정 연휴 (많은 지역)"
+        "en": "Second Day of Chinese New Year (not in Kelantan and Terengganu)",
+        "ko": "춘절 둘째 날 (클란탄·트렝가누 제외)"
       }
     },
     {
@@ -93,15 +84,6 @@
       }
     },
     {
-      "name": "Hari Raya Haji (Day 2)",
-      "date": "2024-06-18",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Hari Raya Haji (Day 2) (Kelantan, Terengganu)",
-        "ko": "하리 라야 하지 둘째 날 (클란탄, 트렝가누)"
-      }
-    },
-    {
       "name": "Muharram/New Year",
       "date": "2024-07-07",
       "type": "NATIONAL",
@@ -120,12 +102,21 @@
       }
     },
     {
-      "name": "The Prophet Muhammad's Birthday / Malaysia Day",
+      "name": "Malaysia Day",
       "date": "2024-09-16",
       "type": "NATIONAL",
       "description": {
-        "en": "The Prophet Muhammad's Birthday / Malaysia Day",
-        "ko": "예언자 무함마드 생일 / 말레이시아의 날"
+        "en": "Malaysia Day",
+        "ko": "말레이시아의 날"
+      }
+    },
+    {
+      "name": "The Prophet Muhammad's Birthday",
+      "date": "2024-09-16",
+      "type": "NATIONAL",
+      "description": {
+        "en": "The Prophet Muhammad's Birthday",
+        "ko": "예언자 무함마드 생일"
       }
     },
     {
@@ -133,8 +124,8 @@
       "date": "2024-10-31",
       "type": "NATIONAL",
       "description": {
-        "en": "Diwali/Deepavali (Most regions)",
-        "ko": "디왈리/디파발리 (대부분 지역)"
+        "en": "Diwali/Deepavali (not in Sarawak)",
+        "ko": "디왈리/디파발리 (사라왁 제외)"
       }
     },
     {
@@ -152,7 +143,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Chinese New Year's Day",
-        "ko": "중국 신정"
+        "ko": "춘절 (음력 설)"
       }
     },
     {
@@ -160,8 +151,8 @@
       "date": "2025-01-30",
       "type": "NATIONAL",
       "description": {
-        "en": "Second Day of Chinese New Year (Most regions)",
-        "ko": "중국 신정 둘째 날 (대부분 지역)"
+        "en": "Second Day of Chinese New Year (not in Kelantan and Terengganu)",
+        "ko": "춘절 둘째 날 (클란탄·트렝가누 제외)"
       }
     },
     {
@@ -219,15 +210,6 @@
       }
     },
     {
-      "name": "Hari Raya Haji (Day 2)",
-      "date": "2025-06-08",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Hari Raya Haji (Day 2) (Kelantan, Terengganu)",
-        "ko": "하리 라야 하지 둘째 날 (클란탄, 트렝가누)"
-      }
-    },
-    {
       "name": "Muharram/New Year",
       "date": "2025-06-27",
       "type": "NATIONAL",
@@ -277,8 +259,8 @@
       "date": "2025-10-20",
       "type": "NATIONAL",
       "description": {
-        "en": "Diwali/Deepavali (Most regions)",
-        "ko": "디왈리/디파발리 (대부분 지역)"
+        "en": "Diwali/Deepavali (not in Sarawak)",
+        "ko": "디왈리/디파발리 (사라왁 제외)"
       }
     },
     {
@@ -296,7 +278,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Chinese New Year's Day",
-        "ko": "중국 신정"
+        "ko": "춘절 (음력 설)"
       }
     },
     {
@@ -304,13 +286,22 @@
       "date": "2026-02-18",
       "type": "NATIONAL",
       "description": {
-        "en": "Second Day of Chinese New Year (Most regions)",
-        "ko": "중국 신정 둘째 날 (대부분 지역)"
+        "en": "Second Day of Chinese New Year (not in Kelantan and Terengganu)",
+        "ko": "춘절 둘째 날 (클란탄·트렝가누 제외)"
+      }
+    },
+    {
+      "name": "Hari Raya Puasa Additional Holiday",
+      "date": "2026-03-20",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Additional public holiday for Hari Raya Puasa",
+        "ko": "하리 라야 푸아사 추가 공휴일"
       }
     },
     {
       "name": "Hari Raya Puasa",
-      "date": "2026-03-20",
+      "date": "2026-03-21",
       "type": "NATIONAL",
       "description": {
         "en": "Hari Raya Puasa (Eid al-Fitr)",
@@ -319,7 +310,7 @@
     },
     {
       "name": "Hari Raya Puasa Day 2",
-      "date": "2026-03-21",
+      "date": "2026-03-22",
       "type": "NATIONAL",
       "description": {
         "en": "Hari Raya Puasa Day 2",
@@ -345,12 +336,12 @@
       }
     },
     {
-      "name": "Hari Raya Haji (Day 2)",
-      "date": "2026-05-28",
+      "name": "Wesak Day",
+      "date": "2026-05-31",
       "type": "NATIONAL",
       "description": {
-        "en": "Hari Raya Haji (Day 2) (Kelantan, Terengganu)",
-        "ko": "하리 라야 하지 둘째 날 (클란탄, 트렝가누)"
+        "en": "Wesak Day (Buddha's Birthday)",
+        "ko": "웨삭절 (부처님 오신 날)"
       }
     },
     {
@@ -373,7 +364,7 @@
     },
     {
       "name": "The Prophet Muhammad's Birthday",
-      "date": "2026-08-26",
+      "date": "2026-08-25",
       "type": "NATIONAL",
       "description": {
         "en": "The Prophet Muhammad's Birthday",
@@ -399,6 +390,15 @@
       }
     },
     {
+      "name": "Diwali/Deepavali",
+      "date": "2026-11-08",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Diwali/Deepavali (not in Sarawak)",
+        "ko": "디왈리/디파발리 (사라왁 제외)"
+      }
+    },
+    {
       "name": "Christmas Day",
       "date": "2026-12-25",
       "type": "NATIONAL",
@@ -408,48 +408,39 @@
       }
     },
     {
-      "name": "Chinese New Year (estimated)",
+      "name": "Chinese New Year",
       "date": "2027-02-06",
       "type": "NATIONAL",
       "description": {
-        "en": "Chinese New Year (estimated)",
-        "ko": "Chinese New Year (estimated)"
+        "en": "Chinese New Year",
+        "ko": "춘절 (음력 설)"
       }
     },
     {
-      "name": "Chinese New Year (Second Day) (estimated)",
+      "name": "Chinese New Year (Second Day)",
       "date": "2027-02-07",
       "type": "NATIONAL",
       "description": {
-        "en": "Chinese New Year (Second Day) (estimated)",
-        "ko": "Chinese New Year (Second Day) (estimated)"
-      }
-    },
-    {
-      "name": "Chinese New Year (Second Day) (observed, estimated)",
-      "date": "2027-02-08",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Chinese New Year (Second Day) (observed, estimated)",
-        "ko": "Chinese New Year (Second Day) (observed, estimated)"
+        "en": "Chinese New Year (Second Day) (not in Kelantan and Terengganu)",
+        "ko": "춘절 둘째 날 (클란탄·트렝가누 제외)"
       }
     },
     {
       "name": "Eid al-Fitr (estimated)",
-      "date": "2027-03-09",
+      "date": "2027-03-10",
       "type": "NATIONAL",
       "description": {
-        "en": "Eid al-Fitr (estimated)",
-        "ko": "Eid al-Fitr (estimated)"
+        "en": "Eid al-Fitr (estimated; subject to change)",
+        "ko": "하리 라야 푸아사 (이드 알 피트르) (추정)"
       }
     },
     {
       "name": "Eid al-Fitr (Second Day) (estimated)",
-      "date": "2027-03-10",
+      "date": "2027-03-11",
       "type": "NATIONAL",
       "description": {
-        "en": "Eid al-Fitr (Second Day) (estimated)",
-        "ko": "Eid al-Fitr (Second Day) (estimated)"
+        "en": "Eid al-Fitr (Second Day) (estimated; subject to change)",
+        "ko": "하리 라야 푸아사 둘째 날 (추정)"
       }
     },
     {
@@ -458,43 +449,34 @@
       "type": "NATIONAL",
       "description": {
         "en": "Labor Day",
-        "ko": "Labor Day"
+        "ko": "노동절"
       }
     },
     {
       "name": "Eid al-Adha (estimated)",
-      "date": "2027-05-16",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Eid al-Adha (estimated)",
-        "ko": "Eid al-Adha (estimated)"
-      }
-    },
-    {
-      "name": "Eid al-Adha (observed, estimated)",
       "date": "2027-05-17",
       "type": "NATIONAL",
       "description": {
-        "en": "Eid al-Adha (observed, estimated)",
-        "ko": "Eid al-Adha (observed, estimated)"
+        "en": "Eid al-Adha (estimated; subject to change)",
+        "ko": "하리 라야 하지 (이드 알 아드하) (추정)"
       }
     },
     {
-      "name": "Vesak Day (estimated)",
+      "name": "Vesak Day",
       "date": "2027-05-20",
       "type": "NATIONAL",
       "description": {
-        "en": "Vesak Day (estimated)",
-        "ko": "Vesak Day (estimated)"
+        "en": "Vesak Day",
+        "ko": "웨삭절 (부처님 오신 날)"
       }
     },
     {
-      "name": "Islamic New Year (estimated)",
+      "name": "Islamic New Year",
       "date": "2027-06-06",
       "type": "NATIONAL",
       "description": {
-        "en": "Islamic New Year (estimated)",
-        "ko": "Islamic New Year (estimated)"
+        "en": "Islamic New Year",
+        "ko": "무하람/신년 (이슬람 신년)"
       }
     },
     {
@@ -503,16 +485,16 @@
       "type": "NATIONAL",
       "description": {
         "en": "Birthday of HM Yang di-Pertuan Agong",
-        "ko": "Birthday of HM Yang di-Pertuan Agong"
+        "ko": "양 디 페르투안 아공 생일"
       }
     },
     {
-      "name": "Prophet Muhammad's Birthday (estimated)",
-      "date": "2027-08-14",
+      "name": "Prophet Muhammad's Birthday",
+      "date": "2027-08-15",
       "type": "NATIONAL",
       "description": {
-        "en": "Prophet Muhammad's Birthday (estimated)",
-        "ko": "Prophet Muhammad's Birthday (estimated)"
+        "en": "Prophet Muhammad's Birthday",
+        "ko": "예언자 무함마드 생일"
       }
     },
     {
@@ -521,7 +503,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "National Day",
-        "ko": "National Day"
+        "ko": "말레이시아 국경절"
       }
     },
     {
@@ -530,7 +512,16 @@
       "type": "NATIONAL",
       "description": {
         "en": "Malaysia Day",
-        "ko": "Malaysia Day"
+        "ko": "말레이시아의 날"
+      }
+    },
+    {
+      "name": "Diwali/Deepavali (estimated)",
+      "date": "2027-10-28",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Diwali/Deepavali (estimated; subject to change; not in Sarawak)",
+        "ko": "디왈리/디파발리 (사라왁 제외) (추정)"
       }
     },
     {
@@ -539,7 +530,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Christmas Day",
-        "ko": "Christmas Day"
+        "ko": "크리스마스"
       }
     },
     {
@@ -548,7 +539,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Chinese New Year (estimated)",
-        "ko": "Chinese New Year (estimated)"
+        "ko": "춘절 (음력 설) (추정)"
       }
     },
     {
@@ -556,35 +547,26 @@
       "date": "2028-01-27",
       "type": "NATIONAL",
       "description": {
-        "en": "Chinese New Year (Second Day) (estimated)",
-        "ko": "Chinese New Year (Second Day) (estimated)"
+        "en": "Chinese New Year (Second Day) (estimated; not in Kelantan and Terengganu)",
+        "ko": "춘절 둘째 날 (클란탄·트렝가누 제외) (추정)"
       }
     },
     {
       "name": "Eid al-Fitr (estimated)",
-      "date": "2028-02-26",
+      "date": "2028-02-27",
       "type": "NATIONAL",
       "description": {
         "en": "Eid al-Fitr (estimated)",
-        "ko": "Eid al-Fitr (estimated)"
+        "ko": "하리 라야 푸아사 (이드 알 피트르) (추정)"
       }
     },
     {
       "name": "Eid al-Fitr (Second Day) (estimated)",
-      "date": "2028-02-27",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Eid al-Fitr (Second Day) (estimated)",
-        "ko": "Eid al-Fitr (Second Day) (estimated)"
-      }
-    },
-    {
-      "name": "Eid al-Fitr (Second Day) (observed, estimated)",
       "date": "2028-02-28",
       "type": "NATIONAL",
       "description": {
-        "en": "Eid al-Fitr (Second Day) (observed, estimated)",
-        "ko": "Eid al-Fitr (Second Day) (observed, estimated)"
+        "en": "Eid al-Fitr (Second Day) (estimated)",
+        "ko": "하리 라야 푸아사 둘째 날 (추정)"
       }
     },
     {
@@ -593,7 +575,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Labor Day",
-        "ko": "Labor Day"
+        "ko": "노동절"
       }
     },
     {
@@ -602,7 +584,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Eid al-Adha (estimated)",
-        "ko": "Eid al-Adha (estimated)"
+        "ko": "하리 라야 하지 (이드 알 아드하) (추정)"
       }
     },
     {
@@ -611,16 +593,16 @@
       "type": "NATIONAL",
       "description": {
         "en": "Vesak Day (estimated)",
-        "ko": "Vesak Day (estimated)"
+        "ko": "웨삭절 (부처님 오신 날) (추정)"
       }
     },
     {
       "name": "Islamic New Year (estimated)",
-      "date": "2028-05-25",
+      "date": "2028-05-26",
       "type": "NATIONAL",
       "description": {
         "en": "Islamic New Year (estimated)",
-        "ko": "Islamic New Year (estimated)"
+        "ko": "무하람/신년 (이슬람 신년) (추정)"
       }
     },
     {
@@ -629,16 +611,16 @@
       "type": "NATIONAL",
       "description": {
         "en": "Birthday of HM Yang di-Pertuan Agong",
-        "ko": "Birthday of HM Yang di-Pertuan Agong"
+        "ko": "양 디 페르투안 아공 생일"
       }
     },
     {
       "name": "Prophet Muhammad's Birthday (estimated)",
-      "date": "2028-08-03",
+      "date": "2028-08-04",
       "type": "NATIONAL",
       "description": {
         "en": "Prophet Muhammad's Birthday (estimated)",
-        "ko": "Prophet Muhammad's Birthday (estimated)"
+        "ko": "예언자 무함마드 생일 (추정)"
       }
     },
     {
@@ -647,7 +629,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "National Day",
-        "ko": "National Day"
+        "ko": "말레이시아 국경절"
       }
     },
     {
@@ -656,7 +638,16 @@
       "type": "NATIONAL",
       "description": {
         "en": "Malaysia Day",
-        "ko": "Malaysia Day"
+        "ko": "말레이시아의 날"
+      }
+    },
+    {
+      "name": "Diwali/Deepavali (estimated)",
+      "date": "2028-10-17",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Diwali/Deepavali (estimated; not in Sarawak)",
+        "ko": "디왈리/디파발리 (사라왁 제외) (추정)"
       }
     },
     {
@@ -665,7 +656,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Christmas Day",
-        "ko": "Christmas Day"
+        "ko": "크리스마스"
       }
     }
   ]

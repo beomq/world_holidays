@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "templates": {
+    "observed": "{name} 대체 휴일",
+    "estimated": "{name} (추정)",
+    "observedEstimated": "{name} 대체 휴일 (추정)",
+    "substitutedDayOff": "조정 휴무일 ({date} 대체 근무)"
+  },
+  "countries": {
+    "US": {
+      "names": {
+        "New Year's Day": "신정",
+        "Martin Luther King Jr. Day": "마틴 루터 킹 주니어 기념일",
+        "Washington's Birthday": "대통령의 날",
+        "Memorial Day": "현충일",
+        "Juneteenth National Independence Day": "준틴스",
+        "Independence Day": "독립기념일",
+        "Labor Day": "노동절",
+        "Columbus Day": "콜럼버스의 날",
+        "Veterans Day": "재향군인의 날",
+        "Thanksgiving Day": "추수감사절",
+        "Christmas Day": "크리스마스"
+      }
+    },
+    "JP": {
+      "names": {
+        "New Year's Day": "신정",
+        "Coming of Age Day": "성인의 날",
+        "Foundation Day": "건국기념의 날",
+        "Emperor's Birthday": "천황 생일",
+        "Vernal Equinox Day": "춘분의 날",
+        "Showa Day": "쇼와의 날",
+        "Constitution Day": "헌법기념일",
+        "Greenery Day": "녹색의 날",
+        "Children's Day": "어린이날",
+        "Marine Day": "바다의 날",
+        "Mountain Day": "산의 날",
+        "Respect for the Aged Day": "경로의 날",
+        "Autumnal Equinox Day": "추분의 날",
+        "Sports Day": "체육의 날",
+        "Culture Day": "문화의 날",
+        "Labor Thanksgiving Day": "근로감사의 날",
+        "National Holiday": "국민의 휴일"
+      },
+      "sundaySubstitute": "Substitute Holiday"
+    },
+    "CN": {
+      "names": {
+        "New Year's Day": "신정",
+        "Chinese New Year's Eve": "춘절 전야",
+        "Chinese New Year (Spring Festival)": "춘절 (중국 설날)",
+        "Tomb-Sweeping Day": "청명절 (성묘의 날)",
+        "Labor Day": "노동절",
+        "Dragon Boat Festival": "단오절 (용선축제)",
+        "Mid-Autumn Festival": "중추절 (추석)",
+        "National Day": "국경절"
+      }
+    },
+    "VN": {
+      "names": {
+        "New Year's Day": "신정",
+        "29 of Lunar New Year": "음력 12월 29일 (뗏 연휴)",
+        "Lunar New Year's Eve": "베트남 설날 전야",
+        "Lunar New Year": "베트남 설날 (뗏)",
+        "Second Day of Lunar New Year": "베트남 설날 둘째 날",
+        "Third Day of Lunar New Year": "베트남 설날 셋째 날",
+        "Fourth Day of Lunar New Year": "베트남 설날 넷째 날",
+        "Fifth Day of Lunar New Year": "베트남 설날 다섯째 날",
+        "Hung Kings' Commemoration Day": "흥왕제 (베트남 건국 기념일)",
+        "Liberation Day/Reunification Day": "통일절 (사이공 해방일)",
+        "International Labor Day": "국제 노동절",
+        "War Invalids and Martyrs Day": "국가 보은의 날 - 상이군인·열사의 날",
+        "National Day": "독립기념일 (호치민 독립 선언일)",
+        "Vietnam Cultural Day": "베트남 문화의 날"
+      }
+    },
+    "MY": {
+      "names": {
+        "Chinese New Year": "춘절 (음력 설)",
+        "Chinese New Year (Second Day)": "춘절 둘째 날 (클란탄·트렝가누 제외)",
+        "Labor Day": "노동절",
+        "Eid al-Fitr": "하리 라야 푸아사 (이드 알 피트르)",
+        "Eid al-Fitr (Second Day)": "하리 라야 푸아사 둘째 날",
+        "Eid al-Fitr (additional holiday)": "하리 라야 푸아사 추가 공휴일",
+        "Vesak Day": "웨삭절 (부처님 오신 날)",
+        "Birthday of HM Yang di-Pertuan Agong": "양 디 페르투안 아공 생일",
+        "Eid al-Adha": "하리 라야 하지 (이드 알 아드하)",
+        "Islamic New Year": "무하람/신년 (이슬람 신년)",
+        "National Day": "말레이시아 국경절",
+        "Malaysia Day": "말레이시아의 날",
+        "Prophet Muhammad's Birthday": "예언자 무함마드 생일",
+        "Christmas Day": "크리스마스",
+        "Additional holiday": "추가 공휴일"
+      }
+    },
+    "TH": {
+      "names": {
+        "New Year's Day": "신정",
+        "Makha Bucha": "마카 부차",
+        "Chakri Memorial Day": "차크리 왕조 기념일",
+        "Songkran Festival": "송크란 (태국 전통 설)",
+        "Coronation Day": "대관식 기념일",
+        "Visakha Bucha": "위사카 부차 (부처님 오신 날)",
+        "HM Queen Suthida's Birthday": "수티다 왕비 생일",
+        "Asarnha Bucha": "아살하 부차",
+        "Buddhist Lent Day": "카오판사 (안거 시작일)",
+        "HM King Maha Vajiralongkorn's Birthday": "바지랄롱콘 국왕 생일",
+        "HM Queen Sirikit The Queen Mother's Birthday": "시리낏 왕대비 생일",
+        "HM Queen Sirikit The Queen Mother's Birthday Anniversary": "시리낏 왕대비 탄신 기념일",
+        "HM Queen Sirikit The Queen Mother's Royal Cremation Ceremony": "시리낏 왕대비 국장(다비식) 특별 휴일",
+        "National Mother's Day": "어머니의 날",
+        "HM King Chulalongkorn Memorial Day": "출라롱콘의 날",
+        "HM King Bhumibol Adulyadej Memorial Day": "푸미폰 국왕 서거 기념일",
+        "HM King Bhumibol Adulyadej the Great's Birthday": "푸미폰 국왕 생일",
+        "National Day": "국가의 날",
+        "National Father's Day": "아버지의 날",
+        "Constitution Day": "헌법의 날",
+        "New Year's Eve": "신정 전야",
+        "Bridge Public Holiday": "브릿지 공휴일"
+      }
+    },
+    "CA": {
+      "names": {
+        "New Year's Day": "신정",
+        "Good Friday": "성금요일",
+        "Victoria Day": "빅토리아 데이",
+        "Canada Day": "캐나다 데이",
+        "Labor Day": "노동절",
+        "National Day for Truth and Reconciliation": "진실과 화해의 날",
+        "Thanksgiving Day": "추수감사절",
+        "Remembrance Day": "현충일",
+        "Christmas Day": "크리스마스",
+        "Boxing Day": "박싱데이"
+      }
+    },
+    "BR": {
+      "names": {
+        "Universal Fraternization Day": "신정",
+        "Good Friday": "성금요일",
+        "Tiradentes' Day": "티라덴테스의 날",
+        "Worker's Day": "노동절",
+        "Independence Day": "독립기념일",
+        "Our Lady of Aparecida": "아파레시다 성모님의 날",
+        "All Souls' Day": "모든 영혼의 날",
+        "Republic Proclamation Day": "공화국 선포일",
+        "National Day of Zumbi and Black Awareness": "흑인 의식의 날",
+        "Christmas Day": "크리스마스"
+      }
+    },
+    "TW": {
+      "names": {
+        "Founding Day of the Republic of China": "중화민국 건국기념일",
+        "Chinese New Year's Eve": "설날 전야",
+        "Chinese New Year": "설날",
+        "Peace Memorial Day": "평화기념일",
+        "Children's Day": "어린이날",
+        "Tomb-Sweeping Day": "청명절",
+        "Labor Day": "노동절",
+        "Dragon Boat Festival": "단오절",
+        "Mid-Autumn Festival": "중추절",
+        "Confucius' Birthday": "공자 탄신 기념일 (스승의 날)",
+        "National Day": "국경일",
+        "Taiwan Restoration and Guningtou Victory Memorial Day": "대만 광복 및 구닝터우 대첩 기념일",
+        "Constitution Day": "헌법기념일"
+      },
+      "dayBeforeRepeat": {
+        "Chinese New Year's Eve": "섣달그믐 전날 (설 연휴)"
+      }
+    }
+  }
+}

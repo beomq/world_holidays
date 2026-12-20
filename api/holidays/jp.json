@@ -1,7 +1,7 @@
 {
   "country": "JP",
   "countryName": "Japan",
-  "lastUpdated": "2026-08-21T00:00:00.000Z",
+  "lastUpdated": "2026-12-20T00:00:00.000Z",
   "supportedYears": [
     2024,
     2025,
@@ -9,7 +9,7 @@
     2027,
     2028
   ],
-  "totalHolidays": 90,
+  "totalHolidays": 91,
   "holidays": [
     {
       "name": "New Year's Day",
@@ -117,6 +117,15 @@
       "description": {
         "en": "Sea Day",
         "ko": "바다의 날"
+      }
+    },
+    {
+      "name": "Mountain Day",
+      "date": "2024-08-11",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Mountain Day",
+        "ko": "산의 날"
       }
     },
     {
@@ -530,7 +539,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day",
-        "ko": "New Year's Day"
+        "ko": "신정"
       }
     },
     {
@@ -539,7 +548,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Coming of Age Day",
-        "ko": "Coming of Age Day"
+        "ko": "성인의 날"
       }
     },
     {
@@ -548,7 +557,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Foundation Day",
-        "ko": "Foundation Day"
+        "ko": "건국기념의 날"
       }
     },
     {
@@ -557,7 +566,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Emperor's Birthday",
-        "ko": "Emperor's Birthday"
+        "ko": "천황 생일"
       }
     },
     {
@@ -566,7 +575,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Vernal Equinox Day",
-        "ko": "Vernal Equinox Day"
+        "ko": "춘분의 날"
       }
     },
     {
@@ -575,7 +584,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Substitute Holiday",
-        "ko": "Substitute Holiday"
+        "ko": "춘분의 날 대체 휴일"
       }
     },
     {
@@ -584,7 +593,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Showa Day",
-        "ko": "Showa Day"
+        "ko": "쇼와의 날"
       }
     },
     {
@@ -593,7 +602,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Constitution Day",
-        "ko": "Constitution Day"
+        "ko": "헌법기념일"
       }
     },
     {
@@ -602,7 +611,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Greenery Day",
-        "ko": "Greenery Day"
+        "ko": "녹색의 날"
       }
     },
     {
@@ -611,7 +620,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Children's Day",
-        "ko": "Children's Day"
+        "ko": "어린이날"
       }
     },
     {
@@ -620,7 +629,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Marine Day",
-        "ko": "Marine Day"
+        "ko": "바다의 날"
       }
     },
     {
@@ -629,7 +638,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Mountain Day",
-        "ko": "Mountain Day"
+        "ko": "산의 날"
       }
     },
     {
@@ -638,7 +647,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Respect for the Aged Day",
-        "ko": "Respect for the Aged Day"
+        "ko": "경로의 날"
       }
     },
     {
@@ -647,7 +656,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Autumnal Equinox Day",
-        "ko": "Autumnal Equinox Day"
+        "ko": "추분의 날"
       }
     },
     {
@@ -656,7 +665,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Sports Day",
-        "ko": "Sports Day"
+        "ko": "체육의 날"
       }
     },
     {
@@ -665,7 +674,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Culture Day",
-        "ko": "Culture Day"
+        "ko": "문화의 날"
       }
     },
     {
@@ -674,7 +683,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Labor Thanksgiving Day",
-        "ko": "Labor Thanksgiving Day"
+        "ko": "근로감사의 날"
       }
     },
     {
@@ -683,7 +692,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day",
-        "ko": "New Year's Day"
+        "ko": "신정"
       }
     },
     {
@@ -692,7 +701,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Coming of Age Day",
-        "ko": "Coming of Age Day"
+        "ko": "성인의 날"
       }
     },
     {
@@ -701,7 +710,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Foundation Day",
-        "ko": "Foundation Day"
+        "ko": "건국기념의 날"
       }
     },
     {
@@ -710,7 +719,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Emperor's Birthday",
-        "ko": "Emperor's Birthday"
+        "ko": "천황 생일"
       }
     },
     {
@@ -719,7 +728,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Vernal Equinox Day",
-        "ko": "Vernal Equinox Day"
+        "ko": "춘분의 날"
       }
     },
     {
@@ -728,7 +737,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Showa Day",
-        "ko": "Showa Day"
+        "ko": "쇼와의 날"
       }
     },
     {
@@ -737,7 +746,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Constitution Day",
-        "ko": "Constitution Day"
+        "ko": "헌법기념일"
       }
     },
     {
@@ -746,7 +755,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Greenery Day",
-        "ko": "Greenery Day"
+        "ko": "녹색의 날"
       }
     },
     {
@@ -755,7 +764,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Children's Day",
-        "ko": "Children's Day"
+        "ko": "어린이날"
       }
     },
     {
@@ -764,7 +773,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Marine Day",
-        "ko": "Marine Day"
+        "ko": "바다의 날"
       }
     },
     {
@@ -773,7 +782,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Mountain Day",
-        "ko": "Mountain Day"
+        "ko": "산의 날"
       }
     },
     {
@@ -782,7 +791,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Respect for the Aged Day",
-        "ko": "Respect for the Aged Day"
+        "ko": "경로의 날"
       }
     },
     {
@@ -791,7 +800,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Autumnal Equinox Day",
-        "ko": "Autumnal Equinox Day"
+        "ko": "추분의 날"
       }
     },
     {
@@ -800,7 +809,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Sports Day",
-        "ko": "Sports Day"
+        "ko": "체육의 날"
       }
     },
     {
@@ -809,7 +818,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Culture Day",
-        "ko": "Culture Day"
+        "ko": "문화의 날"
       }
     },
     {
@@ -818,7 +827,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Labor Thanksgiving Day",
-        "ko": "Labor Thanksgiving Day"
+        "ko": "근로감사의 날"
       }
     }
   ]

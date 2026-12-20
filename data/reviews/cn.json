@@ -1,0 +1,392 @@
+{
+  "country": "CN",
+  "years": {
+    "2024": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.gov.cn/zhengce/content/202310/content_6911527.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "国办发明电〔2023〕7号 (2023-10-25): every 2024 放假调休 range and 上班 day"
+        },
+        {
+          "url": "https://www.gov.cn/zhengce/content/202411/content_6986380.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "国令第795号, 全国年节及纪念日放假办法 as amended 2024-11-10 (in force 2025-01-01): Art.2 nationwide days, Art.3 partial-citizen days (women, youth, children, active servicemen), Art.6 补假 rule"
+        }
+      ],
+      "dates": [
+        "2024-01-01",
+        {
+          "start": "2024-02-10",
+          "end": "2024-02-17"
+        },
+        {
+          "start": "2024-04-04",
+          "end": "2024-04-06"
+        },
+        {
+          "start": "2024-05-01",
+          "end": "2024-05-05"
+        },
+        "2024-06-10",
+        {
+          "start": "2024-09-15",
+          "end": "2024-09-17"
+        },
+        {
+          "start": "2024-10-01",
+          "end": "2024-10-07"
+        }
+      ],
+      "excluded": [
+        {
+          "date": "2024-02-04",
+          "reason": "调休上班 make-up working day in 国办发明电〔2023〕7号"
+        },
+        {
+          "date": "2024-02-09",
+          "reason": "除夕: the 2024 notice only encourages employers to let staff rest; 除夕 became statutory from 2025"
+        },
+        {
+          "date": "2024-02-18",
+          "reason": "调休上班 make-up working day in 国办发明电〔2023〕7号"
+        },
+        {
+          "date": "2024-03-08",
+          "reason": "International Women's Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2024-04-07",
+          "reason": "调休上班 make-up working day in 国办发明电〔2023〕7号"
+        },
+        {
+          "date": "2024-04-28",
+          "reason": "调休上班 make-up working day in 国办发明电〔2023〕7号"
+        },
+        {
+          "date": "2024-05-11",
+          "reason": "调休上班 make-up working day in 国办发明电〔2023〕7号"
+        },
+        {
+          "date": "2024-08-01",
+          "reason": "Army Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2024-09-14",
+          "reason": "调休上班 make-up working day in 国办发明电〔2023〕7号"
+        },
+        {
+          "date": "2024-09-29",
+          "reason": "调休上班 make-up working day in 国办发明电〔2023〕7号"
+        },
+        {
+          "date": "2024-10-12",
+          "reason": "调休上班 make-up working day in 国办发明电〔2023〕7号"
+        }
+      ]
+    },
+    "2025": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.gov.cn/gongbao/2024/issue_11726/202411/content_6989767.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "国办发明电〔2024〕12号 (2024-11-12): every 2025 放假调休 range and 上班 day"
+        },
+        {
+          "url": "https://www.gov.cn/zhengce/content/202411/content_6986380.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "国令第795号, 全国年节及纪念日放假办法 as amended 2024-11-10 (in force 2025-01-01): Art.2 nationwide days, Art.3 partial-citizen days (women, youth, children, active servicemen), Art.6 补假 rule"
+        }
+      ],
+      "dates": [
+        "2025-01-01",
+        {
+          "start": "2025-01-28",
+          "end": "2025-02-04"
+        },
+        {
+          "start": "2025-04-04",
+          "end": "2025-04-06"
+        },
+        {
+          "start": "2025-05-01",
+          "end": "2025-05-05"
+        },
+        {
+          "start": "2025-05-31",
+          "end": "2025-06-02"
+        },
+        {
+          "start": "2025-10-01",
+          "end": "2025-10-08"
+        }
+      ],
+      "excluded": [
+        {
+          "date": "2025-01-26",
+          "reason": "调休上班 make-up working day in 国办发明电〔2024〕12号"
+        },
+        {
+          "date": "2025-02-08",
+          "reason": "调休上班 make-up working day in 国办发明电〔2024〕12号"
+        },
+        {
+          "date": "2025-03-08",
+          "reason": "International Women's Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2025-04-27",
+          "reason": "调休上班 make-up working day in 国办发明电〔2024〕12号"
+        },
+        {
+          "date": "2025-08-01",
+          "reason": "Army Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2025-09-28",
+          "reason": "调休上班 make-up working day in 国办发明电〔2024〕12号"
+        },
+        {
+          "date": "2025-10-11",
+          "reason": "调休上班 make-up working day in 国办发明电〔2024〕12号"
+        }
+      ],
+      "differences": [
+        {
+          "direction": "curatedOnly",
+          "date": "2025-10-06",
+          "name": "National Day Golden Week Holiday",
+          "reason": "八月十五 falls inside the merged 国庆节、中秋节 range 10/1-10/8: the day keeps both the National Day block record and the Mid-Autumn Festival record; the baseline lists Mid-Autumn only",
+          "sourceIndex": 0
+        }
+      ]
+    },
+    "2026": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.gov.cn/gongbao/2025/issue_12406/202511/content_7048922.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "国办发明电〔2025〕7号 (2025-11-04): every 2026 放假调休 range and 上班 day"
+        },
+        {
+          "url": "https://www.gov.cn/zhengce/content/202411/content_6986380.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "国令第795号, 全国年节及纪念日放假办法 as amended 2024-11-10 (in force 2025-01-01): Art.2 nationwide days, Art.3 partial-citizen days (women, youth, children, active servicemen), Art.6 补假 rule"
+        }
+      ],
+      "dates": [
+        {
+          "start": "2026-01-01",
+          "end": "2026-01-03"
+        },
+        {
+          "start": "2026-02-15",
+          "end": "2026-02-23"
+        },
+        {
+          "start": "2026-04-04",
+          "end": "2026-04-06"
+        },
+        {
+          "start": "2026-05-01",
+          "end": "2026-05-05"
+        },
+        {
+          "start": "2026-06-19",
+          "end": "2026-06-21"
+        },
+        {
+          "start": "2026-09-25",
+          "end": "2026-09-27"
+        },
+        {
+          "start": "2026-10-01",
+          "end": "2026-10-07"
+        }
+      ],
+      "excluded": [
+        {
+          "date": "2026-01-04",
+          "reason": "调休上班 make-up working day in 国办发明电〔2025〕7号"
+        },
+        {
+          "date": "2026-02-14",
+          "reason": "调休上班 make-up working day in 国办发明电〔2025〕7号"
+        },
+        {
+          "date": "2026-02-28",
+          "reason": "调休上班 make-up working day in 国办发明电〔2025〕7号"
+        },
+        {
+          "date": "2026-03-08",
+          "reason": "International Women's Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2026-05-09",
+          "reason": "调休上班 make-up working day in 国办发明电〔2025〕7号"
+        },
+        {
+          "date": "2026-06-01",
+          "reason": "Children's Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2026-08-01",
+          "reason": "Army Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2026-09-20",
+          "reason": "调休上班 make-up working day in 国办发明电〔2025〕7号"
+        },
+        {
+          "date": "2026-10-10",
+          "reason": "调休上班 make-up working day in 国办发明电〔2025〕7号"
+        }
+      ]
+    },
+    "2027": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "国办发明电〔2026〕10号 (2026-11-05): every 2027 放假调休 range and 上班 day"
+        },
+        {
+          "url": "https://www.gov.cn/zhengce/content/202411/content_6986380.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "国令第795号, 全国年节及纪念日放假办法 as amended 2024-11-10 (in force 2025-01-01): Art.2 nationwide days, Art.3 partial-citizen days (women, youth, children, active servicemen), Art.6 补假 rule"
+        }
+      ],
+      "dates": [
+        {
+          "start": "2027-01-01",
+          "end": "2027-01-03"
+        },
+        {
+          "start": "2027-02-05",
+          "end": "2027-02-13"
+        },
+        {
+          "start": "2027-04-03",
+          "end": "2027-04-05"
+        },
+        {
+          "start": "2027-05-01",
+          "end": "2027-05-05"
+        },
+        "2027-06-09",
+        "2027-09-15",
+        {
+          "start": "2027-10-01",
+          "end": "2027-10-07"
+        }
+      ],
+      "excluded": [
+        {
+          "date": "2027-01-31",
+          "reason": "调休上班 make-up working day in 国办发明电〔2026〕10号"
+        },
+        {
+          "date": "2027-02-14",
+          "reason": "调休上班 make-up working day in 国办发明电〔2026〕10号"
+        },
+        {
+          "date": "2027-03-08",
+          "reason": "International Women's Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2027-05-08",
+          "reason": "调休上班 make-up working day in 国办发明电〔2026〕10号"
+        },
+        {
+          "date": "2027-06-01",
+          "reason": "Children's Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2027-08-01",
+          "reason": "Army Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2027-09-26",
+          "reason": "调休上班 make-up working day in 国办发明电〔2026〕10号"
+        },
+        {
+          "date": "2027-10-09",
+          "reason": "调休上班 make-up working day in 国办发明电〔2026〕10号"
+        }
+      ]
+    },
+    "2028": {
+      "status": "provisional",
+      "sources": [
+        {
+          "url": "https://www.gov.cn/zhengce/content/202411/content_6986380.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "国令第795号 Art.2 statutory days only. The 2028 State Council 放假调休 notice is not verified as of 2026-12-20, so the 调休 ranges and the Art.6 补假 dates for 1/1 (Sat), 端午 5/28 (Sun) and 10/1 (Sun) are open"
+        },
+        {
+          "url": "https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lunar and solar-term dates: 除夕 2028-01-25, 正月初一 2028-01-26, 清明 2028-04-04, 五月初五 2028-05-28, 八月十五 2028-10-03"
+        }
+      ],
+      "dates": [
+        "2028-01-01",
+        {
+          "start": "2028-01-25",
+          "end": "2028-01-28"
+        },
+        "2028-04-04",
+        {
+          "start": "2028-05-01",
+          "end": "2028-05-02"
+        },
+        "2028-05-28",
+        {
+          "start": "2028-10-01",
+          "end": "2028-10-03"
+        }
+      ],
+      "excluded": [
+        {
+          "date": "2028-03-08",
+          "reason": "International Women's Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2028-06-01",
+          "reason": "Children's Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        },
+        {
+          "date": "2028-08-01",
+          "reason": "Army Day: 国令第795号 Art.3 partial-citizen day, no nationwide day off and no 补假 on weekends"
+        }
+      ],
+      "differences": [
+        {
+          "direction": "baselineOnly",
+          "date": "2028-01-03",
+          "name": "New Year's Day (observed)",
+          "reason": "New Year's Day 2028-01-01 is a Saturday. 国令第795号 Art.6 only requires a 补假 \"在工作日\" when a nationwide holiday falls on a Saturday or Sunday; which workday is fixed by the State Council's annual 放假调休 notice, and the 2028 notice is not verified as of 2026-12-20. python-holidays picks the next weekday. Neither a confirmed holiday nor a confirmed working day, so the date is in neither dates nor excluded",
+          "sourceIndex": 0
+        },
+        {
+          "direction": "baselineOnly",
+          "date": "2028-05-29",
+          "name": "Dragon Boat Festival (observed)",
+          "reason": "端午 (五月初五) 2028-05-28 is a Sunday. 国令第795号 Art.6 only requires a 补假 \"在工作日\" when a nationwide holiday falls on a Saturday or Sunday; which workday is fixed by the State Council's annual 放假调休 notice, and the 2028 notice is not verified as of 2026-12-20. python-holidays picks the next weekday. Neither a confirmed holiday nor a confirmed working day, so the date is in neither dates nor excluded",
+          "sourceIndex": 0
+        },
+        {
+          "direction": "baselineOnly",
+          "date": "2028-10-04",
+          "name": "National Day (observed)",
+          "reason": "国庆节 10/1-10/3 2028 starts on a Sunday. 国令第795号 Art.6 only requires a 补假 \"在工作日\" when a nationwide holiday falls on a Saturday or Sunday; which workday is fixed by the State Council's annual 放假调休 notice, and the 2028 notice is not verified as of 2026-12-20. python-holidays picks the next weekday. Neither a confirmed holiday nor a confirmed working day, so the date is in neither dates nor excluded",
+          "sourceIndex": 0
+        }
+      ]
+    }
+  }
+}

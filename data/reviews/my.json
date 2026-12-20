@@ -1,0 +1,200 @@
+{
+  "country": "MY",
+  "years": {
+    "2024": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.kabinet.gov.my/storage/2024/11/hka_2024.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Jadual Hari Kelepasan Am Persekutuan 2024 (Prime Minister's Department): every federal row with its 16 state/federal-territory columns. Second day of Chinese New Year is not observed in Kelantan and Terengganu, Deepavali not in Sarawak; both are federal rows and are kept. Hari Raya Qurban day 2 is ticked only for Kelantan and Terengganu (state-only). Replacement days follow Act 369 s.2-3 (weekly holiday Sunday or Friday by state; a state may gazette otherwise), differ between states and are not in the federal table. Malaysia Day and Maulidur Rasul are two rows on 16 Sep 2024."
+        },
+        {
+          "url": "https://www.kabinet.gov.my/storage/2024/11/1951_12_31_akta369.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Akta Hari Kelepasan 1951 (Act 369): s.1(2) applies it to the Peninsular states only (s.2 includes the Federal Territories); s.2 defines the weekly holiday as Sunday or, in states that take Friday, Friday; s.3 makes the First Schedule days public holidays and moves one that falls on the weekly holiday to the next day unless the state authority (or the Minister for a Federal Territory) gazettes otherwise. A replacement day therefore depends on the state and is not one nationwide date. The First Schedule names the federal days without calendar dates (Chinese New Year one day in Kelantan and Terengganu, two elsewhere; Hari Raya Haji two days in Kelantan and Terengganu, one elsewhere)."
+        }
+      ],
+      "dates": [
+        {"start": "2024-02-10", "end": "2024-02-11"},
+        {"start": "2024-04-10", "end": "2024-04-11"},
+        "2024-05-01",
+        "2024-05-22",
+        "2024-06-03",
+        "2024-06-17",
+        "2024-07-07",
+        "2024-08-31",
+        "2024-09-16",
+        "2024-10-31",
+        "2024-12-25"
+      ],
+      "excluded": [
+        {"date": "2024-02-12", "reason": "Replacement for Chinese New Year day 2 (Sun 11 Feb): Act 369 s.3 applies it only where Sunday is the weekly holiday (s.2) and a state may gazette otherwise; not one nationwide date and not in the federal table"},
+        {"date": "2024-06-18", "reason": "Hari Raya Qurban day 2: state-only, ticked for Kelantan and Terengganu only"}
+      ],
+      "differences": [
+        {
+          "direction": "curatedOnly",
+          "date": "2024-09-16",
+          "name": "Malaysia Day",
+          "reason": "The federal table lists Hari Malaysia and Maulidur Rasul as two rows on 16 Sep 2024; the calculated baseline joins them into one row, so the output has one row more on that date",
+          "sourceIndex": 0
+        }
+      ]
+    },
+    "2025": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.kabinet.gov.my/storage/2024/11/hka_2025.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Jadual Hari Kelepasan Am Persekutuan 2025: every federal row with its 16 state/federal-territory columns; Hari Raya Puasa day 3 and Hari Raya Qurban day 2 are state rows; Sunday replacement days are not in the federal table"
+        },
+        {
+          "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kesuma-sambut-baik-cuti-tambahan-sempena-hari-malaysia-2025/",
+          "verifiedOn": "2026-12-20",
+          "scope": "RTM, 23 Jul 2025: Monday 15 Sep 2025 declared an additional public holiday (cuti kelepasan am tambahan) for Malaysia Day"
+        },
+        {
+          "url": "https://www.kabinet.gov.my/storage/2024/11/1951_12_31_akta369.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Akta Hari Kelepasan 1951 (Act 369): s.1(2) applies it to the Peninsular states only (s.2 includes the Federal Territories); s.2 defines the weekly holiday as Sunday or, in states that take Friday, Friday; s.3 makes the First Schedule days public holidays and moves one that falls on the weekly holiday to the next day unless the state authority (or the Minister for a Federal Territory) gazettes otherwise. A replacement day therefore depends on the state and is not one nationwide date. The First Schedule names the federal days without calendar dates (Chinese New Year one day in Kelantan and Terengganu, two elsewhere; Hari Raya Haji two days in Kelantan and Terengganu, one elsewhere)."
+        }
+      ],
+      "dates": [
+        {"start": "2025-01-29", "end": "2025-01-30"},
+        {"start": "2025-03-31", "end": "2025-04-01"},
+        "2025-05-01",
+        "2025-05-12",
+        "2025-06-02",
+        "2025-06-07",
+        "2025-06-27",
+        "2025-08-31",
+        "2025-09-05",
+        {"start": "2025-09-15", "end": "2025-09-16"},
+        "2025-10-20",
+        "2025-12-25"
+      ],
+      "excluded": [
+        {"date": "2025-04-02", "reason": "Hari Raya Puasa day 3: state row (N), not federal"},
+        {"date": "2025-06-08", "reason": "Hari Raya Qurban day 2: state-only, ticked for Kelantan and Terengganu only"},
+        {"date": "2025-09-01", "reason": "Replacement for National Day (Sun 31 Aug): Act 369 s.3 applies it only where Sunday is the weekly holiday (s.2) and a state may gazette otherwise; not one nationwide date and not in the federal table"}
+      ]
+    },
+    "2026": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.kabinet.gov.my/storage/2025/08/HKA-2026.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Jadual Hari Kelepasan Am Persekutuan 2026: every federal row with its 16 state/federal-territory columns (Wesak 31 May, Agong's birthday 1 Jun, Maulidur Rasul 25 Aug, Deepavali 8 Nov); Hari Raya Qurban day 2 is state-only; Sunday replacement days (23 Mar, 2 Jun, 9 Nov) are not in the federal table and differ by state"
+        },
+        {
+          "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/pm-umum-cuti-tambahan-hari-raya-aidifitri/",
+          "verifiedOn": "2026-12-20",
+          "scope": "RTM, 15 Mar 2026: the Prime Minister announced one additional Aidilfitri holiday, on Friday if Hari Raya falls on Saturday"
+        },
+        {
+          "url": "https://www.bernama.com/bm/news.php?id=2534743",
+          "verifiedOn": "2026-12-20",
+          "scope": "Bernama, 15 Mar 2026: same rule; if Hari Raya is Saturday 21 Mar the additional holiday is Friday 20 Mar"
+        },
+        {
+          "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/umat-islam-di-malaysia-sambut-aidilfitri-pada-sabtu-21-mac/",
+          "verifiedOn": "2026-12-20",
+          "scope": "RTM, 19 Mar 2026: the Keeper of the Rulers' Seal declared Hari Raya Aidilfitri on Saturday 21 Mar 2026 nationwide"
+        },
+        {
+          "url": "https://www.kabinet.gov.my/storage/2024/11/1951_12_31_akta369.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Akta Hari Kelepasan 1951 (Act 369): s.1(2) applies it to the Peninsular states only (s.2 includes the Federal Territories); s.2 defines the weekly holiday as Sunday or, in states that take Friday, Friday; s.3 makes the First Schedule days public holidays and moves one that falls on the weekly holiday to the next day unless the state authority (or the Minister for a Federal Territory) gazettes otherwise. A replacement day therefore depends on the state and is not one nationwide date. The First Schedule names the federal days without calendar dates (Chinese New Year one day in Kelantan and Terengganu, two elsewhere; Hari Raya Haji two days in Kelantan and Terengganu, one elsewhere)."
+        }
+      ],
+      "dates": [
+        {"start": "2026-02-17", "end": "2026-02-18"},
+        {"start": "2026-03-20", "end": "2026-03-22"},
+        "2026-05-01",
+        "2026-05-27",
+        {"start": "2026-05-31", "end": "2026-06-01"},
+        "2026-06-17",
+        "2026-08-25",
+        "2026-08-31",
+        "2026-09-16",
+        "2026-11-08",
+        "2026-12-25"
+      ],
+      "excluded": [
+        {"date": "2026-03-23", "reason": "Replacement for Hari Raya Puasa day 2 (Sun 22 Mar): Act 369 s.2-3, Sunday-rest states only and states may differ (Johor used 24 Mar); not in the federal table"},
+        {"date": "2026-05-28", "reason": "Hari Raya Qurban day 2: state-only, ticked for Kelantan and Terengganu only"},
+        {"date": "2026-06-02", "reason": "Replacement for Wesak (Sun 31 May; 1 Jun is already the Agong's birthday): Act 369 s.2-3, Sunday-rest states only; not one nationwide date and not in the federal table"},
+        {"date": "2026-11-09", "reason": "Replacement for Deepavali (Sun 8 Nov): Act 369 s.2-3, Sunday-rest states only; not one nationwide date and not in the federal table"}
+      ]
+    },
+    "2027": {
+      "status": "provisional",
+      "sources": [
+        {
+          "url": "https://www.kabinet.gov.my/storage/2026/08/HKA_2027.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Jadual Hari Kelepasan Am Persekutuan 2027 (published Aug 2026). Rows marked * 'Tertakluk kepada perubahan' (subject to change): Hari Raya Puasa 10-11 Mar, Hari Raya Qurban 17 May, Deepavali 28 Oct; these stay in the output but are not asserted until the Keeper of the Rulers' Seal confirms them. Awal Muharram 6 Jun is also left unasserted because the asterisk column of that row did not extract. Hari Raya Qurban day 2 (18 May) is state-only; Sunday replacements (8 Feb, 16 Aug) are state-dependent."
+        },
+        {
+          "url": "https://www.kabinet.gov.my/storage/2024/11/1951_12_31_akta369.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Akta Hari Kelepasan 1951 (Act 369): s.1(2) applies it to the Peninsular states only (s.2 includes the Federal Territories); s.2 defines the weekly holiday as Sunday or, in states that take Friday, Friday; s.3 makes the First Schedule days public holidays and moves one that falls on the weekly holiday to the next day unless the state authority (or the Minister for a Federal Territory) gazettes otherwise. A replacement day therefore depends on the state and is not one nationwide date. The First Schedule names the federal days without calendar dates (Chinese New Year one day in Kelantan and Terengganu, two elsewhere; Hari Raya Haji two days in Kelantan and Terengganu, one elsewhere)."
+        }
+      ],
+      "dates": [
+        {"start": "2027-02-06", "end": "2027-02-07"},
+        "2027-05-01",
+        "2027-05-20",
+        "2027-06-07",
+        "2027-08-15",
+        "2027-08-31",
+        "2027-09-16",
+        "2027-12-25"
+      ],
+      "excluded": [
+        {"date": "2027-02-08", "reason": "Replacement for Chinese New Year day 2 (Sun 7 Feb): Act 369 s.2-3, Sunday-rest states only; not one nationwide date and not in the federal table"},
+        {"date": "2027-05-18", "reason": "Hari Raya Qurban day 2: state-only, ticked for Kelantan and Terengganu only"},
+        {"date": "2027-08-16", "reason": "Replacement for Maulidur Rasul (Sun 15 Aug): Act 369 s.2-3, Sunday-rest states only; not one nationwide date and not in the federal table"}
+      ],
+      "differences": [
+        {
+          "direction": "curatedOnly",
+          "date": "2027-10-28",
+          "name": "Diwali/Deepavali (estimated)",
+          "reason": "Federal row in HKA 2027 marked subject to change; holidays 0.111 models Deepavali only per state, so the national baseline has no row",
+          "sourceIndex": 0
+        }
+      ]
+    },
+    "2028": {
+      "status": "provisional",
+      "sources": [
+        {
+          "url": "https://www.kabinet.gov.my/hari-kelepasan-am/",
+          "verifiedOn": "2026-12-20",
+          "scope": "Index of federal holiday tables: 2023-2027 only, no 2028 table yet, so no 2028 date is asserted. Every 2028 religious or lunar date in the output is an estimate and carries '(estimated)' in its name (holidays 0.111, except Deepavali: see the difference below). The Sunday replacement for Hari Raya Puasa (29 Feb) is state-dependent and excluded by the same rule as 2024-2027."
+        },
+        {
+          "url": "https://www.kabinet.gov.my/storage/2024/11/1951_12_31_akta369.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Akta Hari Kelepasan 1951 (Act 369): s.1(2) applies it to the Peninsular states only (s.2 includes the Federal Territories); s.2 defines the weekly holiday as Sunday or, in states that take Friday, Friday; s.3 makes the First Schedule days public holidays and moves one that falls on the weekly holiday to the next day unless the state authority (or the Minister for a Federal Territory) gazettes otherwise. A replacement day therefore depends on the state and is not one nationwide date. The First Schedule names the federal days without calendar dates (Chinese New Year one day in Kelantan and Terengganu, two elsewhere; Hari Raya Haji two days in Kelantan and Terengganu, one elsewhere)."
+        }
+      ],
+      "excluded": [
+        {"date": "2028-02-29", "reason": "Estimated replacement for Hari Raya Puasa (Sun 27 Feb): Act 369 s.2-3, Sunday-rest states only; not one nationwide date, excluded as in 2024-2027"}
+      ],
+      "differences": [
+        {
+          "direction": "curatedOnly",
+          "date": "2028-10-17",
+          "name": "Diwali/Deepavali (estimated)",
+          "reason": "Provisional estimate, not an official date (no 2028 federal table on 2026-12-20). Deepavali is a federal row every year (2024-2027 tables), but the national baseline has no row. The holidays 0.111 Malaysian Deepavali table ends in 2027, and its generic fallback gives 15 Nov 2028, a method that contradicts Malaysia's dates in 2006, 2009, 2017 and 2025. 17 Oct follows the 2009 analogue (chaturdashi at sunrise on 17 Oct, observed 2009-10-17). Recheck against the 2028 table.",
+          "sourceIndex": 0
+        }
+      ]
+    }
+  }
+}

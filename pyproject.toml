@@ -24,3 +24,6 @@ typeCheckingMode = "all"
 executionEnvironments = [
   { root = ".", extraPaths = ["tool"] },
 ]
+
+[tool.pytest.ini_options]
+pythonpath = ["tool"]

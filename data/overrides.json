@@ -3,14 +3,14 @@
   "curatedYears": {
     "BR": [2024, 2025, 2026],
     "CA": [2024, 2025, 2026],
-    "CN": [2024, 2025, 2026],
+    "CN": [2024, 2025, 2026, 2027, 2028],
     "JP": [2024, 2025, 2026],
     "KR": [2024, 2025, 2026],
-    "MY": [2024, 2025, 2026],
-    "TH": [2024, 2025, 2026],
+    "MY": [2024, 2025, 2026, 2027, 2028],
+    "TH": [2024, 2025, 2026, 2027],
     "TW": [2024, 2025, 2026],
     "US": [2024, 2025, 2026],
-    "VN": [2024, 2025, 2026]
+    "VN": [2024, 2025, 2026, 2027, 2028]
   },
   "textReplacements": {
     "대체공휴일": "대체 휴일",
@@ -33,6 +33,42 @@
       "source": {
         "url": "https://mediahub.seoul.go.kr/archives/2013251",
         "verifiedOn": "2026-08-21"
+      }
+    },
+    {
+      "country": "TW",
+      "date": "2027-02-04",
+      "name": "Chinese New Year's Eve",
+      "source": {
+        "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202607/f538b1ff-ba60-4c63-9477-10db8e6612d1.csv&nfix=&name=116.csv",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "TW",
+      "date": "2028-01-24",
+      "name": "Chinese New Year's Eve",
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020095",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "TH",
+      "date": "2028-08-12",
+      "name": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
+      "source": {
+        "url": "https://www.soc.go.th/?p=33672",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "TH",
+      "date": "2028-08-14",
+      "name": "HM Queen Sirikit The Queen Mother's Birthday Anniversary (in lieu); National Mother's Day (in lieu)",
+      "source": {
+        "url": "https://www.soc.go.th/?p=33672",
+        "verifiedOn": "2026-12-20"
       }
     }
   ],
@@ -83,6 +119,182 @@
       "source": {
         "url": "https://law.go.kr/LSW/lsRvsDocListP.do?lsId=014112&chrClsCd=010202&lsRvsGubun=all",
         "verifiedOn": "2026-08-21"
+      }
+    },
+    {
+      "country": "TW",
+      "holiday": {
+        "name": "Day before Chinese New Year's Eve",
+        "date": "2027-02-04",
+        "type": "NATIONAL",
+        "description": {
+          "en": "Day before Chinese New Year's Eve",
+          "ko": "섣달그믐 전날 (설 연휴)"
+        }
+      },
+      "source": {
+        "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202607/f538b1ff-ba60-4c63-9477-10db8e6612d1.csv&nfix=&name=116.csv",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "TW",
+      "holiday": {
+        "name": "Day before Chinese New Year's Eve",
+        "date": "2028-01-24",
+        "type": "NATIONAL",
+        "description": {
+          "en": "Day before Chinese New Year's Eve",
+          "ko": "섣달그믐 전날 (설 연휴)"
+        }
+      },
+      "source": {
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020095",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "TH",
+      "holiday": {
+        "name": "HM Queen Sirikit The Queen Mother's Birthday; National Mother's Day",
+        "date": "2028-08-12",
+        "type": "NATIONAL",
+        "description": {
+          "en": "HM Queen Sirikit The Queen Mother's Birthday Anniversary; National Mother's Day",
+          "ko": "시리낏 왕대비 탄신 기념일; 어머니의 날"
+        }
+      },
+      "source": {
+        "url": "https://www.soc.go.th/?p=33672",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "TH",
+      "holiday": {
+        "name": "HM Queen Sirikit The Queen Mother's Birthday (in lieu); National Mother's Day (in lieu)",
+        "date": "2028-08-14",
+        "type": "NATIONAL",
+        "description": {
+          "en": "HM Queen Sirikit The Queen Mother's Birthday Anniversary (in lieu); National Mother's Day (in lieu)",
+          "ko": "시리낏 왕대비 탄신 기념일 대체 휴일; 어머니의 날 대체 휴일"
+        }
+      },
+      "source": {
+        "url": "https://www.soc.go.th/?p=33672",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "KR",
+      "holiday": {
+        "name": "New Year's Day",
+        "date": "2027-01-01",
+        "type": "NATIONAL",
+        "description": {
+          "en": "New Year's Day",
+          "ko": "신정"
+        }
+      },
+      "source": {
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "KR",
+      "holiday": {
+        "name": "Buddha's Birthday",
+        "date": "2027-05-13",
+        "type": "NATIONAL",
+        "description": {
+          "en": "Buddha's Birthday",
+          "ko": "부처님 오신 날"
+        }
+      },
+      "source": {
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "KR",
+      "holiday": {
+        "name": "New Year's Day",
+        "date": "2028-01-01",
+        "type": "NATIONAL",
+        "description": {
+          "en": "New Year's Day",
+          "ko": "신정"
+        }
+      },
+      "source": {
+        "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B4%80%EA%B3%B5%EC%84%9C%EC%9D%98%EA%B3%B5%ED%9C%B4%EC%9D%BC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "KR",
+      "holiday": {
+        "name": "National Assembly Election Day",
+        "date": "2028-04-12",
+        "type": "NATIONAL",
+        "description": {
+          "en": "National Assembly Election Day",
+          "ko": "제23대 국회의원 선거일"
+        }
+      },
+      "source": {
+        "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "KR",
+      "holiday": {
+        "name": "Buddha's Birthday",
+        "date": "2028-05-02",
+        "type": "NATIONAL",
+        "description": {
+          "en": "Buddha's Birthday",
+          "ko": "부처님 오신 날"
+        }
+      },
+      "source": {
+        "url": "https://astro.kasi.re.kr/life/post/calendarData?year=2028",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "CA",
+      "holiday": {
+        "name": "Labor Day",
+        "date": "2027-09-06",
+        "type": "NATIONAL",
+        "description": {
+          "en": "Labour Day",
+          "ko": "노동절"
+        }
+      },
+      "source": {
+        "url": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+        "verifiedOn": "2026-12-20"
+      }
+    },
+    {
+      "country": "CA",
+      "holiday": {
+        "name": "Labor Day",
+        "date": "2028-09-04",
+        "type": "NATIONAL",
+        "description": {
+          "en": "Labour Day",
+          "ko": "노동절"
+        }
+      },
+      "source": {
+        "url": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+        "verifiedOn": "2026-12-20"
       }
     }
   ]

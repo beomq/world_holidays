@@ -1,0 +1,369 @@
+{
+  "country": "BR",
+  "years": {
+    "2024": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 662/1949 art.1 (red. Lei 10.607/2002): 1/1, 21/4, 1/5, 7/9, 2/11, 15/11, 25/12"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 6.802/1980: 12/10 Nossa Senhora Aparecida"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 14.759/2023: 20/11 Dia Nacional de Zumbi e da Consciência Negra"
+        },
+        {
+          "url": "https://www.in.gov.br/en/web/dou/-/portaria-mgi-n-8.617-de-26-de-dezembro-de-2023-533937211",
+          "verifiedOn": "2026-12-20",
+          "scope": "Portaria MGI 8.617/2023 (DOU 28/12/2023), art.1: feriados nacionais e pontos facultativos 2024"
+        }
+      ],
+      "dates": [
+        "2024-01-01",
+        "2024-03-29",
+        "2024-04-21",
+        "2024-05-01",
+        "2024-09-07",
+        "2024-10-12",
+        "2024-11-02",
+        "2024-11-15",
+        "2024-11-20",
+        "2024-12-25"
+      ],
+      "excluded": [
+        {
+          "date": "2024-02-12",
+          "reason": "ponto facultativo (not feriado nacional): Carnaval"
+        },
+        {
+          "date": "2024-02-13",
+          "reason": "ponto facultativo (not feriado nacional): Carnaval"
+        },
+        {
+          "date": "2024-02-14",
+          "reason": "ponto facultativo (not feriado nacional): Quarta-Feira de Cinzas (até 14h)"
+        },
+        {
+          "date": "2024-05-30",
+          "reason": "ponto facultativo (not feriado nacional): Corpus Christi"
+        },
+        {
+          "date": "2024-05-31",
+          "reason": "ponto facultativo (not feriado nacional): ponto facultativo (ponte)"
+        },
+        {
+          "date": "2024-10-28",
+          "reason": "ponto facultativo (not feriado nacional): Dia do Servidor Público federal"
+        },
+        {
+          "date": "2024-12-24",
+          "reason": "ponto facultativo (not feriado nacional): Véspera do Natal (após 14h)"
+        },
+        {
+          "date": "2024-12-31",
+          "reason": "ponto facultativo (not feriado nacional): Véspera do Ano Novo (após 14h)"
+        }
+      ]
+    },
+    "2025": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 662/1949 art.1 (red. Lei 10.607/2002): 1/1, 21/4, 1/5, 7/9, 2/11, 15/11, 25/12"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 6.802/1980: 12/10 Nossa Senhora Aparecida"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 14.759/2023: 20/11 Dia Nacional de Zumbi e da Consciência Negra"
+        },
+        {
+          "url": "https://www.gov.br/inpe/pt-br/repositorio-de-arquivos/cogrh-informa_007-anexo-portaria-mgi-no-9-783-de-27-de-dezembro-de-2024.pdf",
+          "verifiedOn": "2026-12-20",
+          "scope": "Portaria MGI 9.783/2024 (DOU 30/12/2024 ed.250 s.1 p.794), art.1: feriados nacionais e pontos facultativos 2025"
+        }
+      ],
+      "dates": [
+        "2025-01-01",
+        "2025-04-18",
+        "2025-04-21",
+        "2025-05-01",
+        "2025-09-07",
+        "2025-10-12",
+        "2025-11-02",
+        "2025-11-15",
+        "2025-11-20",
+        "2025-12-25"
+      ],
+      "excluded": [
+        {
+          "date": "2025-03-03",
+          "reason": "ponto facultativo (not feriado nacional): Carnaval"
+        },
+        {
+          "date": "2025-03-04",
+          "reason": "ponto facultativo (not feriado nacional): Carnaval"
+        },
+        {
+          "date": "2025-03-05",
+          "reason": "ponto facultativo (not feriado nacional): Quarta-Feira de Cinzas (até 14h)"
+        },
+        {
+          "date": "2025-06-19",
+          "reason": "ponto facultativo (not feriado nacional): Corpus Christi"
+        },
+        {
+          "date": "2025-06-20",
+          "reason": "ponto facultativo (not feriado nacional): ponto facultativo (ponte)"
+        },
+        {
+          "date": "2025-10-27",
+          "reason": "ponto facultativo (not feriado nacional): Dia do Servidor Público federal (28/10 comemorado dia 27)"
+        },
+        {
+          "date": "2025-10-28",
+          "reason": "ponto facultativo (not feriado nacional): Dia do Servidor Público federal: data nominal, comemorado dia 27"
+        },
+        {
+          "date": "2025-12-24",
+          "reason": "ponto facultativo (not feriado nacional): Véspera do Natal (após 13h)"
+        },
+        {
+          "date": "2025-12-31",
+          "reason": "ponto facultativo (not feriado nacional): Véspera do Ano Novo (após 13h)"
+        }
+      ]
+    },
+    "2026": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 662/1949 art.1 (red. Lei 10.607/2002): 1/1, 21/4, 1/5, 7/9, 2/11, 15/11, 25/12"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 6.802/1980: 12/10 Nossa Senhora Aparecida"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 14.759/2023: 20/11 Dia Nacional de Zumbi e da Consciência Negra"
+        },
+        {
+          "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-11.460-de-29-de-dezembro-de-2025-678388627",
+          "verifiedOn": "2026-12-20",
+          "scope": "Portaria MGI 11.460/2025 (DOU 30/12/2025 ed.248 s.1 p.59), art.1: 10 feriados nacionais + 9 pontos facultativos 2026"
+        },
+        {
+          "url": "https://www.in.gov.br/web/dou/-/portaria-mgi-n-8.821-de-26-de-outubro-de-2026-740421653",
+          "verifiedOn": "2026-12-20",
+          "scope": "Portaria MGI 8.821/2026 (DOU 27/10/2026): ponto facultativo do Dia do Servidor 2026 transferido para 30/10; feriados nacionais inalterados"
+        }
+      ],
+      "dates": [
+        "2026-01-01",
+        "2026-04-03",
+        "2026-04-21",
+        "2026-05-01",
+        "2026-09-07",
+        "2026-10-12",
+        "2026-11-02",
+        "2026-11-15",
+        "2026-11-20",
+        "2026-12-25"
+      ],
+      "excluded": [
+        {
+          "date": "2026-02-16",
+          "reason": "ponto facultativo (not feriado nacional): Carnaval"
+        },
+        {
+          "date": "2026-02-17",
+          "reason": "ponto facultativo (not feriado nacional): Carnaval"
+        },
+        {
+          "date": "2026-02-18",
+          "reason": "ponto facultativo (not feriado nacional): Quarta-Feira de Cinzas (até 14h)"
+        },
+        {
+          "date": "2026-04-20",
+          "reason": "ponto facultativo (not feriado nacional): ponto facultativo (ponte)"
+        },
+        {
+          "date": "2026-06-04",
+          "reason": "ponto facultativo (not feriado nacional): Corpus Christi"
+        },
+        {
+          "date": "2026-06-05",
+          "reason": "ponto facultativo (not feriado nacional): ponto facultativo (ponte)"
+        },
+        {
+          "date": "2026-10-28",
+          "reason": "ponto facultativo (not feriado nacional): Dia do Servidor Público federal: data nominal, transferido p/ 30/10 (Portaria MGI 8.821/2026)"
+        },
+        {
+          "date": "2026-10-30",
+          "reason": "ponto facultativo (not feriado nacional): Dia do Servidor Público federal (transferido, Portaria MGI 8.821/2026)"
+        },
+        {
+          "date": "2026-12-24",
+          "reason": "ponto facultativo (not feriado nacional): Véspera do Natal (após 13h)"
+        },
+        {
+          "date": "2026-12-31",
+          "reason": "ponto facultativo (not feriado nacional): Véspera do Ano Novo (após 13h)"
+        }
+      ]
+    },
+    "2027": {
+      "status": "provisional",
+      "sources": [
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 662/1949 art.1 (red. Lei 10.607/2002): 1/1, 21/4, 1/5, 7/9, 2/11, 15/11, 25/12"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 6.802/1980: 12/10 Nossa Senhora Aparecida"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 14.759/2023: 20/11 Dia Nacional de Zumbi e da Consciência Negra"
+        },
+        {
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias",
+          "verifiedOn": "2026-12-20",
+          "scope": "2027: MGI portaria for 2027 not located on gov.br/in.gov.br as of 2026-12-20; law-fixed dates + Paixão de Cristo (Easter-2) are calculated, Paixão de Cristo national status rests on the future portaria"
+        }
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-03-26",
+        "2027-04-21",
+        "2027-05-01",
+        "2027-09-07",
+        "2027-10-12",
+        "2027-11-02",
+        "2027-11-15",
+        "2027-11-20",
+        "2027-12-25"
+      ],
+      "excluded": [
+        {
+          "date": "2027-02-08",
+          "reason": "Carnaval Monday: no federal law makes it a feriado nacional; designated ponto facultativo in every MGI portaria 2024-2026"
+        },
+        {
+          "date": "2027-02-09",
+          "reason": "Carnaval Tuesday: no federal law makes it a feriado nacional; ponto facultativo in MGI portarias 2024-2026"
+        },
+        {
+          "date": "2027-02-10",
+          "reason": "Quarta-Feira de Cinzas: half-day ponto facultativo, not feriado nacional"
+        },
+        {
+          "date": "2027-05-27",
+          "reason": "Corpus Christi: ponto facultativo federally (municipal religious holiday under Lei 9.093/1995)"
+        },
+        {
+          "date": "2027-10-28",
+          "reason": "Dia do Servidor Público: ponto facultativo for federal servants only"
+        },
+        {
+          "date": "2027-12-24",
+          "reason": "Véspera do Natal: afternoon ponto facultativo only"
+        },
+        {
+          "date": "2027-12-31",
+          "reason": "Véspera do Ano Novo: afternoon ponto facultativo only"
+        }
+      ]
+    },
+    "2028": {
+      "status": "provisional",
+      "sources": [
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 662/1949 art.1 (red. Lei 10.607/2002): 1/1, 21/4, 1/5, 7/9, 2/11, 15/11, 25/12"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 6.802/1980: 12/10 Nossa Senhora Aparecida"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "Lei 14.759/2023: 20/11 Dia Nacional de Zumbi e da Consciência Negra"
+        },
+        {
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias",
+          "verifiedOn": "2026-12-20",
+          "scope": "2028: MGI portaria for 2028 not located on gov.br/in.gov.br as of 2026-12-20; law-fixed dates + Paixão de Cristo (Easter-2) are calculated, Paixão de Cristo national status rests on the future portaria"
+        }
+      ],
+      "dates": [
+        "2028-01-01",
+        "2028-04-14",
+        "2028-04-21",
+        "2028-05-01",
+        "2028-09-07",
+        "2028-10-12",
+        "2028-11-02",
+        "2028-11-15",
+        "2028-11-20",
+        "2028-12-25"
+      ],
+      "excluded": [
+        {
+          "date": "2028-02-28",
+          "reason": "Carnaval Monday: no federal law makes it a feriado nacional; designated ponto facultativo in every MGI portaria 2024-2026"
+        },
+        {
+          "date": "2028-02-29",
+          "reason": "Carnaval Tuesday: no federal law makes it a feriado nacional; ponto facultativo in MGI portarias 2024-2026"
+        },
+        {
+          "date": "2028-03-01",
+          "reason": "Quarta-Feira de Cinzas: half-day ponto facultativo, not feriado nacional"
+        },
+        {
+          "date": "2028-06-15",
+          "reason": "Corpus Christi: ponto facultativo federally (municipal religious holiday under Lei 9.093/1995)"
+        },
+        {
+          "date": "2028-10-28",
+          "reason": "Dia do Servidor Público: ponto facultativo for federal servants only"
+        },
+        {
+          "date": "2028-12-24",
+          "reason": "Véspera do Natal: afternoon ponto facultativo only"
+        },
+        {
+          "date": "2028-12-31",
+          "reason": "Véspera do Ano Novo: afternoon ponto facultativo only"
+        }
+      ]
+    }
+  }
+}

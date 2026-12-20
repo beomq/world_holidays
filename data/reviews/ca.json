@@ -1,0 +1,268 @@
+{
+  "country": "CA",
+  "years": {
+    "2024": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "Canada Labour Code s.166 'general holiday' (10 days); s.193(2) weekend substitution; s.195 substitution by agreement. Text read from Justice Canada XML (current 2026-10-29): https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/L-2.xml"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/H-5.xml",
+          "verifiedOn": "2026-12-20",
+          "scope": "Holidays Act s.2 Canada Day (July 2 only when July 1 is Sunday), s.3 Remembrance Day, s.4 Victoria Day = Monday immediately preceding May 25"
+        },
+        {
+          "url": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "ESDC federal labour standards: the 10 general holidays; weekend rule 'scheduled work day immediately before or after' (page dated 2025-12-12)"
+        },
+        {
+          "url": "https://web.archive.org/web/20240630042207/https://www.canada.ca/en/revenue-agency/services/tax/public-holidays.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "CRA public holidays 2024: dated list (filtered to s.166 days)"
+        }
+      ],
+      "dates": [
+        "2024-01-01",
+        "2024-03-29",
+        "2024-05-20",
+        "2024-07-01",
+        "2024-09-02",
+        "2024-09-30",
+        "2024-10-14",
+        "2024-11-11",
+        "2024-12-25",
+        "2024-12-26"
+      ],
+      "excluded": [
+        {
+          "date": "2024-04-01",
+          "reason": "Easter Monday: not a Canada Labour Code s.166 general holiday (federal public-service/provincial only)"
+        },
+        {
+          "date": "2024-06-24",
+          "reason": "Saint-Jean-Baptiste Day: Quebec only"
+        },
+        {
+          "date": "2024-08-05",
+          "reason": "Civic Holiday: provincial/municipal, not a s.166 general holiday"
+        }
+      ]
+    },
+    "2025": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "Canada Labour Code s.166 'general holiday' (10 days); s.193(2) weekend substitution; s.195 substitution by agreement. Text read from Justice Canada XML (current 2026-10-29): https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/L-2.xml"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/H-5.xml",
+          "verifiedOn": "2026-12-20",
+          "scope": "Holidays Act s.2 Canada Day (July 2 only when July 1 is Sunday), s.3 Remembrance Day, s.4 Victoria Day = Monday immediately preceding May 25"
+        },
+        {
+          "url": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "ESDC federal labour standards: the 10 general holidays; weekend rule 'scheduled work day immediately before or after' (page dated 2025-12-12)"
+        },
+        {
+          "url": "https://web.archive.org/web/20250601041708/https://www.canada.ca/en/revenue-agency/services/tax/public-holidays.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "CRA public holidays 2025: dated list (filtered to s.166 days)"
+        }
+      ],
+      "dates": [
+        "2025-01-01",
+        "2025-04-18",
+        "2025-05-19",
+        "2025-07-01",
+        "2025-09-01",
+        "2025-09-30",
+        "2025-10-13",
+        "2025-11-11",
+        "2025-12-25",
+        "2025-12-26"
+      ],
+      "excluded": [
+        {
+          "date": "2025-04-21",
+          "reason": "Easter Monday: not a Canada Labour Code s.166 general holiday (federal public-service/provincial only)"
+        },
+        {
+          "date": "2025-06-24",
+          "reason": "Saint-Jean-Baptiste Day: Quebec only"
+        },
+        {
+          "date": "2025-08-04",
+          "reason": "Civic Holiday: provincial/municipal, not a s.166 general holiday"
+        }
+      ]
+    },
+    "2026": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "Canada Labour Code s.166 'general holiday' (10 days); s.193(2) weekend substitution; s.195 substitution by agreement. Text read from Justice Canada XML (current 2026-10-29): https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/L-2.xml"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/H-5.xml",
+          "verifiedOn": "2026-12-20",
+          "scope": "Holidays Act s.2 Canada Day (July 2 only when July 1 is Sunday), s.3 Remembrance Day, s.4 Victoria Day = Monday immediately preceding May 25"
+        },
+        {
+          "url": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "ESDC federal labour standards: the 10 general holidays; weekend rule 'scheduled work day immediately before or after' (page dated 2025-12-12)"
+        },
+        {
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/public-holidays.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "CRA public holidays 2026: dated list (filtered to s.166 days)"
+        }
+      ],
+      "dates": [
+        "2026-01-01",
+        "2026-04-03",
+        "2026-05-18",
+        "2026-07-01",
+        "2026-09-07",
+        "2026-09-30",
+        "2026-10-12",
+        "2026-11-11",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "excluded": [
+        {
+          "date": "2026-04-06",
+          "reason": "Easter Monday: not a Canada Labour Code s.166 general holiday (federal public-service/provincial only)"
+        },
+        {
+          "date": "2026-06-24",
+          "reason": "Saint-Jean-Baptiste Day: Quebec only"
+        },
+        {
+          "date": "2026-08-03",
+          "reason": "Civic Holiday: provincial/municipal, not a s.166 general holiday"
+        }
+      ]
+    },
+    "2027": {
+      "status": "provisional",
+      "sources": [
+        {
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "Canada Labour Code s.166 'general holiday' (10 days); s.193(2) weekend substitution; s.195 substitution by agreement. Text read from Justice Canada XML (current 2026-10-29): https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/L-2.xml"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/H-5.xml",
+          "verifiedOn": "2026-12-20",
+          "scope": "Holidays Act s.2 Canada Day (July 2 only when July 1 is Sunday), s.3 Remembrance Day, s.4 Victoria Day = Monday immediately preceding May 25"
+        },
+        {
+          "url": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "ESDC federal labour standards: the 10 general holidays; weekend rule 'scheduled work day immediately before or after' (page dated 2025-12-12)"
+        },
+        {
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "2027: no first-party dated list located; dates are statutory-rule calculations (Thanksgiving = second Monday of October per the 1957 standing proclamation, first-party text not located)"
+        }
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-03-26",
+        "2027-05-24",
+        "2027-07-01",
+        "2027-09-06",
+        "2027-09-30",
+        "2027-10-11",
+        "2027-11-11",
+        "2027-12-25",
+        "2027-12-26"
+      ],
+      "excluded": [
+        {
+          "date": "2027-03-29",
+          "reason": "Easter Monday: not a Canada Labour Code s.166 general holiday (federal public-service/provincial only)"
+        },
+        {
+          "date": "2027-06-24",
+          "reason": "Saint-Jean-Baptiste Day: Quebec only"
+        },
+        {
+          "date": "2027-08-02",
+          "reason": "Civic Holiday: provincial/municipal, not a s.166 general holiday"
+        },
+        {
+          "date": "2027-12-27",
+          "reason": "python-holidays 'Christmas Day (observed)': s.193(2) substitute is employer-specific (preceding or following working day); not fixed by statute"
+        }
+      ]
+    },
+    "2028": {
+      "status": "provisional",
+      "sources": [
+        {
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "Canada Labour Code s.166 'general holiday' (10 days); s.193(2) weekend substitution; s.195 substitution by agreement. Text read from Justice Canada XML (current 2026-10-29): https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/L-2.xml"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/H-5.xml",
+          "verifiedOn": "2026-12-20",
+          "scope": "Holidays Act s.2 Canada Day (July 2 only when July 1 is Sunday), s.3 Remembrance Day, s.4 Victoria Day = Monday immediately preceding May 25"
+        },
+        {
+          "url": "https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "ESDC federal labour standards: the 10 general holidays; weekend rule 'scheduled work day immediately before or after' (page dated 2025-12-12)"
+        },
+        {
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/L-2/section-166.html",
+          "verifiedOn": "2026-12-20",
+          "scope": "2028: no first-party dated list located; dates are statutory-rule calculations (Thanksgiving = second Monday of October per the 1957 standing proclamation, first-party text not located)"
+        }
+      ],
+      "dates": [
+        "2028-01-01",
+        "2028-04-14",
+        "2028-05-22",
+        "2028-07-01",
+        "2028-09-04",
+        "2028-09-30",
+        "2028-10-09",
+        "2028-11-11",
+        "2028-12-25",
+        "2028-12-26"
+      ],
+      "excluded": [
+        {
+          "date": "2028-04-17",
+          "reason": "Easter Monday: not a Canada Labour Code s.166 general holiday (federal public-service/provincial only)"
+        },
+        {
+          "date": "2028-06-24",
+          "reason": "Saint-Jean-Baptiste Day: Quebec only"
+        },
+        {
+          "date": "2028-08-07",
+          "reason": "Civic Holiday: provincial/municipal, not a s.166 general holiday"
+        },
+        {
+          "date": "2028-01-03",
+          "reason": "python-holidays 'New Year's Day (observed)': s.193(2) substitute is employer-specific; not fixed by statute"
+        }
+      ]
+    }
+  }
+}

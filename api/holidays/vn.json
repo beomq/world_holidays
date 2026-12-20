@@ -1,7 +1,7 @@
 {
   "country": "VN",
   "countryName": "Vietnam",
-  "lastUpdated": "2026-08-21T00:00:00.000Z",
+  "lastUpdated": "2026-12-20T00:00:00.000Z",
   "supportedYears": [
     2024,
     2025,
@@ -9,7 +9,7 @@
     2027,
     2028
   ],
-  "totalHolidays": 73,
+  "totalHolidays": 67,
   "holidays": [
     {
       "name": "International New Year's Day",
@@ -17,7 +17,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "International New Year's Day",
-        "ko": "국제 신정"
+        "ko": "신정"
       }
     },
     {
@@ -93,15 +93,6 @@
       }
     },
     {
-      "name": "Liberation Day/Reunification Day Holiday",
-      "date": "2024-04-29",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Liberation Day/Reunification Day Holiday",
-        "ko": "통일절 연휴"
-      }
-    },
-    {
       "name": "Liberation Day/Reunification Day",
       "date": "2024-04-30",
       "type": "NATIONAL",
@@ -117,24 +108,6 @@
       "description": {
         "en": "International Labor Day",
         "ko": "국제 노동절"
-      }
-    },
-    {
-      "name": "Independence Day Holiday",
-      "date": "2024-08-31",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Independence Day Holiday",
-        "ko": "독립기념일 연휴"
-      }
-    },
-    {
-      "name": "Independence Day Holiday",
-      "date": "2024-09-01",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Independence Day Holiday",
-        "ko": "독립기념일 연휴"
       }
     },
     {
@@ -161,25 +134,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "International New Year's Day",
-        "ko": "국제 신정"
-      }
-    },
-    {
-      "name": "Tet Holiday",
-      "date": "2025-01-25",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Tet Holiday",
-        "ko": "뗏 연휴"
-      }
-    },
-    {
-      "name": "Tet Holiday",
-      "date": "2025-01-26",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Tet Holiday",
-        "ko": "뗏 연휴"
+        "ko": "신정"
       }
     },
     {
@@ -228,39 +183,12 @@
       }
     },
     {
-      "name": "Tet Holiday",
-      "date": "2025-02-01",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Tet Holiday",
-        "ko": "뗏 연휴"
-      }
-    },
-    {
-      "name": "Tet Holiday",
-      "date": "2025-02-02",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Tet Holiday",
-        "ko": "뗏 연휴"
-      }
-    },
-    {
       "name": "Hung Kings Festival",
       "date": "2025-04-07",
       "type": "NATIONAL",
       "description": {
         "en": "Hung Kings Festival",
         "ko": "흥왕제 (베트남 건국 기념일)"
-      }
-    },
-    {
-      "name": "Working Day for May 2",
-      "date": "2025-04-26",
-      "type": "OBSERVANCE",
-      "description": {
-        "en": "Working Day for May 2",
-        "ko": "5월 2일 대체 근무일"
       }
     },
     {
@@ -279,15 +207,6 @@
       "description": {
         "en": "International Labor Day",
         "ko": "국제 노동절"
-      }
-    },
-    {
-      "name": "International Labor Day Holiday",
-      "date": "2025-05-02",
-      "type": "NATIONAL",
-      "description": {
-        "en": "International Labor Day Holiday",
-        "ko": "국제 노동절 연휴"
       }
     },
     {
@@ -314,7 +233,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "International New Year's Day",
-        "ko": "국제 신정"
+        "ko": "신정"
       }
     },
     {
@@ -363,21 +282,21 @@
       }
     },
     {
-      "name": "Tet Holiday",
-      "date": "2026-02-21",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Tet Holiday",
-        "ko": "뗏 연휴"
-      }
-    },
-    {
       "name": "Hung Kings Festival",
       "date": "2026-04-26",
       "type": "NATIONAL",
       "description": {
         "en": "Hung Kings Festival",
         "ko": "흥왕제 (베트남 건국 기념일)"
+      }
+    },
+    {
+      "name": "Hung Kings Festival (compensatory day off)",
+      "date": "2026-04-27",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Hung Kings Festival (compensatory day off)",
+        "ko": "흥왕제 대체 휴일"
       }
     },
     {
@@ -399,6 +318,15 @@
       }
     },
     {
+      "name": "Independence Day Holiday",
+      "date": "2026-09-01",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Independence Day Holiday",
+        "ko": "독립기념일 연휴"
+      }
+    },
+    {
       "name": "Independence Day",
       "date": "2026-09-02",
       "type": "NATIONAL",
@@ -408,21 +336,30 @@
       }
     },
     {
+      "name": "Vietnam Culture Day",
+      "date": "2026-11-24",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Vietnam Culture Day",
+        "ko": "베트남 문화의 날"
+      }
+    },
+    {
       "name": "New Year's Day",
       "date": "2027-01-01",
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day",
-        "ko": "New Year's Day"
+        "ko": "신정"
       }
     },
     {
-      "name": "29 of Lunar New Year",
+      "name": "Tet Holiday",
       "date": "2027-02-04",
       "type": "NATIONAL",
       "description": {
-        "en": "29 of Lunar New Year",
-        "ko": "29 of Lunar New Year"
+        "en": "Tet Holiday",
+        "ko": "뗏 연휴"
       }
     },
     {
@@ -431,7 +368,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Lunar New Year's Eve",
-        "ko": "Lunar New Year's Eve"
+        "ko": "베트남 설날 전야"
       }
     },
     {
@@ -440,7 +377,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Lunar New Year",
-        "ko": "Lunar New Year"
+        "ko": "베트남 설날 (뗏)"
       }
     },
     {
@@ -449,7 +386,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Second Day of Lunar New Year",
-        "ko": "Second Day of Lunar New Year"
+        "ko": "뗏 둘째 날"
       }
     },
     {
@@ -458,7 +395,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Third Day of Lunar New Year",
-        "ko": "Third Day of Lunar New Year"
+        "ko": "뗏 셋째 날"
       }
     },
     {
@@ -467,7 +404,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Fourth Day of Lunar New Year",
-        "ko": "Fourth Day of Lunar New Year"
+        "ko": "뗏 넷째 날"
       }
     },
     {
@@ -476,7 +413,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Fifth Day of Lunar New Year",
-        "ko": "Fifth Day of Lunar New Year"
+        "ko": "뗏 다섯째 날"
       }
     },
     {
@@ -485,7 +422,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Hung Kings' Commemoration Day",
-        "ko": "Hung Kings' Commemoration Day"
+        "ko": "흥왕제 (베트남 건국 기념일)"
       }
     },
     {
@@ -494,7 +431,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Liberation Day/Reunification Day",
-        "ko": "Liberation Day/Reunification Day"
+        "ko": "통일절 (사이공 해방일)"
       }
     },
     {
@@ -503,7 +440,16 @@
       "type": "NATIONAL",
       "description": {
         "en": "International Labor Day",
-        "ko": "International Labor Day"
+        "ko": "국제 노동절"
+      }
+    },
+    {
+      "name": "International Labor Day Holiday",
+      "date": "2027-05-02",
+      "type": "NATIONAL",
+      "description": {
+        "en": "International Labor Day Holiday",
+        "ko": "국제 노동절 연휴"
       }
     },
     {
@@ -512,7 +458,16 @@
       "type": "NATIONAL",
       "description": {
         "en": "International Labor Day (observed)",
-        "ko": "International Labor Day (observed)"
+        "ko": "국제 노동절 대체 휴일"
+      }
+    },
+    {
+      "name": "War Invalids and Martyrs Day",
+      "date": "2027-07-27",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Fatherland Gratitude Day - War Invalids and Martyrs Day",
+        "ko": "조국 감사의 날 - 상이군인·열사의 날"
       }
     },
     {
@@ -521,7 +476,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "National Day",
-        "ko": "National Day"
+        "ko": "베트남 국경일 (독립기념일)"
       }
     },
     {
@@ -530,7 +485,16 @@
       "type": "NATIONAL",
       "description": {
         "en": "National Day",
-        "ko": "National Day"
+        "ko": "베트남 국경일 (독립기념일)"
+      }
+    },
+    {
+      "name": "Vietnam Culture Day",
+      "date": "2027-11-24",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Vietnam Culture Day",
+        "ko": "베트남 문화의 날"
       }
     },
     {
@@ -539,7 +503,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day",
-        "ko": "New Year's Day"
+        "ko": "신정"
       }
     },
     {
@@ -548,16 +512,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "New Year's Day (observed)",
-        "ko": "New Year's Day (observed)"
-      }
-    },
-    {
-      "name": "29 of Lunar New Year",
-      "date": "2028-01-24",
-      "type": "NATIONAL",
-      "description": {
-        "en": "29 of Lunar New Year",
-        "ko": "29 of Lunar New Year"
+        "ko": "신정 대체 휴일"
       }
     },
     {
@@ -566,7 +521,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Lunar New Year's Eve",
-        "ko": "Lunar New Year's Eve"
+        "ko": "베트남 설날 전야"
       }
     },
     {
@@ -575,7 +530,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Lunar New Year",
-        "ko": "Lunar New Year"
+        "ko": "베트남 설날 (뗏)"
       }
     },
     {
@@ -584,25 +539,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Second Day of Lunar New Year",
-        "ko": "Second Day of Lunar New Year"
-      }
-    },
-    {
-      "name": "Third Day of Lunar New Year",
-      "date": "2028-01-28",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Third Day of Lunar New Year",
-        "ko": "Third Day of Lunar New Year"
-      }
-    },
-    {
-      "name": "Fourth Day of Lunar New Year",
-      "date": "2028-01-29",
-      "type": "NATIONAL",
-      "description": {
-        "en": "Fourth Day of Lunar New Year",
-        "ko": "Fourth Day of Lunar New Year"
+        "ko": "뗏 둘째 날"
       }
     },
     {
@@ -611,7 +548,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Hung Kings' Commemoration Day",
-        "ko": "Hung Kings' Commemoration Day"
+        "ko": "흥왕제 (베트남 건국 기념일)"
       }
     },
     {
@@ -620,7 +557,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "Liberation Day/Reunification Day",
-        "ko": "Liberation Day/Reunification Day"
+        "ko": "통일절 (사이공 해방일)"
       }
     },
     {
@@ -629,7 +566,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "International Labor Day",
-        "ko": "International Labor Day"
+        "ko": "국제 노동절"
       }
     },
     {
@@ -638,16 +575,16 @@
       "type": "NATIONAL",
       "description": {
         "en": "Liberation Day/Reunification Day (observed)",
-        "ko": "Liberation Day/Reunification Day (observed)"
+        "ko": "통일절 대체 휴일"
       }
     },
     {
-      "name": "National Day",
-      "date": "2028-09-01",
+      "name": "War Invalids and Martyrs Day",
+      "date": "2028-07-27",
       "type": "NATIONAL",
       "description": {
-        "en": "National Day",
-        "ko": "National Day"
+        "en": "Fatherland Gratitude Day - War Invalids and Martyrs Day",
+        "ko": "조국 감사의 날 - 상이군인·열사의 날"
       }
     },
     {
@@ -656,7 +593,7 @@
       "type": "NATIONAL",
       "description": {
         "en": "National Day",
-        "ko": "National Day"
+        "ko": "베트남 국경일 (독립기념일)"
       }
     },
     {
@@ -665,7 +602,16 @@
       "type": "NATIONAL",
       "description": {
         "en": "National Day (observed)",
-        "ko": "National Day (observed)"
+        "ko": "베트남 국경일 대체 휴일"
+      }
+    },
+    {
+      "name": "Vietnam Culture Day",
+      "date": "2028-11-24",
+      "type": "NATIONAL",
+      "description": {
+        "en": "Vietnam Culture Day",
+        "ko": "베트남 문화의 날"
       }
     }
   ]

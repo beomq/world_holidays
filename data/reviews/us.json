@@ -1,0 +1,202 @@
+{
+  "country": "US",
+  "years": {
+    "2024": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partIII-subpartE-chap61-subchapI-sec6103.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "5 U.S.C. 6103(a) legal public holidays, 6103(b)(1) Saturday->Friday, 6103(c) Inauguration Day DC-area only"
+        },
+        {
+          "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+          "verifiedOn": "2026-12-20",
+          "scope": "OPM 2024 Holiday Schedule tab (in-lieu-of dates; E.O. 11582 s.3(a) Sunday->Monday)"
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2024/12/26/2024-31143/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+          "verifiedOn": "2026-12-20",
+          "scope": "E.O. 14129: executive-branch closure (exclusion evidence)"
+        }
+      ],
+      "dates": [
+        "2024-01-01",
+        "2024-01-15",
+        "2024-02-19",
+        "2024-05-27",
+        "2024-06-19",
+        "2024-07-04",
+        "2024-09-02",
+        "2024-10-14",
+        "2024-11-11",
+        "2024-11-28",
+        "2024-12-25"
+      ],
+      "excluded": [
+        {
+          "date": "2024-12-24",
+          "reason": "Christmas Eve: not a 5 U.S.C. 6103 legal public holiday; federal executive-branch closure only by E.O. 14129 (not a nationwide legal holiday)"
+        }
+      ]
+    },
+    "2025": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partIII-subpartE-chap61-subchapI-sec6103.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "5 U.S.C. 6103(a) legal public holidays, 6103(b)(1) Saturday->Friday, 6103(c) Inauguration Day DC-area only"
+        },
+        {
+          "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+          "verifiedOn": "2026-12-20",
+          "scope": "OPM 2025 Holiday Schedule tab (in-lieu-of dates; E.O. 11582 s.3(a) Sunday->Monday)"
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2025/01/03/2024-31766/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-january",
+          "verifiedOn": "2026-12-20",
+          "scope": "E.O. 14133: executive-branch closure (exclusion evidence)"
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2025/12/23/2025-23847/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+          "verifiedOn": "2026-12-20",
+          "scope": "E.O. 14371: executive-branch closure (exclusion evidence)"
+        }
+      ],
+      "dates": [
+        "2025-01-01",
+        "2025-01-20",
+        "2025-02-17",
+        "2025-05-26",
+        "2025-06-19",
+        "2025-07-04",
+        "2025-09-01",
+        "2025-10-13",
+        "2025-11-11",
+        "2025-11-27",
+        "2025-12-25"
+      ],
+      "excluded": [
+        {
+          "date": "2025-01-09",
+          "reason": "National Day of Mourning for Jimmy Carter: federal executive-branch closure by E.O. 14133, not a 5 U.S.C. 6103 legal public holiday"
+        },
+        {
+          "date": "2025-12-24",
+          "reason": "Federal executive-branch closure by E.O. 14371, not a 5 U.S.C. 6103 legal public holiday"
+        },
+        {
+          "date": "2025-12-26",
+          "reason": "Federal executive-branch closure by E.O. 14371, not a 5 U.S.C. 6103 legal public holiday"
+        }
+      ]
+    },
+    "2026": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partIII-subpartE-chap61-subchapI-sec6103.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "5 U.S.C. 6103(a) legal public holidays, 6103(b)(1) Saturday->Friday, 6103(c) Inauguration Day DC-area only"
+        },
+        {
+          "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+          "verifiedOn": "2026-12-20",
+          "scope": "OPM 2026 Holiday Schedule tab (in-lieu-of dates; E.O. 11582 s.3(a) Sunday->Monday)"
+        },
+        {
+          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+          "verifiedOn": "2026-12-20",
+          "scope": "E.O. 14444: executive-branch closure (exclusion evidence)"
+        }
+      ],
+      "dates": [
+        "2026-01-01",
+        "2026-01-19",
+        "2026-02-16",
+        "2026-05-25",
+        "2026-06-19",
+        "2026-07-03",
+        "2026-07-04",
+        "2026-09-07",
+        "2026-10-12",
+        "2026-11-11",
+        "2026-11-26",
+        "2026-12-25"
+      ],
+      "excluded": [
+        {
+          "date": "2026-12-24",
+          "reason": "Federal executive-branch closure by E.O. 14444 (signed 2026-12-11), not a 5 U.S.C. 6103 legal public holiday"
+        }
+      ]
+    },
+    "2027": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partIII-subpartE-chap61-subchapI-sec6103.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "5 U.S.C. 6103(a) legal public holidays, 6103(b)(1) Saturday->Friday, 6103(c) Inauguration Day DC-area only"
+        },
+        {
+          "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+          "verifiedOn": "2026-12-20",
+          "scope": "OPM 2027 Holiday Schedule tab (in-lieu-of dates; E.O. 11582 s.3(a) Sunday->Monday)"
+        },
+        {
+          "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+          "verifiedOn": "2026-12-20",
+          "scope": "OPM 2028 Holiday Schedule tab: New Year's Day 2028 observed Friday, December 31 (2027)"
+        }
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-01-18",
+        "2027-02-15",
+        "2027-05-31",
+        "2027-06-18",
+        "2027-06-19",
+        "2027-07-04",
+        "2027-07-05",
+        "2027-09-06",
+        "2027-10-11",
+        "2027-11-11",
+        "2027-11-25",
+        "2027-12-24",
+        "2027-12-25",
+        "2027-12-31"
+      ]
+    },
+    "2028": {
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partIII-subpartE-chap61-subchapI-sec6103.htm",
+          "verifiedOn": "2026-12-20",
+          "scope": "5 U.S.C. 6103(a) legal public holidays, 6103(b)(1) Saturday->Friday, 6103(c) Inauguration Day DC-area only"
+        },
+        {
+          "url": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+          "verifiedOn": "2026-12-20",
+          "scope": "OPM 2028 Holiday Schedule tab (in-lieu-of dates; E.O. 11582 s.3(a) Sunday->Monday)"
+        }
+      ],
+      "dates": [
+        "2028-01-01",
+        "2028-01-17",
+        "2028-02-21",
+        "2028-05-29",
+        "2028-06-19",
+        "2028-07-04",
+        "2028-09-04",
+        "2028-10-09",
+        "2028-11-10",
+        "2028-11-11",
+        "2028-11-23",
+        "2028-12-25"
+      ]
+    }
+  }
+}
