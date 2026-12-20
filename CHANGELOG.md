@@ -5,13 +5,61 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [2.2.0] - 2026-12-20
 
 ### Changed
 
 - Document offline-first stale-while-revalidate as the recommended usage:
   render local data first, throttle hosted refresh attempts, replace state only
   on success, and keep package-upgrade mode for fully offline apps.
+- Use national or federal holidays, including actual dates, official observed
+  and temporary days, and full declared holiday blocks. Exclude regional,
+  institution-only, optional and half days, make-up workdays and substitutes
+  that vary by state or employer. Some `isHoliday` results change.
+- Generate calculated dates with python-holidays 0.111 and supply Korean
+  descriptions for every record. Review dates by country and year.
+- Reuse bundled lists and parsed cache entries, find the next holiday in
+  one pass and refresh up to four countries concurrently in
+  `updateAllHolidays()`, preserving result order.
+- Pin Flutter 3.50.3 for development. The separate example requires Flutter
+  3.47 or later. The library's SDK constraints are unchanged. Scheduled
+  regeneration runs the same validation as pull requests.
+- Let calendar visitors share a country, language and month by URL, see
+  verification status and all events on a date, and retry failed loads.
+
+### Fixed
+
+- Send a simple GET for updates on Flutter web, avoiding the preflight
+  triggered by the old `Content-Type` header. Reject malformed responses,
+  including invalid dates and description maps, before replacing the cache.
+- South Korea added the 2024-10-01 temporary holiday, 2025-03-03 substitute
+  holiday and 2025-06-03 presidential election.
+- China now follows the 2024–2027 State Council blocks. The 2026 Spring
+  Festival runs February 15–23, replacing January 9–17. Removed three
+  calculated 2028 substitutes because the notice was not verified as of
+  2026-12-20.
+- The US includes Independence Day on both 2026-07-04 and the observed
+  2026-07-03. Removed executive-only closures. Canada now includes federal
+  general holidays and omits Easter Monday and employer-specific substitutes.
+  Brazil drops optional days, including Carnival and Corpus Christi.
+- Japan adds Mountain Day on 2024-08-11 alongside its substitute. Taiwan
+  restores named weekend holidays, removes ordinary weekends and excludes
+  private-sector Labor Day in 2024 and 2025.
+- Vietnam adds official replacement days, November 24 from 2026 and July 27
+  from 2027. Civil-service swaps are excluded.
+- Malaysia restores federal dates including Deepavali on 2026-11-08 and
+  removes state-dependent substitutes. Thailand restores weekend holidays
+  and adds the 2026-12-16 special holiday.
+
+### Migration
+
+- The 2.1.2 bundle predates these corrections. Upgrade to 2.2.0 for offline
+  use. For hosted updates, check `succeeded` and use
+  `outcome.holidays` immediately. A successful download can still fail to
+  persist. An older cache can override a new bundle for asynchronous reads
+  until replaced, cleared with `clearCache()` or more than seven days old.
+- See the [data guide](data/README.md) for review status and the full change
+  history. Provisional dates can change.
 
 ## [2.1.2] - 2026-08-21
 

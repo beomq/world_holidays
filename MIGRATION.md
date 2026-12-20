@@ -1,5 +1,23 @@
 # Migration Guide
 
+## 2.1.x to 2.2.0
+
+Use `world_holidays: ^2.2.0` and run `flutter pub get`. No public method
+signatures or cache keys changed. If you are upgrading from 2.0.x, also
+review the parsing and lifecycle changes below.
+
+- Recheck rules that depend on specific dates. The 2.2.0 bundle includes
+  national or federal holidays, actual and officially observed dates, and
+  declared holiday blocks. Regional and optional closures are not included.
+  See the [date comparison](README.md#date-corrections-in-220).
+- Synchronous queries use the new bundle immediately. Asynchronous queries
+  can still see an earlier download for up to seven days. For a bundle-only
+  rollout, use synchronous queries or await `clearCache()` before loading
+  lists. If storage removal fails, the previous cache can still take priority.
+- Bulk updates can now have four active requests per call. Results retain
+  country order. A failed refresh does not mean the displayed list was
+  replaced: keep it until a successful update returns new records.
+
 ## 2.0.1 to 2.1.2
 
 Version 2.1.2 keeps the main 2.0.1 method signatures, but 2.1.0 introduced
