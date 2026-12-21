@@ -11,7 +11,7 @@
     <link rel="canonical" href="https://beomq.github.io/world_holidays/" />
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230a1220' stroke='%235ee0ff' stroke-width='4'/%3E%3Cpath d='M2 32h60M32 2c12 12 12 48 0 60M32 2C20 14 20 50 32 62' fill='none' stroke='%235ee0ff' stroke-width='3'/%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232151d4' stroke='%23ffffff' stroke-width='4'/%3E%3Cpath d='M2 32h60M32 2c12 12 12 48 0 60M32 2C20 14 20 50 32 62' fill='none' stroke='%23ffffff' stroke-width='3'/%3E%3C/svg%3E"
     />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="World Holidays" />
@@ -44,1070 +44,478 @@
         }
       }
     </script>
-    <meta name="theme-color" content="#060b14" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101c33" />
+    <meta name="color-scheme" content="light dark" />
     <style>
       :root {
-        color-scheme: dark;
-        --bg: #060b14;
-        --bg-raised: #0a1220;
-        --surface: #0d1727;
-        --surface-2: #111d31;
-        --line: #1e2c43;
-        --line-strong: #2c3f5e;
-        --ink: #e8eef8;
-        --ink-soft: #c3cfe0;
-        --muted: #93a4bd;
-        --cyan: #5ee0ff;
-        --lime: #bdf36a;
-        --lime-ink: #d9ff9f;
-        --coral: #ff9f95;
-        --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-        --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
-          "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-        --radius: 10px;
+        color-scheme: light dark;
+        --canvas: #f3f6fb;
+        --paper: #fff;
+        --tint: #f6f8fc;
+        --sky: #e1f1ff;
+        --line: #e2e8f1;
+        --stroke: #c6d1e1;
+        --ink: #132649;
+        --muted: #53647f;
+        --faint: #697689;
+        --blue: #234fcb;
+        --blue-soft: #eaf1ff;
+        --today: #2454d4;
+        --holiday: #b83130;
+        --holiday-soft: #fff0ec;
+        --holiday-hover: #ffe1d8;
+        --warm: #f6613f;
+        --ok: #137c5b;
+        --pending: #b66204;
+        --lift: 0 5px 18px #233b6b09, 0 1px 2px #233b6b05;
+        --radius: 1.25rem;
+        --padding: clamp(1.25rem, 2.2vw, 1.875rem);
+        --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
       }
 
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --canvas: #0b1527;
+          --paper: #111f37;
+          --tint: #172740;
+          --sky: #172e52;
+          --line: #2a3b54;
+          --stroke: #465b77;
+          --ink: #f4f7ff;
+          --muted: #b6c6df;
+          --faint: #95a7bf;
+          --blue: #a8c7ff;
+          --blue-soft: #203b64;
+          --today: #365fd4;
+          --holiday: #ffab96;
+          --holiday-soft: #402831;
+          --holiday-hover: #58313c;
+          --warm: #ff805f;
+          --ok: #50d5ae;
+          --pending: #ffb352;
+        }
+        .clouds { opacity: .1; }
+        .panorama { filter: saturate(.88) brightness(.89); }
       }
 
-      * {
-        margin: 0;
-      }
-
-      html {
-        background: var(--bg);
-        -webkit-text-size-adjust: 100%;
-      }
-
+      *, *::before, *::after { box-sizing: border-box; }
+      * { margin: 0; }
+      [hidden] { display: none !important; }
+      html { background: var(--canvas); -webkit-text-size-adjust: 100%; scrollbar-color: var(--stroke) var(--canvas); }
       body {
-        min-height: 100vh;
+        background: var(--canvas);
         color: var(--ink);
-        background:
-          radial-gradient(60rem 28rem at 85% -10%, rgba(75, 125, 255, 0.14), transparent 70%),
-          var(--bg);
         font-family: var(--sans);
-        font-size: 1rem;
-        line-height: 1.6;
-        text-rendering: optimizeLegibility;
+        font-variant-numeric: tabular-nums;
+        line-height: 1.55;
+        overflow-wrap: anywhere;
       }
-
-      a {
-        color: var(--cyan);
-        text-underline-offset: 0.2em;
-      }
-
-      button,
-      select {
-        font: inherit;
-        color: inherit;
-      }
-
-      [tabindex="-1"]:focus {
-        outline: none;
-      }
-
-      :focus-visible {
-        outline: 2px solid var(--cyan);
-        outline-offset: 2px;
-      }
-
+      :lang(ko) body { word-break: keep-all; }
+      ::selection { background: var(--today); color: white; }
+      a { color: var(--blue); text-underline-offset: .2em; }
+      button, select, summary { color: inherit; font: inherit; cursor: pointer; }
+      button, select { background: var(--paper); border: 1px solid var(--stroke); }
+      button:disabled { color: var(--faint); background: var(--tint); cursor: not-allowed; }
+      button:active:not(:disabled), summary:active { opacity: .8; }
+      :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
       .visually-hidden {
         position: absolute;
         width: 1px;
         height: 1px;
         overflow: hidden;
-        clip: rect(0 0 0 0);
         clip-path: inset(50%);
         white-space: nowrap;
       }
-
       .skip-link {
         position: absolute;
-        top: 0.5rem;
-        left: 0.5rem;
-        z-index: 10;
-        padding: 0.5rem 0.75rem;
-        border-radius: 6px;
-        color: var(--bg);
-        background: var(--cyan);
-        transform: translateY(-200%);
+        left: .75rem;
+        top: .75rem;
+        z-index: 4;
+        padding: .75rem 1rem;
+        background: var(--paper);
+        transform: translateY(-150%);
       }
-
-      .skip-link:focus {
-        transform: none;
-      }
-
-      .wrap {
-        width: min(100% - 2rem, 1120px);
-        margin-inline: auto;
-      }
-
-      /* Header */
-      .topbar {
+      .skip-link:focus { transform: none; }
+      .wrap { width: min(100% - clamp(2rem, 7vw, 6rem), 1160px); margin-inline: auto; }
+      header { background: var(--paper); }
+      .topbar, .topnav, .brand, .topnav a, .month-bar, .legend, .legend span, .agenda-head,
+      .command-head, .code-head, #year-stats-title, footer .wrap, footer ul {
         display: flex;
         align-items: center;
-        justify-content: space-between;
-        gap: 1rem;
-        padding-block: 0.9rem;
-        border-bottom: 1px solid var(--line);
       }
-
+      .topbar { min-height: 4.5rem; gap: 1rem; justify-content: space-between; }
       .brand {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.55rem;
-        color: var(--ink);
-        font-family: var(--mono);
-        font-size: 0.8rem;
-        font-weight: 600;
-        letter-spacing: 0.08em;
         min-height: 2.75rem;
+        color: var(--ink);
+        font-size: 1.25rem;
+        font-weight: 800;
+        letter-spacing: -.035em;
+        gap: .55rem;
         text-decoration: none;
-        text-transform: uppercase;
+        min-width: 0;
       }
-
-      .brand svg {
-        flex: none;
+      .brand svg { color: var(--blue); flex: none; }
+      .brand:hover { color: var(--blue); }
+      .topnav { gap: clamp(1.125rem, 2.6vw, 2rem); flex: none; }
+      .topnav a {
+        min-height: 2.75rem;
+        min-width: 2.75rem;
+        justify-content: center;
+        gap: .25rem;
+        text-decoration: none;
+        color: var(--muted);
+        font-weight: 600;
+        font-size: .9375rem;
       }
-
-      .topnav {
+      .topnav a:hover, .topnav a:first-child { color: var(--blue); }
+      .topnav a:hover { text-decoration: underline; }
+      .topnav .developer-link { display: none; }
+      .language, .field { position: relative; display: inline-flex; align-items: center; }
+      .language svg, .field svg { position: absolute; left: .85rem; pointer-events: none; }
+      .language::after, .field::after {
+        content: "";
+        position: absolute;
+        right: 1rem;
+        width: .48rem;
+        height: .48rem;
+        border: solid currentColor;
+        border-width: 0 1.75px 1.75px 0;
+        transform: translateY(-2px) rotate(45deg);
+        pointer-events: none;
+      }
+      select { appearance: none; min-height: 2.75rem; border-radius: .75rem; padding: 0 2.25rem 0 2.5rem; font-size: .9rem; font-weight: 600; }
+      select:hover { border-color: var(--blue); }
+      .sky { background: linear-gradient(to bottom, var(--sky), var(--canvas)); overflow: hidden; }
+      .intro {
+        position: relative;
+        min-height: clamp(15rem, 21vw, 18rem);
         display: flex;
         align-items: center;
-        gap: 1.25rem;
+        padding-block: 2.25rem 3.5rem;
       }
-
-      .topnav a {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        min-width: 2.75rem;
-        min-height: 2.75rem;
-        color: var(--muted);
-        font-size: 0.875rem;
-        text-decoration: none;
+      .intro-copy { position: relative; z-index: 1; }
+      h1 {
+        font-size: clamp(2rem, 3.45vw, 3.125rem);
+        font-weight: 800;
+        line-height: 1.15;
+        letter-spacing: -.04em;
+        text-wrap: balance;
       }
-
-      .topnav a:hover {
+      h1::after { content: "."; color: var(--warm); }
+      .lead { margin-top: .8rem; color: var(--muted); font-size: 1.0625rem; text-wrap: balance; }
+      .field { margin-top: 1.4rem; color: var(--blue); }
+      .field select {
+        min-height: 3.125rem;
+        width: 15rem;
+        max-width: 100%;
+        font-size: 1.0625rem;
+        font-weight: 680;
         color: var(--ink);
+        padding-left: 2.85rem;
+        border-color: var(--line);
+        box-shadow: 0 4px 12px #17458c0c, 0 1px 3px #17458c0f;
+      }
+      .field select:hover { border-color: var(--blue); }
+      .panorama {
+        position: absolute;
+        width: 62%;
+        right: -4%;
+        bottom: 0;
+        color: var(--blue);
+        pointer-events: none;
+        mask-image:
+          linear-gradient(to bottom, #000 80%, transparent 100%),
+          linear-gradient(to right, transparent, #000 13%, #000 93%, transparent);
+        mask-composite: intersect;
       }
 
-      select {
-        min-height: 2.75rem;
-        padding: 0 2rem 0 0.75rem;
-        border: 1px solid var(--line-strong);
-        border-radius: 8px;
-        background:
-          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%2393a4bd' stroke-width='1.5'/%3E%3C/svg%3E")
-            no-repeat right 0.75rem center,
-          var(--surface);
-        appearance: none;
-        cursor: pointer;
-      }
-
-      select:hover {
-        border-color: var(--muted);
-      }
-
-      .intro {
+      main { position: relative; margin-top: -1rem; padding-bottom: 4rem; }
+      section { scroll-margin-top: 1rem; }
+      .calendar-layout, .two-col, .quick-start {
         display: grid;
         gap: 1.5rem;
-        padding-block: clamp(1.25rem, 4.5vw, 3rem) clamp(1.25rem, 3vw, 2rem);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-
-      .intro-copy {
-        min-width: 0;
-      }
-
-      .kicker {
-        margin-bottom: 0.75rem;
-        color: var(--lime);
-        font-family: var(--mono);
-        font-size: 0.75rem;
-        letter-spacing: 0.08em;
-        line-height: 1.4;
-        text-transform: uppercase;
-      }
-
-      h1 {
-        max-width: 16ch;
-        font-size: clamp(1.875rem, 4.8vw, 3.25rem);
-        font-weight: 700;
-        line-height: 1.05;
-        letter-spacing: -0.035em;
-        text-wrap: balance;
-        word-break: keep-all;
-      }
-
-      :lang(ko) h1 {
-        letter-spacing: -0.02em;
-      }
-
-      /* Korean wraps between words, never inside one. */
-      :lang(ko) body {
-        word-break: keep-all;
-      }
-
-      /* Tracking meant for Latin capitals spreads Hangul apart. */
-      :lang(ko) .kicker,
-      :lang(ko) .quick-start-title,
-      :lang(ko) .command-label {
-        letter-spacing: 0.02em;
-      }
-
-      .lead {
-        max-width: 46ch;
-        margin-top: 0.85rem;
-        color: var(--ink-soft);
-        font-size: clamp(1rem, 1.5vw, 1.125rem);
-        line-height: 1.55;
-        text-wrap: balance;
-        word-break: keep-all;
-      }
-
-      .actions {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.6rem;
-        margin-top: 1.25rem;
-      }
-
-      /* Quick start (desktop hero column) */
-      .quick-start {
-        display: none;
-        min-width: 0;
-        padding: 1.25rem;
+      .calendar-layout { grid-template-columns: minmax(0, 1.98fr) minmax(19rem, 1fr); align-items: start; }
+      .calendar-layout > *, .two-col > *, .quick-start > * { min-width: 0; }
+      .sheet, .agenda, .year-summary, .command, .table-scroll {
+        padding: var(--padding);
         border: 1px solid var(--line);
         border-radius: var(--radius);
-        background:
-          linear-gradient(180deg, rgba(94, 224, 255, 0.05), transparent 45%),
-          var(--bg-raised);
+        background: var(--paper);
+        box-shadow: var(--lift);
       }
-
-      .quick-start-title {
-        margin-bottom: 0.75rem;
-        color: var(--muted);
-        font-family: var(--mono);
-        font-size: 0.75rem;
-        font-weight: 500;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-      }
-
-      .command {
-        display: grid;
-        gap: 0.2rem;
-        padding: 0.5rem 0.5rem 0.75rem 0.9rem;
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        background: #050912;
-      }
-
-      .command + .command {
-        margin-top: 0.5rem;
-      }
-
-      .command-head {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 0.75rem;
-      }
-
-      .command-label {
-        color: var(--lime);
-        font-family: var(--mono);
-        font-size: 0.6875rem;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-      }
-
-      .command-text {
-        min-width: 0;
-        color: var(--ink);
-        font-family: var(--mono);
-        font-size: 0.8125rem;
-        line-height: 1.5;
-        overflow-wrap: break-word;
-      }
-
-      .command-text::before {
-        margin-right: 0.6em;
-        color: var(--muted);
-        content: attr(data-prompt);
-      }
-
-      .copy-button {
-        min-width: 4.5rem;
-        min-height: 2.75rem;
-        padding: 0 0.85rem;
-        border: 1px solid var(--line-strong);
-        border-radius: 8px;
-        background: var(--surface);
-        font-size: 0.8125rem;
-        font-weight: 560;
-        cursor: pointer;
-      }
-
-      .copy-button:hover {
-        border-color: var(--cyan);
-      }
-
-      .copy-button[data-state="copied"] {
-        border-color: var(--lime);
-        color: var(--lime-ink);
-      }
-
-      .copy-hint {
-        padding-right: 0.4rem;
-        color: #ffd479;
-        font-size: 0.8125rem;
-        line-height: 1.45;
-      }
-
-      .code-block > .copy-hint {
-        margin-top: 0.4rem;
-      }
-
-      .quick-start-note {
-        margin-top: 0.85rem;
-        color: var(--muted);
-        font-size: 0.8125rem;
-      }
-
-      .code-head {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 0.75rem;
-        margin-bottom: 0.4rem;
-      }
-
-      .code-block .code-head h3 {
-        margin-bottom: 0;
-      }
-
-      .button {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 0.45rem;
-        min-height: 2.75rem;
-        padding: 0 1rem;
-        border: 1px solid var(--line-strong);
-        border-radius: 8px;
-        color: var(--ink);
-        background: var(--surface);
-        font-size: 0.95rem;
-        font-weight: 560;
-        text-decoration: none;
-        cursor: pointer;
-      }
-
-      .button:hover {
-        border-color: var(--cyan);
-      }
-
-      .button.primary {
-        border-color: transparent;
-        color: #04101a;
-        background: var(--cyan);
-      }
-
-      .button.primary:hover {
-        background: #8beaff;
-      }
-
-      /* Sections */
-      main {
-        display: grid;
-        gap: 1.25rem;
-        padding-bottom: 3rem;
-      }
-
-      .panel {
-        min-width: 0;
-        padding: clamp(1rem, 3vw, 1.75rem);
-        border: 1px solid var(--line);
-        border-radius: var(--radius);
-        background: var(--bg-raised);
-        scroll-margin-top: 1rem;
-      }
-
-      .panel-head {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: flex-end;
-        justify-content: space-between;
-        gap: 0.75rem 1.5rem;
-        margin-bottom: 1.25rem;
-      }
-
-      h2 {
-        font-size: clamp(1.25rem, 2.4vw, 1.5rem);
-        font-weight: 650;
-        line-height: 1.25;
-        text-wrap: balance;
-        letter-spacing: -0.015em;
-      }
-
-      .section-lead {
-        margin-top: 0.35rem;
-        color: var(--muted);
-        font-size: 0.95rem;
-      }
-
-      .field {
-        display: grid;
-        gap: 0.3rem;
-      }
-
-      .field label {
-        color: var(--muted);
-        font-size: 0.8rem;
-        font-weight: 560;
-      }
-
-      /* Calendar */
-      .month-bar {
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-        margin-bottom: 0.75rem;
-      }
-
-      .month-label {
-        flex: 1;
-        font-size: 1.125rem;
-        font-weight: 620;
-        font-variant-numeric: tabular-nums;
-      }
-
-      .icon-button {
-        flex: none;
+      .month-bar { gap: .5rem; margin-bottom: 1.25rem; }
+      .month-label { flex: 1; font-size: clamp(1.375rem, 2.2vw, 1.75rem); font-weight: 750; letter-spacing: -.025em; line-height: 1.25; }
+      .icon-button, .text-button, .copy-button {
         display: inline-grid;
         place-items: center;
-        width: 2.75rem;
-        height: 2.75rem;
-        border: 1px solid var(--line-strong);
-        border-radius: 8px;
-        background: var(--surface);
-        cursor: pointer;
-      }
-
-      .icon-button:hover:not(:disabled),
-      .text-button:hover:not(:disabled) {
-        border-color: var(--cyan);
-      }
-
-      .icon-button:disabled,
-      .text-button:disabled {
-        opacity: 0.45;
-        cursor: not-allowed;
-      }
-
-      .text-button {
+        min-width: 2.75rem;
         min-height: 2.75rem;
-        padding: 0 0.9rem;
-        border: 1px solid var(--line-strong);
-        border-radius: 8px;
-        background: var(--surface);
-        font-size: 0.875rem;
-        cursor: pointer;
+        padding: 0 1rem;
+        font-size: .9375rem;
+        font-weight: 650;
+        border-radius: .75rem;
+        border-color: var(--line);
       }
-
-      .calendar-layout {
-        display: grid;
-        gap: 1.25rem;
+      .icon-button { flex: none; width: 2.75rem; padding: 0; }
+      #today-button { background: var(--blue-soft); color: var(--blue); border-color: transparent; margin-right: .35rem; padding-block: .5rem; }
+      .icon-button:hover:not(:disabled), .text-button:hover:not(:disabled), .copy-button:hover, #today-button:hover {
+        color: var(--blue);
+        background: var(--blue-soft);
+        border-color: var(--blue);
       }
-
-      .calendar-layout > *,
-      .two-col > * {
-        min-width: 0;
-      }
-
       .calendar {
         display: grid;
         grid-template-columns: repeat(7, minmax(0, 1fr));
         gap: 1px;
-        overflow: hidden;
-        border: 1px solid var(--line);
-        border-radius: 8px;
         background: var(--line);
+        border-block: 1px solid var(--line);
       }
-
       .weekday {
-        padding: 0.45rem 0;
         color: var(--muted);
-        background: var(--surface);
-        font-size: 0.75rem;
-        font-weight: 600;
+        padding: .6rem 0;
+        background: var(--tint);
+        font-size: .8125rem;
+        font-weight: 650;
         text-align: center;
       }
-
-      .weekday.is-weekend {
-        color: var(--coral);
-      }
-
       .day {
         position: relative;
         display: flex;
         flex-direction: column;
-        align-items: flex-start;
-        gap: 0.2rem;
-        min-width: 0;
-        min-height: 3.25rem;
-        padding: 0.4rem;
+        align-items: center;
+        gap: .125rem;
+        height: clamp(4.75rem, 5.3vw, 5rem);
+        padding: .375rem .25rem .2rem;
         border: 0;
         border-radius: 0;
-        color: var(--ink-soft);
-        background: var(--bg-raised);
-        font-size: 0.875rem;
-        text-align: left;
+        background: var(--paper);
+        min-width: 0;
+        font-size: 1rem;
+        font-weight: 540;
       }
-
-      .day.is-weekend .day-number {
-        color: var(--coral);
-      }
-
-      .day.is-outside {
-        color: #7b8aa0;
-        background: #080f1b;
-      }
-
-      .day.is-outside .day-number {
-        color: #7b8aa0;
-      }
-
-      button.day {
-        cursor: pointer;
-      }
-
-      .day.is-holiday {
-        color: var(--lime-ink);
-        background: #142313;
-        box-shadow: inset 0 2px 0 var(--lime);
-      }
-
-      .day.is-holiday .day-number {
-        color: var(--lime-ink);
-        font-weight: 700;
-      }
-
-      .day.is-holiday:hover {
-        background: #1b3019;
-      }
-
-      .day.is-selected {
-        outline: 2px solid var(--lime);
-        outline-offset: -2px;
-      }
-
-      .day.is-today {
-        box-shadow: inset 0 0 0 2px var(--cyan);
-      }
-
-      .day.is-holiday.is-today {
-        box-shadow:
-          inset 0 0 0 2px var(--cyan),
-          inset 0 4px 0 var(--lime);
-      }
-
-      .day-number {
-        font-variant-numeric: tabular-nums;
-        line-height: 1.2;
-      }
-
-      .today-tag {
-        padding: 0 0.3rem;
-        border-radius: 4px;
-        color: #04101a;
-        background: var(--cyan);
-        font-size: 0.625rem;
-        font-weight: 700;
-        letter-spacing: 0.02em;
-        line-height: 1.5;
-        text-transform: uppercase;
-      }
-
-      .day-marker {
-        width: 0.4rem;
-        height: 0.4rem;
-        border-radius: 50%;
-        background: var(--lime);
-      }
-
+      .day-number { display: grid; place-items: center; width: 1.875rem; height: 1.875rem; border-radius: 50%; line-height: 1.35; flex-shrink: 0; }
+      .weekday:first-child, .day:nth-child(7n+1) { color: var(--holiday); }
+      .weekday:nth-child(7), .day:nth-child(7n) { color: var(--blue); }
+      .calendar .is-outside { color: var(--faint); background: var(--tint); font-weight: 400; }
+      .calendar .is-holiday { background: var(--holiday-soft); color: var(--holiday); font-weight: 700; }
+      .day.is-holiday:hover, .day.is-selected { background: var(--holiday-hover); }
+      .day.is-holiday:focus-visible { outline-offset: -3px; }
+      .day.is-selected .day-number { background: var(--holiday); color: var(--paper); }
+      .day.is-today .day-number { background: var(--today); color: white; font-weight: 720; }
+      .day.is-today.is-selected .day-number { box-shadow: 0 0 0 2px var(--holiday); }
       .day-name {
-        display: none;
-        width: 100%;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        max-width: 100%;
         overflow: hidden;
-        font-size: 0.75rem;
-        line-height: 1.3;
+        overflow-wrap: normal;
         text-overflow: ellipsis;
-        white-space: nowrap;
-      }
-
-      .legend {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.4rem 1rem;
-        margin-top: 0.75rem;
-        color: var(--muted);
-        font-size: 0.8rem;
-      }
-
-      .legend span {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.4rem;
-      }
-
-      .swatch {
-        display: inline-block;
-        width: 0.85rem;
-        height: 0.85rem;
-        border-radius: 3px;
-      }
-
-      .swatch.holiday {
-        background: #142313;
-        box-shadow: inset 0 2px 0 var(--lime);
-      }
-
-      .swatch.today {
-        box-shadow: inset 0 0 0 2px var(--cyan);
-      }
-
-      .swatch.weekend {
-        color: var(--coral);
-        font-weight: 700;
-        font-size: 0.75rem;
-        line-height: 0.85rem;
+        text-wrap: balance;
+        hyphens: auto;
+        font-size: .78125rem;
+        line-height: 1.3;
+        font-weight: 620;
         text-align: center;
       }
+      .day-marker, .today-tag { display: none; }
+      .legend { margin-top: 1.1rem; justify-content: center; flex-wrap: wrap; gap: .5rem 1.4rem; font-size: .8125rem; color: var(--muted); }
+      .legend span { gap: .4rem; }
+      .swatch { width: .6rem; height: .6rem; border-radius: 50%; background: var(--blue); }
+      .swatch.holiday { background: var(--holiday); }
+      .swatch.weekend { background: linear-gradient(90deg, var(--holiday) 50%, var(--blue) 50%); }
 
-      .side {
-        display: grid;
-        align-content: start;
-        gap: 1rem;
-      }
-
-      .side h3 {
-        margin-bottom: 0.5rem;
-        color: var(--ink-soft);
-        font-size: 0.95rem;
-        font-weight: 620;
-      }
-
-      .month-list {
-        display: grid;
-        gap: 0.4rem;
-        padding: 0;
-        list-style: none;
-      }
-
+      .side { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+      .side h3 { font-size: 1.25rem; letter-spacing: -.025em; line-height: 1.4; }
+      .agenda-head { gap: .625rem; }
+      .month-count { padding: .14rem .55rem; border-radius: 1rem; color: var(--blue); background: var(--blue-soft); font-size: .875rem; font-weight: 750; }
+      .month-list { padding: 0; list-style: none; margin-top: .75rem; }
+      .month-list li + li { border-top: 1px solid var(--line); }
       .entry {
         display: grid;
-        grid-template-columns: 6.25rem minmax(0, 1fr);
-        gap: 0.75rem;
-        width: 100%;
-        padding: 0.6rem 0.75rem;
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        background: var(--surface);
-        text-align: left;
-        cursor: pointer;
+        width: calc(100% + 1rem);
+        margin-inline: -.5rem;
+        grid-template-columns: auto minmax(0,1fr) auto;
+        gap: .875rem;
+        align-items: center;
+        text-align: start;
+        padding: 1rem .5rem;
+        background: transparent;
+        border: 0;
+        border-radius: .75rem;
       }
-
-      .entry:hover,
-      .entry[aria-pressed="true"] {
-        border-color: var(--lime);
+      .entry::after {
+        content: "";
+        border: solid var(--muted);
+        border-width: 1.6px 1.6px 0 0;
+        width: .5rem;
+        height: .5rem;
+        margin-right: .25rem;
+        transform: rotate(45deg);
       }
+      .entry:hover { background: var(--tint); }
+      .entry[aria-pressed="true"] { background: var(--blue-soft); }
+      .entry[aria-pressed="true"]::after { transform: rotate(135deg); border-color: var(--blue); }
+      .entry time { display: grid; place-items: center; min-width: 3.25rem; min-height: 3.625rem; padding: .4rem; border-radius: .8rem; background: var(--holiday-soft); color: var(--holiday); font-size: .8125rem; font-weight: 650; line-height: 1.3; }
+      .entry time strong { font-size: 1.375rem; letter-spacing: -.02em; }
+      .entry-names { display: grid; gap: .16rem; }
+      .entry-name { font-weight: 680; font-size: 1.025rem; letter-spacing: -.015em; line-height: 1.4; }
+      .entry-type, .note { color: var(--muted); font-size: .875rem; }
+      .entry-type + .entry-name { margin-top: .55rem; }
+      #month-empty { padding: 1.25rem 0; }
+      .verification { display: flex; gap: .55rem; align-items: flex-start; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .8125rem; line-height: 1.55; color: var(--muted); }
+      .verification::before { content: ""; flex: none; width: .5rem; height: .5rem; margin-top: .36rem; border-radius: 50%; background: var(--pending); }
+      .verification[data-state="verified"]::before { background: var(--ok); }
+      .verification[data-state="stale"]::before { background: var(--holiday); }
+      .details { padding: 1rem; margin: .75rem -.5rem 1.125rem; scroll-margin-block: 1rem; font-size: .875rem; background: var(--tint); border-radius: .8rem; }
+      .details h4 { color: var(--blue); font-size: .875rem; margin-bottom: .5rem; }
+      .details dt { font-weight: 680; }
+      .details dd { color: var(--muted); margin-top: .35rem; }
+      .details strong { color: var(--ink); }
+      #year-stats-title { gap: .55rem; font-size: 1.125rem; }
+      #year-stats-title svg { color: var(--blue); }
+      .year-stats { display: grid; gap: .95rem; margin-top: 1.25rem; }
+      .year-stats > div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+      .year-stats dt { font-size: .9375rem; color: var(--muted); }
+      .year-stats dd { font-size: 1.125rem; font-weight: 720; line-height: 1.35; }
+      .year-stats > div:nth-child(2) dd { color: var(--blue); }
+      .year-stats > div:last-child { border-top: 1px solid var(--line); padding-top: .95rem; }
+      .alert { display: flex; justify-content: space-between; gap: 1rem; margin: .8rem 0; align-items: center; flex-wrap: wrap; padding: 1rem; color: var(--holiday); background: var(--holiday-soft); border-radius: .875rem; }
+      .grid-note { grid-column: 1 / -1; padding: 1rem; background: var(--tint); }
 
-      .entry time {
-        color: var(--lime-ink);
-        font-family: var(--mono);
-        font-size: 0.8rem;
-        font-variant-numeric: tabular-nums;
-        line-height: 1.6;
-      }
-
-      .entry-names {
-        display: grid;
-        gap: 0.15rem;
-        min-width: 0;
-      }
-
-      .entry-name {
-        color: var(--ink);
-        font-size: 0.925rem;
-        overflow-wrap: anywhere;
-      }
-
-      .entry-type {
+      .panel { margin-top: clamp(3rem, 5vw, 4.5rem); }
+      .panel-head { margin-bottom: 1.5rem; }
+      .panel h2 { font-size: clamp(1.5rem, 2.2vw, 1.875rem); letter-spacing: -.03em; line-height: 1.25; }
+      .section-lead { margin-top: .5rem; color: var(--muted); max-width: 70ch; }
+      .command { border-radius: 1rem; padding: 1rem 1.375rem 1.35rem; }
+      .command-head, .code-head, footer .wrap { justify-content: space-between; gap: .65rem; }
+      .command-label, .code-block h3 { font-weight: 700; font-size: .9375rem; }
+      .command-text { display: block; margin-top: .5rem; }
+      .command-text::before { content: attr(data-prompt); margin-right: .65rem; color: var(--blue); font-weight: 650; }
+      .copy-button { flex: none; width: 5rem; padding: .5rem; color: var(--blue); font-size: .875rem; overflow-wrap: anywhere; }
+      .copy-button[data-state="copied"] { color: var(--ok); }
+      .copy-hint { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
+      .usage { margin-top: 1.25rem; }
+      .usage summary { color: var(--blue); width: fit-content; padding-block: .6rem; font-weight: 650; }
+      .usage summary:hover { text-decoration: underline; text-underline-offset: .2em; }
+      .code-block { display: flex; flex-direction: column; gap: .625rem; }
+      .code-block > h3 { display: flex; align-items: center; min-height: 2.75rem; }
+      .scroll-cue {
+        display: inline-flex;
+        margin-left: auto;
+        padding-left: .5rem;
+        align-items: center;
+        gap: .35rem;
         color: var(--muted);
-        font-size: 0.75rem;
-      }
-
-      .note {
-        color: var(--muted);
-        font-size: 0.875rem;
-      }
-
-      .note.is-error {
-        color: var(--coral);
-      }
-
-      .details {
-        padding: 0.9rem 1rem;
-        border: 1px solid rgba(189, 243, 106, 0.35);
-        border-radius: 8px;
-        background: rgba(189, 243, 106, 0.05);
-      }
-
-      .details dl {
-        display: grid;
-        gap: 0.6rem;
-      }
-
-      .details dt {
-        color: var(--ink);
-        font-weight: 620;
-      }
-
-      .details dd {
-        color: var(--muted);
-        font-size: 0.85rem;
-      }
-
-      .year-stats {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 1px;
-        overflow: hidden;
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        background: var(--line);
-      }
-
-      .year-stats > div {
-        display: flex;
-        flex-direction: column-reverse;
-        justify-content: flex-end;
-        padding: 0.75rem;
-        background: var(--surface);
-      }
-
-      .year-stats dt {
-        color: var(--muted);
-        font-size: 0.75rem;
-        line-height: 1.35;
-      }
-
-      .year-stats dd {
-        font-family: var(--mono);
-        font-size: 1.25rem;
-        font-variant-numeric: tabular-nums;
-      }
-
-      /* Install / API */
-      .two-col {
-        display: grid;
-        gap: 1.25rem;
-      }
-
-      .code-block {
-        position: relative;
-        min-width: 0;
-      }
-
-      .code-block h3 {
-        margin-bottom: 0.4rem;
-        color: var(--muted);
-        font-family: var(--mono);
-        font-size: 0.75rem;
+        font-size: .8125rem;
         font-weight: 500;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
       }
-
+      .scroll-cue::before { content: "↔"; font-size: 1rem; }
+      code, pre { font: .875rem/1.7 var(--mono); }
       pre {
-        max-width: 100%;
+        white-space: pre;
         overflow-x: auto;
-        padding: 0.9rem 1rem;
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        color: var(--ink-soft);
-        background: #050912;
-        font-family: var(--mono);
-        font-size: 0.8125rem;
-        line-height: 1.65;
+        word-break: normal;
+        overflow-wrap: normal;
+        color: #eff6ff;
+        background: #122542;
+        scrollbar-color: #94baff #122542;
+        padding: 1.25rem;
+        border-radius: .875rem;
         tab-size: 2;
       }
+      pre code { display: block; width: max-content; min-width: 100%; }
+      .table-scroll { padding: 0; overflow: auto; border-radius: 1rem; }
+      .endpoint-table { border-collapse: collapse; width: 100%; text-align: start; font-size: .9375rem; }
+      .endpoint-table th, .endpoint-table td { padding: .5rem 1.25rem; text-align: start; }
+      .endpoint-table th { background: var(--tint); color: var(--muted); padding-block: .875rem; font-size: .875rem; }
+      .endpoint-table td { border-top: 1px solid var(--line); }
+      .endpoint-table a { display: inline-flex; align-items: center; min-height: 2rem; text-decoration: none; }
+      .endpoint-table a:hover { text-decoration: underline; }
+      .endpoint-table .num { text-align: end; }
+      .data-summary { margin-top: 1rem; text-align: end; color: var(--muted); font-size: .875rem; }
+      .stack-top { margin-top: 1.5rem; }
+      .stack-top-sm { margin-top: .875rem; }
+      footer { border-top: 1px solid var(--line); padding-block: 1.625rem; color: var(--muted); font-size: .875rem; }
+      footer .wrap, footer ul { flex-wrap: wrap; }
+      footer ul { padding: 0; gap: .25rem 1.5rem; list-style: none; }
+      footer a { display: inline-flex; align-items: center; min-height: 2.75rem; color: inherit; }
+      footer a:hover { color: var(--blue); }
 
-      pre:focus-visible {
-        outline-offset: 0;
+      @media (max-width: 1020px) {
+        .calendar-layout { gap: 1rem; grid-template-columns: minmax(0, 1.85fr) minmax(17.5rem, 1fr); }
+        .side { gap: 1rem; }
+        .panorama { width: 60%; right: -6%; }
+        .intro-copy { max-width: 49%; }
+        .lead { font-size: 1rem; }
+        .entry { gap: .625rem; }
+        .entry-name { font-size: 1rem; }
       }
-
-      .tok-key {
-        color: var(--cyan);
+      @media (max-width: 875px) {
+        .calendar-layout { grid-template-columns: minmax(0, 1fr); }
+        .side { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+        .topnav { gap: 1rem; }
+        .topnav a:first-child { display: none; }
+        .intro { padding-block: 1.75rem 2.75rem; min-height: 0; }
+        .panorama { width: 62%; right: -8%; }
+        .field select { min-height: 2.875rem; width: 13rem; }
+        .two-col, .quick-start { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
       }
-
-      .endpoint-table {
-        width: 100%;
-        border-collapse: collapse;
-        font-size: 0.9rem;
+      @media (max-width: 680px) {
+        .wrap { width: calc(100% - 2rem); }
+        .topbar { min-height: 3.875rem; gap: .5rem; }
+        .brand { font-size: 1.0625rem; gap: .375rem; }
+        .brand svg { width: 1.875rem; height: 1.875rem; }
+        .topnav a { display: none; }
+        .topnav { gap: .25rem; }
+        .topnav .developer-link { display: inline-flex; color: var(--ink); }
+        .language select { font-size: .875rem; }
+        .intro { padding: 1.6rem 0 calc(22vw + 1.625rem); }
+        .intro-copy { max-width: 100%; }
+        h1 { font-size: clamp(1.65rem, 7.5vw, 2.15rem); }
+        .lead { margin-top: .45rem; font-size: .9375rem; }
+        .field { margin-top: 1rem; }
+        .field select { width: 11.5rem; padding-left: 2.3rem; padding-right: 1.7rem; font-size: .9375rem; }
+        .field svg { width: 1.1rem; left: .75rem; }
+        .field::after { right: .85rem; }
+        .panorama { width: 91%; right: -7%; bottom: .15rem; }
+        .side { grid-template-columns: minmax(0, 1fr); }
+        .sheet { padding: 1rem .75rem; }
+        .month-bar { gap: .25rem; margin: 0 .25rem .875rem; }
+        .month-label { font-size: clamp(1.125rem, 4.5vw, 1.375rem); }
+        .icon-button { border-color: transparent; }
+        #today-button { margin-right: 0; padding-inline: .75rem; font-size: .875rem; }
+        .day { height: clamp(3.125rem, 13vw, 4rem); padding: .1rem 0; justify-content: center; font-size: .9375rem; }
+        .day-name { display: none; }
+        .day-marker { position: absolute; bottom: .25rem; display: block; width: .325rem; height: .325rem; border-radius: 50%; background: currentColor; }
+        .legend { gap: .35rem 1rem; margin-top: .875rem; }
+        .endpoint-table td, .endpoint-table th { padding: .5rem .625rem; }
+        .endpoint-table a { min-height: 2.75rem; }
+        .endpoint-table code { font-size: .8125rem; }
+        .command { padding-inline: 1rem; }
+        footer .wrap { justify-content: center; }
+        footer ul { justify-content: center; gap: .5rem 1rem; }
       }
-
-      .table-scroll {
-        overflow-x: auto;
-        border: 1px solid var(--line);
-        border-radius: 8px;
+      @media (max-width: 365px) {
+        .wrap { width: calc(100% - 1.75rem); }
+        .sheet { padding-inline: .5rem; }
+        .brand { font-size: .9375rem; }
+        .brand svg { width: 1.6rem; height: 1.6rem; }
+        .topbar, .topnav { gap: 0; }
+        .month-bar { margin-inline: 0; gap: 0; }
+        .month-label { font-size: 1rem; }
+        #today-button { padding-inline: .525rem; }
+        .language svg { display: none; }
+        .language select { padding-left: .65rem; }
+        .field select { width: 10.5rem; }
       }
-
-      .endpoint-table th,
-      .endpoint-table td {
-        padding: 0.55rem 0.8rem;
-        border-bottom: 1px solid var(--line);
-        text-align: left;
-        white-space: nowrap;
-      }
-
-      .endpoint-table tr:last-child td {
-        border-bottom: 0;
-      }
-
-      .endpoint-table th {
-        color: var(--muted);
-        background: var(--surface);
-        font-size: 0.75rem;
-        font-weight: 600;
-      }
-
-      .endpoint-table td:first-child {
-        color: var(--ink-soft);
-      }
-
-      .endpoint-table code,
-      .inline-code {
-        font-family: var(--mono);
-        font-size: 0.82rem;
-      }
-
-      .endpoint-table .num {
-        font-family: var(--mono);
-        font-variant-numeric: tabular-nums;
-        text-align: right;
-      }
-
-      .data-summary {
-        margin-top: 0.75rem;
-        color: var(--muted);
-        font-family: var(--mono);
-        font-size: 0.8rem;
-      }
-
-      .alert {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 0.5rem 1rem;
-        margin-bottom: 0.75rem;
-        padding: 0.65rem 0.75rem 0.65rem 1rem;
-        border: 1px solid rgba(255, 159, 149, 0.45);
-        border-radius: 8px;
-        color: var(--coral);
-        background: rgba(255, 159, 149, 0.06);
-        font-size: 0.9rem;
-      }
-
-      .alert[hidden],
-      .verification[hidden] {
-        display: none;
-      }
-
-      .verification {
-        display: flex;
-        gap: 0.5rem;
-        margin-top: 0.6rem;
-        color: var(--muted);
-        font-size: 0.8rem;
-      }
-
-      .verification::before {
-        flex: none;
-        width: 0.5rem;
-        height: 0.5rem;
-        margin-top: 0.45rem;
-        border-radius: 50%;
-        background: #ffd479;
-        content: "";
-      }
-
-      .verification[data-state="verified"]::before {
-        background: var(--lime);
-      }
-
-      .verification[data-state="stale"]::before {
-        background: var(--coral);
-      }
-
-      .grid-note {
-        grid-column: 1 / -1;
-        padding: 1rem;
-        background: var(--bg-raised);
-      }
-
-      .stack-top {
-        margin-top: 1.25rem;
-      }
-
-      .stack-top-sm {
-        margin-top: 0.6rem;
-      }
-
-      footer {
-        padding-block: 1.5rem 2.5rem;
-        border-top: 1px solid var(--line);
-        color: var(--muted);
-        font-size: 0.875rem;
-      }
-
-      footer ul {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem 1.25rem;
-        margin-bottom: 0.75rem;
-        padding: 0;
-        list-style: none;
-      }
-
-      /* Narrow cells cannot fit the label; the cyan ring and legend mark today. */
-      @media (max-width: 639px) {
-        .today-tag {
-          display: none;
-        }
-      }
-
-      @media (min-width: 640px) {
-        .day {
-          min-height: 4.5rem;
-          padding: 0.5rem;
-        }
-
-        .day-marker {
-          display: none;
-        }
-
-        .day-name {
-          display: block;
-        }
-      }
-
-      @media (min-width: 900px) {
-        .intro {
-          grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-          align-items: center;
-          gap: 3.5rem;
-        }
-
-        .quick-start {
-          display: block;
-        }
-
-        .calendar-layout {
-          grid-template-columns: minmax(0, 1.7fr) minmax(16rem, 1fr);
-          align-items: start;
-        }
-
-        .two-col {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-
-        .day {
-          min-height: 5.25rem;
-        }
-      }
-
-      @media (max-width: 560px) {
-        .topnav a {
-          display: none;
-        }
-
-        .kicker {
-          margin-bottom: 0.5rem;
-          font-size: 0.6875rem;
-        }
-
-        .lead {
-          margin-top: 0.6rem;
-          font-size: 0.9375rem;
-        }
-
-        .actions {
-          flex-wrap: nowrap;
-          margin-top: 1rem;
-        }
-
-        .section-lead {
-          display: none;
-        }
-
-        .actions .button {
-          flex: 1 1 0;
-          min-width: 0;
-          padding-inline: 0.75rem;
-        }
-
-        .panel-head {
-          flex-wrap: nowrap;
-          align-items: center;
-          gap: 0.75rem;
-          margin-bottom: 0.9rem;
-        }
-
-        .panel-head h2 {
-          font-size: 1.125rem;
-        }
-
-        /* The select keeps its label for assistive tech. */
-        .panel-head .field label {
-          position: absolute;
-          width: 1px;
-          height: 1px;
-          overflow: hidden;
-          clip: rect(0 0 0 0);
-          clip-path: inset(50%);
-          white-space: nowrap;
-        }
-
-        .month-label {
-          font-size: 1rem;
-        }
-
-        .year-stats dd {
-          font-size: 1.1rem;
-        }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        *,
-        *::before,
-        *::after {
-          scroll-behavior: auto !important;
-          transition: none !important;
-          animation: none !important;
-        }
-      }
-
       @media (prefers-reduced-motion: no-preference) {
-        html {
-          scroll-behavior: smooth;
-        }
+        html { scroll-behavior: smooth; }
+        .entry::after { transition: transform .16s ease; }
       }
     </style>
   </head>
@@ -1116,94 +524,187 @@
     <header>
       <div class="wrap topbar">
         <a class="brand" href="./">
-          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="10.5" fill="none" stroke="#5ee0ff" stroke-width="1.5" />
-            <path d="M1.5 12h21M12 1.5c4.5 4.5 4.5 16.5 0 21M12 1.5c-4.5 4.5-4.5 16.5 0 21" fill="none" stroke="#5ee0ff" stroke-width="1.2" />
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <circle cx="17" cy="19" r="14" fill="currentColor"/>
+            <g transform="rotate(-24 17 19)" stroke="var(--paper)" stroke-width="1.6">
+              <ellipse cx="17" cy="19" rx="6.6" ry="14"/>
+              <path d="M3 19h28M5 12q12 4 24 0M5 26q12-4 24 0"/>
+            </g>
+            <path d="M28 0c1 6 2 7 8 8-6 1-7 2-8 8-1-6-2-7-8-8 6-1 7-2 8-8Z" fill="#ff7447" stroke="var(--paper)" stroke-width="1.5"/>
           </svg>
           World Holidays
         </a>
-        <div class="topnav">
-          <a href="#install" data-i18n="navInstall">Install</a>
-          <a href="#api" data-i18n="navApi">API</a>
-          <label class="visually-hidden" id="language-select-label" for="language-select" data-i18n="language">Language</label>
-          <select id="language-select">
-            <option value="en">English</option>
-            <option value="ko">한국어</option>
-          </select>
-        </div>
+        <nav class="topnav">
+          <a href="#calendar" data-i18n="navCalendar">Calendar</a>
+          <a href="#install" data-i18n="navInstall">Flutter</a>
+          <a href="#api" data-i18n="navApi">JSON API</a>
+          <a class="repo-link" href="https://github.com/beomq/world_holidays">GitHub
+            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10"/></svg>
+          </a>
+          <a href="#install" class="developer-link">
+            <span class="visually-hidden" data-i18n="installTitle">Install the Flutter package</span>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>
+          </a>
+          <div class="language">
+            <label class="visually-hidden" for="language-select" data-i18n="language">Language</label>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/>
+            </svg>
+            <select id="language-select">
+              <option value="en">English</option>
+              <option value="ko">한국어</option>
+            </select>
+          </div>
+        </nav>
       </div>
-      <div class="wrap intro">
-        <div class="intro-copy">
-          <p class="kicker" data-i18n="kicker">Flutter package · static JSON API</p>
-          <h1 id="page-title" data-i18n="title">World holiday calendar</h1>
-          <p class="lead" id="header-description" data-i18n="headerDescription">
-            Public holidays by country and month, offline in Flutter and as
-            static JSON.
-          </p>
-          <div class="actions">
-            <a class="button primary" href="#install" data-i18n="actionInstall">Install package</a>
-            <a class="button" href="#api" data-i18n="actionJson">JSON API</a>
+      <div class="sky">
+        <div class="wrap intro">
+          <div class="intro-copy">
+            <h1 id="page-title" data-i18n="title">World holiday calendar</h1>
+            <p class="lead" id="header-description" data-i18n="headerDescription">Choose a country to see its public holidays.</p>
+            <div class="field">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/>
+              </svg>
+              <label for="country-select" class="visually-hidden" data-i18n="country">Country</label>
+              <select id="country-select" disabled></select>
+            </div>
           </div>
+          <svg class="panorama" aria-hidden="true" viewBox="0 0 800 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="sun" x2="0" y2="1">
+                <stop stop-color="#ffb654"/><stop offset="1" stop-color="#ff704c"/>
+              </linearGradient>
+              <linearGradient id="water" x2="0" y2="1">
+                <stop stop-color="#579fe9"/><stop offset="1" stop-color="#b9e3fa"/>
+              </linearGradient>
+              <linearGradient id="shore">
+                <stop stop-color="white" stop-opacity="0"/><stop offset=".19" stop-color="white"/>
+                <stop offset=".91" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+              </linearGradient>
+              <mask id="coast"><path fill="url(#shore)" d="M0 0h800v290H0z"/></mask>
+              <g id="pine">
+                <path d="M0 0v-28" stroke="currentColor" stroke-width="2"/>
+                <path fill="currentColor" d="M0-43l-7 17 4-1-7 12 5-1-8 12h26L5-16l5 1-7-12 4 1z"/>
+              </g>
+              <g id="bridge-tower">
+                <path d="M0 0l2-108h4L7 0m10 0 1-108h4L24 0" fill="#ce4433"/>
+                <path d="M6-101h12M6-94h12M6-74h12M6-44h12M6-27h12" stroke="#ce4433" stroke-width="4"/>
+                <path d="M0 0h24" stroke="#163f76" stroke-width="7"/>
+                <path d="M2-105v104m18-104v104" stroke="#ff8350" stroke-width="2"/>
+              </g>
+              <pattern id="cables" width="11" height="100" patternUnits="userSpaceOnUse">
+                <path d="M2 0v100" stroke="#c94b38" stroke-width="1.15"/>
+              </pattern>
+              <g id="eaves">
+                <path fill="#084184" d="M-41-14Q-21-7-4-21L0-26 4-21Q21-7 41-14L35-5H-35z"/>
+                <path d="M-41-14Q-21-6-4-21M4-21Q21-6 41-14" stroke="#40749f" stroke-width="2"/>
+                <path fill="#153460" d="M-36-7H36L30-2H-30z"/>
+                <path fill="#e95839" d="M-29-4h58V9h-58z"/>
+                <path fill="#ffcc7d" d="M-25-3h10V8h-10zm14 0h9V8h-9zM2-3h9V8H2zm13 0h10V8H15z"/>
+                <path d="M-32 7h64m-59-10h54" stroke="#143562" stroke-width="2"/>
+              </g>
+              <g id="gull" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M0 0q6-1 9 5 2-6 9-7"/>
+              </g>
+            </defs>
+            <!-- Sky, islands and the route across the bay. -->
+            <g class="clouds" fill="#fff">
+              <path d="M35 154q4-11 26-11c1-20 27-21 34-8q18-8 24 9 21-1 27 10z"/>
+              <path d="M289 101q8-11 24-9c3-13 17-19 28-14 8-24 49-21 54 5 10-4 22 0 27 9 12 0 23 3 28 9z"/>
+              <path d="M625 80q6-10 22-8c3-11 15-16 25-12 10-28 50-22 54 4q26-6 35 16z"/>
+            </g>
+            <circle cx="469" cy="123" r="65" fill="url(#sun)"/>
+            <path d="M477 104h82m-65 6h27m-444 7h46" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+            <path d="M116 93C214-12 340 85 476 43" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="4 7"/>
+            <g transform="translate(511 32) rotate(-18)">
+              <path d="M-23-4h16l-13-19h9L8-5h18q8 1 10 5-3 5-10 5H7l-19 18h-9l14-19h-16l-8 6h-5l4-10-4-10h5z" fill="currentColor"/>
+              <path d="M-31 0h57" stroke="#bfe0ff" stroke-width="1.4"/>
+            </g>
+            <g mask="url(#coast)">
+              <path fill="#b1d2f1" d="M0 212q100-26 160-18l39-14 16 4 35-20 13 5 43-22 81 25 66-13 41 10 46-16 15 5 32-10 53 14 47-8 84 23 29 29v52H0z"/>
+              <path fill="#669edb" d="M258 201q78-25 126-92l23-2q62 73 178 89z"/>
+              <path fill="#3880ca" d="M322 200l55-51-4 12 34-54q46 56 140 86z"/>
+              <path fill="#f7fbff" d="M352 147l32-38 23-2 36 34-16-5-4 4-11-12-2 8-12-14-10 21 2-16-17 13 4-9z"/>
+              <path d="M304 175l49-24-29 20 17-6-20 14zm80-18 10-17-6 19-18 19zm54-6 48 28-25-8z" fill="#95c4ea"/>
+              <path fill="#659ad1" d="M0 238q59-51 158-32l83-25 76 19 121-20 45 9 27-10 43 3q75-31 123-29 66-1 124 31v55z"/>
+              <!-- City blocks and an observation tower. -->
+              <path fill="#4384c1" d="M462 214v-30h12v-13h12v-23h18v39h10v-51h13v28h7v-12l15-8v41h6v-15h32v44zm167 0v-47h7v-32h13v28h5v-38l16 7v37h23v45z"/>
+              <path stroke="#d7eefd" opacity=".7" stroke-width="3" stroke-dasharray="2 4" d="M493 152v29m5-29v29m23-39v34m21-20v25m119-44v32"/>
+              <path fill="#1e62a2" d="M556 193l9-82h5l10 82z"/>
+              <path d="M567 44v66" stroke="#2a5895" stroke-width="2"/>
+              <path d="M567 59v34" stroke="#ed6447" stroke-width="4" stroke-dasharray="8 4"/>
+              <path fill="#2e5288" d="M555 91l6-5h13l6 5-3 20-6 5h-8l-5-5z"/>
+              <path d="M556 95h23m-22 6h21m-19 8h17" stroke="#ffbd72" stroke-width="3"/>
+              <path d="M577 181q46-34 110-27t129 36v46H564z" fill="#2d78af"/>
+              <path fill="#216aad" d="M58 228q60-33 128-16t135-9q40-20 100-13t99 12l92-19 165 28 38 24H30z"/>
+              <path fill="url(#water)" d="M0 221q200 0 331-3t492-4v76H0z"/>
+              <g stroke="#daf4ff" stroke-linecap="round" stroke-width="2.6">
+                <path d="M25 240h153m31 9h78m10 14h119m45-39h49m-221 5h67m35 16h68m26 13h139m36-11h49M103 277h93m430-11h90"/>
+                <path stroke="#ffdd9d" d="M436 230h51m-36 5h53m-47 5h17m-8 11h19"/>
+              </g>
+              <!-- Suspension bridge. -->
+              <path fill="url(#cables)" d="M65 195q54-3 101-87 99 166 213 20 31 61 117 64v7H65z"/>
+              <path stroke="#cf4b39" stroke-width="3.2" d="M65 195q54-3 101-87 99 166 213 20 31 61 117 64"/>
+              <path stroke="#ec704a" stroke-width="2.3" d="M78 195q56-7 105-87 92 149 212 20 27 55 114 64"/>
+              <use href="#bridge-tower" transform="translate(164 231) scale(1.18)"/>
+              <use href="#bridge-tower" transform="translate(377 224) scale(.95)"/>
+              <path d="M41 200l491-8" stroke="#163861" stroke-width="9"/>
+              <path d="M41 197l491-8" stroke="#fc7950" stroke-width="5"/>
+              <path d="M41 200l491-8" stroke="#ffa576" stroke-width="3" stroke-dasharray="4 2"/>
+              <!-- Shoreline, traditional roofs and trees. -->
+              <path fill="#165998" d="M459 229q39-14 53-27c41-38 85 7 126-14s83-18 162 11v34z"/>
+              <g transform="translate(634 143)">
+                <path stroke="#183965" stroke-width="3" d="M0-69v26"/>
+                <path stroke="#183965" stroke-width="9" stroke-dasharray="2 3" d="M0-60v16"/>
+                <use href="#eaves" transform="translate(0 -24) scale(.83)"/>
+                <use href="#eaves" transform="translate(0 0) scale(1.04)"/>
+                <use href="#eaves" transform="translate(0 26) scale(1.23)"/>
+                <path d="M-38 40h76l11 26h-98z" fill="#173963"/>
+                <path d="M-37 47h74m-78 6h82" stroke="#6297c4" stroke-width="3"/>
+              </g>
+              <g color="#123f72">
+                <use href="#pine" transform="translate(551 217) scale(1.1)"/>
+                <use href="#pine" transform="translate(577 208) scale(1.45)"/>
+                <use href="#pine" transform="translate(711 206) scale(1.86)"/>
+                <use href="#pine" transform="translate(737 206) scale(2.32)"/>
+                <use href="#pine" transform="translate(767 209) scale(1.6)"/>
+                <use href="#pine" transform="translate(99 228) scale(1.2)"/>
+                <use href="#pine" transform="translate(68 225) scale(1.8)"/>
+              </g>
+              <path fill="#153e75" d="M492 239q11-9 48-19 61-17 73-23 36-13 57-6 84 7 130-7v60zM0 175l65 27q12 7 41 9t46 26H0z"/>
+              <path fill="#0c305c" d="M579 243q56-14 81-29 67 1 140-17v48zM0 206q35 14 66 15t54 19H0z"/>
+              <g fill="#ed7145">
+                <circle cx="524" cy="209" r="8"/><circle cx="536" cy="203" r="13"/><circle cx="549" cy="212" r="6"/>
+                <circle cx="673" cy="188" r="12"/><circle cx="685" cy="182" r="16"/><circle cx="701" cy="191" r="13"/>
+                <circle cx="123" cy="211" r="13"/><circle cx="138" cy="218" r="9"/>
+              </g>
+              <g stroke="#ad3b30" stroke-width="2"><path d="M537 203v19m-6-14 6 6m147-36v25m7-17-7 8M124 210v19m-6-14 6 6"/></g>
+              <path fill="#13366a" d="M310 251h48l-6 7h-34z"/>
+              <path fill="#fff" d="M339 207v40h-26z"/><path fill="#ff7048" d="M342 220v27h13z"/>
+              <path d="M319 264h33m-22 5h14m-182-33h39m185-4h14m-258 22h73m338-2h150" stroke="#367ac2" stroke-linecap="round" stroke-width="2"/>
+            </g>
+            <use href="#gull" x="261" y="108"/><use href="#gull" x="284" y="120"/>
+            <use href="#gull" x="93" y="169"/><use href="#gull" x="743" y="107"/>
+          </svg>
         </div>
-        <section class="quick-start" aria-labelledby="quick-start-title">
-          <h2 class="quick-start-title" id="quick-start-title" data-i18n="quickStart">Quick start</h2>
-          <div class="command">
-            <div class="command-head">
-              <span class="command-label" data-i18n="quickStartFlutter">Flutter package</span>
-              <button type="button" class="copy-button" data-copy-target="hero-install-command" data-copy-hint="hero-install-hint" aria-describedby="hero-install-command" data-i18n="copy">Copy</button>
-            </div>
-            <code class="command-text" id="hero-install-command" data-prompt="$">flutter pub add world_holidays</code>
-            <p class="copy-hint" id="hero-install-hint" hidden></p>
-          </div>
-          <div class="command">
-            <div class="command-head">
-              <span class="command-label" data-i18n="quickStartJson">JSON index</span>
-              <button type="button" class="copy-button" data-copy-target="hero-json-command" data-copy-hint="hero-json-hint" aria-describedby="hero-json-command" data-i18n="copy">Copy</button>
-            </div>
-            <code class="command-text" id="hero-json-command" data-prompt="GET">https://beomq.github.io/world_holidays/<wbr />api/countries.json</code>
-            <p class="copy-hint" id="hero-json-hint" hidden></p>
-          </div>
-          <p class="quick-start-note" data-i18n="quickStartNote">No key, no sign-up. Plain GET from GitHub Pages.</p>
-        </section>
-        <p class="visually-hidden" id="copy-status" role="status" aria-live="polite"></p>
       </div>
     </header>
 
     <main class="wrap" id="main">
-      <section class="panel" id="calendar" aria-labelledby="calendar-title">
-        <div class="panel-head">
-          <div>
-            <h2 id="calendar-title" data-i18n="calendarTitle">Holidays by country</h2>
-            <p class="section-lead" data-i18n="calendarLead">Pick a country and month. Every holiday on a date is listed.</p>
-          </div>
-          <div class="field">
-            <label for="country-select" data-i18n="country">Country</label>
-            <select id="country-select">
-              <option value="kr">South Korea</option>
-              <option value="us">United States</option>
-              <option value="jp">Japan</option>
-              <option value="cn">China</option>
-              <option value="vn">Vietnam</option>
-              <option value="my">Malaysia</option>
-              <option value="th">Thailand</option>
-              <option value="ca">Canada</option>
-              <option value="br">Brazil</option>
-              <option value="tw">Taiwan</option>
-            </select>
-          </div>
-        </div>
-
+      <section id="calendar" aria-labelledby="calendar-title">
+        <h2 id="calendar-title" class="visually-hidden" data-i18n="calendarTitle">Holidays by country</h2>
         <div class="calendar-layout">
-          <div>
+          <div class="sheet">
             <div class="month-bar">
-              <button type="button" class="icon-button" id="prev-month" aria-label="Previous month">
-                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.75" /></svg>
-              </button>
               <h3 class="month-label" id="month-label" tabindex="-1">&nbsp;</h3>
-              <button type="button" class="icon-button" id="next-month" aria-label="Next month">
-                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.75" /></svg>
-              </button>
               <button type="button" class="text-button" id="today-button" data-i18n="today">Today</button>
+              <button type="button" class="icon-button" id="prev-month" aria-label="Previous month">
+                <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" class="icon-button" id="next-month" aria-label="Next month">
+                <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="m8 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
             </div>
             <div class="alert" id="calendar-error" role="alert" hidden>
               <span data-i18n="loadFailed">Holiday data could not be loaded.</span>
@@ -1217,25 +718,32 @@
             <p class="legend" aria-hidden="true">
               <span><span class="swatch holiday"></span><span data-i18n="legendHoliday">Holiday</span></span>
               <span><span class="swatch today"></span><span data-i18n="legendToday">Today</span></span>
-              <span><span class="swatch weekend">7</span><span data-i18n="legendWeekend">Weekend</span></span>
+              <span><span class="swatch weekend"></span><span data-i18n="legendWeekend">Weekend</span></span>
             </p>
-            <p class="verification" id="verification-status" data-state="stale" hidden></p>
           </div>
 
           <div class="side">
-            <div>
-              <h3 id="month-list-title" data-i18n="monthListTitle">Holidays this month</h3>
+            <div class="agenda">
+              <div class="agenda-head">
+                <h3 id="month-list-title" data-i18n="monthListTitle">Holidays this month</h3>
+                <span class="month-count" id="month-count" aria-hidden="true" hidden></span>
+              </div>
               <ol class="month-list" id="month-holidays" aria-labelledby="month-list-title"></ol>
               <p class="note" id="month-empty" hidden data-i18n="noHolidays">No public holidays this month.</p>
+              <div class="details" id="holiday-info" hidden>
+                <h4 data-i18n="holidayInformation">Holiday details</h4>
+                <dl id="holiday-details"></dl>
+              </div>
+              <p class="verification" id="verification-status" data-state="stale" hidden></p>
             </div>
 
-            <div class="details" id="holiday-info" hidden>
-              <h3 data-i18n="holidayInformation">Holiday details</h3>
-              <dl id="holiday-details"></dl>
-            </div>
-
-            <div>
-              <h3 id="year-stats-title"><span data-i18n="todayYear">This year</span> · <span id="current-year">—</span></h3>
+            <div class="year-summary">
+              <h3 id="year-stats-title">
+                <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8">
+                  <rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4M8 15h2m4 0h2"/>
+                </svg>
+                <span><span data-i18n="todayYear">This year</span> · <span id="current-year">—</span></span>
+              </h3>
               <dl class="year-stats" aria-labelledby="year-stats-title">
                 <div>
                   <dt data-i18n="holidaysThisYear">Holiday dates</dt>
@@ -1263,18 +771,39 @@
             <p class="section-lead" data-i18n="installLead">Bundled data answers offline; an update call refreshes it from the hosted JSON.</p>
           </div>
         </div>
-        <div class="two-col">
-          <div class="code-block">
-            <div class="code-head">
-              <h3>Terminal</h3>
-              <button type="button" class="copy-button" data-copy-target="install-command" data-copy-hint="install-hint" aria-describedby="install-command" data-i18n="copy">Copy</button>
+        <div class="quick-start">
+          <div class="command">
+            <div class="command-head">
+              <span class="command-label" data-i18n="quickStartFlutter">Flutter package</span>
+              <button type="button" class="copy-button" data-copy-target="hero-install-command" data-copy-hint="hero-install-hint" aria-describedby="hero-install-command" data-i18n="copy">Copy</button>
             </div>
-            <pre tabindex="0"><code id="install-command">flutter pub add world_holidays</code></pre>
-            <p class="copy-hint" id="install-hint" hidden></p>
+            <code class="command-text" id="hero-install-command" data-prompt="$">flutter pub add world_holidays</code>
+            <p class="copy-hint" id="hero-install-hint" hidden></p>
           </div>
-          <div class="code-block">
-            <h3>Dart</h3>
-            <pre tabindex="0"><code>import 'package:world_holidays/world_holidays.dart';
+          <div class="command">
+            <div class="command-head">
+              <span class="command-label" data-i18n="quickStartJson">JSON index</span>
+              <button type="button" class="copy-button" data-copy-target="hero-json-command" data-copy-hint="hero-json-hint" aria-describedby="hero-json-command" data-i18n="copy">Copy</button>
+            </div>
+            <code class="command-text" id="hero-json-command" data-prompt="GET">https://beomq.github.io/<wbr />world_holidays/<wbr />api/<wbr />countries.json</code>
+            <p class="copy-hint" id="hero-json-hint" hidden></p>
+          </div>
+        </div>
+        <p class="visually-hidden" id="copy-status" role="status" aria-live="polite"></p>
+        <details class="usage">
+          <summary data-i18n="usageExample">Flutter example</summary>
+          <div class="two-col">
+            <div class="code-block">
+              <div class="code-head">
+                <h3>Terminal</h3>
+                <button type="button" class="copy-button" data-copy-target="install-command" data-copy-hint="install-hint" aria-describedby="install-command" data-i18n="copy">Copy</button>
+              </div>
+              <pre tabindex="0"><code id="install-command">flutter pub add world_holidays</code></pre>
+              <p class="copy-hint" id="install-hint" hidden></p>
+            </div>
+            <div class="code-block">
+              <h3>Dart</h3>
+              <pre tabindex="0"><code>import 'package:world_holidays/world_holidays.dart';
 
 final worldHolidays = WorldHolidays();
 
@@ -1283,8 +812,9 @@ final isHoliday = worldHolidays.isHoliday('KR', DateTime(2025, 3, 3));
 
 // Cached or bundled list for one year
 final holidays = await worldHolidays.getHolidays('KR', year: 2026);</code></pre>
+            </div>
           </div>
-        </div>
+        </details>
       </section>
 
       <section class="panel" id="api" aria-labelledby="api-title">
@@ -1352,7 +882,7 @@ const { holidays } = await response.json();
 }</code></pre>
           </div>
           <div class="code-block">
-            <h3 id="holiday-example-path">api/holidays/kr.json</h3>
+            <h3><span id="holiday-example-path">api/holidays/kr.json</span></h3>
             <pre tabindex="0"><code id="holiday-response-example">{
   "country": "KR",
   "lastUpdated": "…",
@@ -1415,26 +945,21 @@ const { holidays } = await response.json();
                 CA: "Canada", BR: "Brazil", TW: "Taiwan",
               },
               language: "Language",
-              navInstall: "Install",
-              navApi: "API",
-              kicker: "Flutter package · static JSON API",
+              navCalendar: "Calendar",
+              navInstall: "Flutter",
+              navApi: "JSON API",
               title: "World holiday calendar",
-              headerDescription:
-                "Public holidays by country and month, offline in Flutter and as static JSON.",
-              actionInstall: "Install package",
-              actionJson: "JSON API",
-              quickStart: "Quick start",
+              headerDescription: "Choose a country to see its public holidays.",
+              usageExample: "Flutter example",
+              scrollCode: "Scroll sideways",
               quickStartFlutter: "Flutter package",
               quickStartJson: "JSON index",
-              quickStartNote: "No key, no sign-up. Plain GET from GitHub Pages.",
               copy: "Copy",
               copied: "Copied",
               copiedStatus: "Command copied to the clipboard.",
               copyManual:
                 "Copying is blocked here. The command is selected: press Ctrl+C (⌘C on Mac).",
               calendarTitle: "Holidays by country",
-              calendarLead:
-                "Pick a country and month. Every holiday on a date is listed.",
               country: "Country",
               previousMonth: "Previous month",
               nextMonth: "Next month",
@@ -1498,26 +1023,21 @@ const { holidays } = await response.json();
                 BR: "브라질", TW: "대만",
               },
               language: "언어",
-              navInstall: "설치",
-              navApi: "API",
-              kicker: "Flutter 패키지 · 정적 JSON API",
+              navCalendar: "달력",
+              navInstall: "Flutter",
+              navApi: "JSON API",
               title: "세계 공휴일 달력",
-              headerDescription:
-                "나라별 공휴일을 달력으로 확인하세요. 같은 데이터를 Flutter 패키지와 정적 JSON으로 제공합니다.",
-              actionInstall: "패키지 설치",
-              actionJson: "JSON API",
-              quickStart: "빠른 시작",
+              headerDescription: "나라별 공휴일과 대체 휴일을 한눈에 확인하세요.",
+              usageExample: "Flutter 사용 예시",
+              scrollCode: "좌우로 스크롤",
               quickStartFlutter: "Flutter 패키지",
               quickStartJson: "JSON 목록",
-              quickStartNote: "API 키나 가입 없이 GitHub Pages에서 GET으로 받습니다.",
               copy: "복사",
               copied: "복사됨",
               copiedStatus: "명령어를 클립보드에 복사했습니다.",
               copyManual:
                 "이 환경에서는 자동 복사가 막혀 있습니다. 명령어를 선택해 두었으니 Ctrl+C(Mac은 ⌘C)를 누르세요.",
               calendarTitle: "나라별 공휴일",
-              calendarLead:
-                "국가와 월을 고르세요. 같은 날의 공휴일을 모두 보여줍니다.",
               country: "국가",
               previousMonth: "이전 달",
               nextMonth: "다음 달",
@@ -1532,7 +1052,7 @@ const { holidays } = await response.json();
               todayYear: "올해",
               holidaysThisYear: "공휴일 일수",
               remainingThisYear: "남은 공휴일(오늘 포함)",
-              countryRecords: "전체 공휴일",
+              countryRecords: "전체 기간 공휴일",
               loading: "공휴일을 불러오는 중…",
               loadFailed: "공휴일 데이터를 불러오지 못했습니다.",
               indexFailed:
@@ -1874,10 +1394,19 @@ const { holidays } = await response.json();
           const selection = this.readSelection(search);
           this.selectedCountry = selection.country.toLowerCase();
           this.currentLanguage = selection.language;
+          const options = this.getAllowedCodes().map((code) => {
+            const option = document.createElement("option");
+            option.value = code.toLowerCase();
+            option.textContent = this.getCountryName(code);
+            return option;
+          });
+          this.el.country.replaceChildren(...options);
+          this.el.country.disabled = false;
           this.setMonthIndex(selection.year * 12 + selection.month);
           const index = this.loadIndex();
           const holidays = this.selectCountry(selection.country, search);
           this.bindEvents();
+          this.setupCodeHints();
           this.updateTranslations();
           this.updateCountryData();
           return Promise.all([index, holidays]);
@@ -1892,6 +1421,7 @@ const { holidays } = await response.json();
             next: byId("next-month"),
             today: byId("today-button"),
             list: byId("month-holidays"),
+            monthCount: byId("month-count"),
             empty: byId("month-empty"),
             info: byId("holiday-info"),
             details: byId("holiday-details"),
@@ -2402,14 +1932,17 @@ const { holidays } = await response.json();
             header.textContent = name;
             fragment.appendChild(header);
           });
-          for (const cell of this.getMonthCells()) {
+          const cells = this.getMonthCells();
+          const fiveWeeks = 5 * 7;
+          const visibleCells = cells[fiveWeeks].inMonth ? cells : cells.slice(0, fiveWeeks);
+          for (const cell of visibleCells) {
             fragment.appendChild(this.createDayElement(cell, t));
           }
           this.el.grid.replaceChildren(fragment);
           this.updateNavState();
-          this.renderMonthList(t);
-          const count = this.getMonthEntries().length;
-          this.announce(t.monthStatus(monthLabel, count));
+          const entries = this.getMonthEntries();
+          this.renderMonthList(entries, t);
+          this.announce(t.monthStatus(monthLabel, entries.length));
         }
 
         updateNavState() {
@@ -2455,6 +1988,8 @@ const { holidays } = await response.json();
             );
             element.classList.add("is-holiday");
             element.dataset.date = cell.key;
+            element.setAttribute("aria-controls", "holiday-info");
+            element.setAttribute("aria-pressed", String(cell.key === this.selectedDateKey));
             if (cell.key === this.selectedDateKey) {
               element.classList.add("is-selected");
             }
@@ -2473,8 +2008,8 @@ const { holidays } = await response.json();
               "aria-label",
               `${this.formatDate(cell.key, { dateStyle: "full" })}: ${labels.join(", ")}`
             );
-            element.addEventListener("click", () =>
-              this.showHolidayInfo(cell.key)
+            element.addEventListener("click", (event) =>
+              this.toggleHolidayInfo(cell.key, event.detail > 0)
             );
           } else if (cell.inMonth) {
             element.setAttribute(
@@ -2485,8 +2020,10 @@ const { holidays } = await response.json();
           return element;
         }
 
-        renderMonthList(t = this.t()) {
-          const entries = this.getMonthEntries();
+        renderMonthList(entries, t) {
+          const pending = this.loadState === "loading" || this.loadState === "error";
+          this.el.monthCount.hidden = pending;
+          this.el.monthCount.textContent = pending ? "" : String(entries.length);
           const fragment = document.createDocumentFragment();
           for (const entry of entries) {
             const item = document.createElement("li");
@@ -2494,17 +2031,19 @@ const { holidays } = await response.json();
             button.type = "button";
             button.className = "entry";
             button.dataset.date = entry.key;
+            button.setAttribute("aria-controls", "holiday-info");
             button.setAttribute(
               "aria-pressed",
               entry.key === this.selectedDateKey ? "true" : "false"
             );
             const time = document.createElement("time");
             time.setAttribute("datetime", entry.key);
-            time.textContent = this.formatDate(entry.key, {
-              month: "short",
-              day: "numeric",
-              weekday: "short",
-            });
+            const month = document.createElement("span");
+            month.textContent = this.formatDate(entry.key, { month: "short" });
+            const day = document.createElement("strong");
+            day.textContent = String(HolidayCalendar.fromDateKey(entry.key).getDate());
+            time.append(month, day);
+            const weekday = this.formatDate(entry.key, { weekday: "long" });
             const names = document.createElement("span");
             names.className = "entry-names";
             for (const holiday of entry.holidays) {
@@ -2513,21 +2052,21 @@ const { holidays } = await response.json();
               name.textContent = this.getHolidayLabel(holiday);
               const type = document.createElement("span");
               type.className = "entry-type";
-              type.textContent = this.getHolidayTypeLabel(holiday.type);
+              type.textContent = weekday + " · " + this.getHolidayTypeLabel(holiday.type);
               names.appendChild(name);
               names.appendChild(type);
             }
             button.appendChild(time);
             button.appendChild(names);
-            button.addEventListener("click", () =>
-              this.showHolidayInfo(entry.key)
+            button.addEventListener("click", (event) =>
+              this.toggleHolidayInfo(entry.key, event.detail > 0)
             );
             item.appendChild(button);
             fragment.appendChild(item);
           }
           this.el.list.replaceChildren(fragment);
-          this.el.empty.hidden =
-            entries.length > 0 || this.loadState === "loading" || this.loadState === "error";
+          if (this.selectedDateKey) this.markSelection();
+          this.el.empty.hidden = entries.length > 0 || pending;
         }
 
         getHolidayLabel(holiday) {
@@ -2545,6 +2084,17 @@ const { holidays } = await response.json();
 
         getHolidayTypeLabel(type) {
           return this.t().holidayTypes[type] || type;
+        }
+
+        toggleHolidayInfo(key, reveal) {
+          if (key === this.selectedDateKey) {
+            this.clearDetails();
+            this.markSelection();
+            this.announce(this.t().monthStatus(this.getMonthLabel(), this.getMonthEntries().length));
+            return;
+          }
+          this.showHolidayInfo(key);
+          if (reveal) this.el.info.scrollIntoView({ block: "nearest" });
         }
 
         showHolidayInfo(key) {
@@ -2581,16 +2131,14 @@ const { holidays } = await response.json();
 
         markSelection() {
           for (const node of this.el.grid.querySelectorAll(".day.is-holiday")) {
-            node.classList.toggle(
-              "is-selected",
-              node.dataset.date === this.selectedDateKey
-            );
+            const selected = node.dataset.date === this.selectedDateKey;
+            node.setAttribute("aria-pressed", String(selected));
+            node.classList.toggle("is-selected", selected);
           }
           for (const node of this.el.list.querySelectorAll(".entry")) {
-            node.setAttribute(
-              "aria-pressed",
-              node.dataset.date === this.selectedDateKey ? "true" : "false"
-            );
+            const selected = node.dataset.date === this.selectedDateKey;
+            node.setAttribute("aria-pressed", String(selected));
+            if (selected) node.after(this.el.info);
           }
         }
 
@@ -2599,6 +2147,26 @@ const { holidays } = await response.json();
           if (!this.el) return;
           this.el.info.hidden = true;
           this.el.details.replaceChildren();
+          if (this.el.info.parentElement !== this.el.list.parentElement) {
+            this.el.list.after(this.el.info);
+          }
+        }
+
+        setupCodeHints() {
+          if (!window.ResizeObserver) return;
+          for (const block of document.querySelectorAll(".code-block")) {
+            const pre = block.querySelector("pre");
+            const hint = document.createElement("span");
+            hint.className = "scroll-cue";
+            hint.dataset.i18n = "scrollCode";
+            hint.hidden = true;
+            block.querySelector("h3").appendChild(hint);
+            const observer = new ResizeObserver(() => {
+              hint.hidden = pre.scrollWidth <= pre.clientWidth;
+            });
+            observer.observe(pre);
+            observer.observe(pre.querySelector("code"));
+          }
         }
 
         bindEvents() {

@@ -955,6 +955,42 @@ console.log(JSON.stringify({
     }
 
 
+def test_sixth_week_and_month_list_share_the_same_detail_selection() -> None:
+    body = """
+setLocation("?country=US&lang=en&month=2026-05");
+const calendar = new HolidayCalendar();
+const done = calendar.init();
+await respond("/api/countries.json", 200, indexPayload());
+await respond("/api/holidays/us.json", 200,
+  payload("US", [row("2026-05-31", "Month-end event")]));
+await done;
+const buttons = id => document.getElementById(id)
+  .findAll(node => node.tagName === "BUTTON");
+const lastDay = buttons("calendar-grid")[0];
+const entry = buttons("month-holidays")[0];
+const panel = document.getElementById("holiday-info");
+lastDay.dispatch("click");
+const opened = !panel.hidden && text("holiday-details").includes("Month-end event");
+entry.dispatch("click");
+const closed = panel.hidden && text("holiday-details") === "";
+entry.dispatch("click");
+const reopened = !panel.hidden;
+document.getElementById("next-month").dispatch("click");
+console.log(JSON.stringify({
+  opened, closed, reopened, reset: panel.hidden,
+  nextMonth: text("month-label"), days: text("month-count"),
+}));
+"""
+    assert _run_landing(body) == {
+        "opened": True,
+        "closed": True,
+        "reopened": True,
+        "reset": True,
+        "nextMonth": "June 2026",
+        "days": "0",
+    }
+
+
 def _holiday_view_from_api(code: str, day: str, language: str) -> dict[str, JsonValue]:
     index = Path("api/countries.json").read_text(encoding="utf-8")
     path = Path(f"api/holidays/{code.lower()}.json")
