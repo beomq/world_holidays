@@ -752,7 +752,7 @@ final bundledHolidayData = <String, List<Holiday>>{
       type: HolidayType.national,
       description: const <String, String>{
         'en': 'Christmas Day',
-        'ko': '기독탄신일',
+        'ko': '크리스마스',
       },
     ),
     Holiday(
@@ -761,7 +761,7 @@ final bundledHolidayData = <String, List<Holiday>>{
       type: HolidayType.national,
       description: const <String, String>{
         'en': 'Alternative holiday for Christmas Day',
-        'ko': '기독탄신일 대체 휴일',
+        'ko': '크리스마스 대체 휴일',
       },
     ),
     Holiday(
@@ -923,7 +923,7 @@ final bundledHolidayData = <String, List<Holiday>>{
       type: HolidayType.national,
       description: const <String, String>{
         'en': 'Christmas Day',
-        'ko': '기독탄신일',
+        'ko': '크리스마스',
       },
     ),
   ],

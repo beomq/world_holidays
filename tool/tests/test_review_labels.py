@@ -24,6 +24,13 @@ PAYLOADS = Path(__file__).resolve().parents[2] / "api/holidays"
         ),
         ("KR", "2027-01-01", "New Year's Day", "신정"),
         ("KR", "2027-05-13", "Buddha's Birthday", "부처님 오신 날"),
+        ("KR", "2027-12-25", "Christmas Day", "크리스마스"),
+        (
+            "KR",
+            "2027-12-27",
+            "Alternative holiday for Christmas Day",
+            "크리스마스 대체 휴일",
+        ),
         ("KR", "2028-01-01", "New Year's Day", "신정"),
         (
             "KR",
@@ -32,6 +39,7 @@ PAYLOADS = Path(__file__).resolve().parents[2] / "api/holidays"
             "제23대 국회의원 선거일",
         ),
         ("KR", "2028-05-02", "Buddha's Birthday", "부처님 오신 날"),
+        ("KR", "2028-12-25", "Christmas Day", "크리스마스"),
         ("CA", "2027-09-06", "Labour Day", "노동절"),
         ("CA", "2028-09-04", "Labour Day", "노동절"),
         (
