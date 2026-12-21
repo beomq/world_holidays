@@ -659,6 +659,36 @@ console.log(JSON.stringify({
     }
 
 
+def test_country_flag_tracks_selection_when_index_arrives_late() -> None:
+    body = """
+setLocation("?country=KR&lang=ko&month=2027-12");
+const calendar = new HolidayCalendar();
+const done = calendar.init();
+const flag = () => text("country-flag");
+const initial = flag();
+await selectCountry("us");
+const beforeIndex = flag();
+const index = indexPayload();
+index.countries.find(item => item.code === "KR").flag = "🇰🇷";
+index.countries.find(item => item.code === "US").flag = "🇺🇸";
+index.countries.find(item => item.code === "JP").flag = "not a flag";
+await respond("/api/countries.json", 200, index);
+const resolved = flag();
+await respond("/api/holidays/us.json", 200, payload("US", []));
+await respond("/api/holidays/kr.json", 200, payload("KR", []));
+await done;
+const afterLateResponse = flag();
+await selectCountry("kr");
+const cached = flag();
+await selectCountry("jp");
+await failNetwork("/api/holidays/jp.json");
+console.log(JSON.stringify([
+  initial, beforeIndex, resolved, afterLateResponse, cached, flag(),
+]));
+"""
+    assert _run_landing(body) == ["KR", "US", "🇺🇸", "🇺🇸", "🇰🇷", "JP"]
+
+
 def test_race_late_response_cannot_override_selection() -> None:
     body = """
 setNow(2026, 1, 10, 12);
