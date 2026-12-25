@@ -51,6 +51,12 @@ void main() {
       expect(isHolidayCacheFresh(savedAt, savedAt + 7 * _day + 1), isFalse);
     });
 
+    test('a save time later than now is expired', () {
+      const now = 1700000000000;
+      expect(isHolidayCacheFresh(now + 1, now), isFalse);
+      expect(isHolidayCacheFresh(now + 30 * _day, now), isFalse);
+    });
+
     test('expired cache falls back to the bundle without a request', () async {
       final service = WorldHolidays(httpClient: _noNetwork);
       _seed({
@@ -72,6 +78,19 @@ void main() {
       });
       final holidays = await service.getHolidays('KR');
       expect(holidays.any((h) => h.name == 'Expired sentinel'), isFalse);
+      expect(holidays.first.name, '신정');
+    });
+
+    test('cache saved in the future falls back to the bundle', () async {
+      final service = WorldHolidays(httpClient: _noNetwork);
+      _seed({
+        'world_holidays_kr': _cacheText(
+          [_record('Future sentinel', '2028-12-31')],
+          _now() + 30 * _day,
+        ),
+      });
+      final holidays = await service.getHolidays('KR');
+      expect(holidays.any((h) => h.name == 'Future sentinel'), isFalse);
       expect(holidays.first.name, '신정');
     });
   });
