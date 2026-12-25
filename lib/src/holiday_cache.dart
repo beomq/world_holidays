@@ -11,8 +11,9 @@ const int holidayCacheExpiryMs = 7 * 24 * 60 * 60 * 1000;
 /// Whether a cache saved at [savedAtMs] is still usable at [nowMs].
 ///
 /// Exactly seven days old is still fresh; one millisecond more is expired.
+/// A save time later than [nowMs] (the clock was set back) is also expired.
 bool isHolidayCacheFresh(int savedAtMs, int nowMs) =>
-    nowMs - savedAtMs <= holidayCacheExpiryMs;
+    savedAtMs <= nowMs && nowMs - savedAtMs <= holidayCacheExpiryMs;
 
 /// Parses a holiday payload (hosted API response or cache record).
 ///

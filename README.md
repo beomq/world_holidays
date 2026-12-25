@@ -140,7 +140,8 @@ For fully offline use, upgrade to a package release that bundles the correction.
   on disk.
 - `getHolidays` and the asynchronous helpers prefer a readable cache for up to
   seven days, even if an older server response predates a newer bundle.
-  They use the bundle after expiry or if the cache is unreadable. Expiry
+  They use the bundle after expiry or if the cache is unreadable. A cache
+  saved later than the current device time counts as expired. Expiry
   never triggers a download.
 - To use a new bundle right after upgrading, await `clearCache()`. It tries
   to remove all countries. If removal fails, the old cache can still take
