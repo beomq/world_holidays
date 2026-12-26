@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- Treat a cache saved later than the current device time as expired and use
+  the bundled data instead. After the clock was set back, such a cache could
+  stay in use for more than seven days.
+
 ## [2.2.1] - 2026-12-21
 
 ### Fixed
