@@ -1,0 +1,59 @@
+name: Publish to pub.dev
+
+on:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+'
+
+permissions: {}
+
+jobs:
+  verify:
+    name: Verify release tag and package
+    if: >-
+      github.repository == 'beomq/world_holidays' &&
+      github.ref_type == 'tag' && github.event.created &&
+      !github.event.deleted && !github.event.forced
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Check out tagged commit and main history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check main ancestry and pubspec version
+        shell: bash
+        run: |
+          set -euo pipefail
+          commit=$(git rev-parse --verify "$GITHUB_SHA^{commit}")
+          if [[ $(git rev-parse HEAD) != "$commit" ]] || ! git merge-base --is-ancestor "$commit" refs/remotes/origin/main; then
+            echo 'The tagged commit must be checked out and present on main.' >&2
+            exit 1
+          fi
+          ruby -ryaml - <<'RUBY'
+          spec = YAML.safe_load(File.read('pubspec.yaml'))
+          abort 'Unexpected package name' unless spec.fetch('name') == 'world_holidays'
+          tag = ENV.fetch('GITHUB_REF_NAME')
+          abort 'Expected a stable release tag' unless tag.match?(/\Av[0-9]+\.[0-9]+\.[0-9]+\z/)
+          abort 'Tag does not match pubspec.yaml' unless tag == "v#{spec.fetch('version')}"
+          RUBY
+      - name: Set up Flutter from .fvmrc
+        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
+        with:
+          flutter-version-file: .fvmrc
+      - run: flutter pub get --enforce-lockfile
+      - run: flutter analyze --no-pub
+      - run: flutter test --no-pub
+      - run: dart pub publish --dry-run
+
+  publish:
+    needs: verify
+    permissions:
+      id-token: write
+    uses: dart-lang/setup-dart/.github/workflows/publish.yml@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1
+    with:
+      environment: pub.dev
+      use-flutter: true
