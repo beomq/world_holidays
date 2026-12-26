@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/beomq/world_holidays/main/logo.png" alt="World Holidays logo" width="96">
+
 # World Holidays
 
 **English** · [한국어](README.ko.md)
