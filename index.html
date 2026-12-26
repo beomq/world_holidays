@@ -607,6 +607,25 @@
         .language svg { display: none; }
         .language select { width: 6.25rem; padding-inline: .75rem 1.875rem; }
       }
+      /* Under 320px at the default text size: only when the reader enlarges the text. */
+      @media (max-width: 19.9rem) {
+        .topbar { flex-wrap: wrap; padding-block: .5rem; }
+        .brand { overflow-wrap: normal; white-space: nowrap; }
+        .topnav { flex: 1 1 100%; justify-content: flex-end; }
+        .topnav .developer-link { min-width: 44px; }
+        .picker { min-width: 0; max-width: 100%; }
+        .picker select { max-width: 100%; }
+        .language svg { display: none; }
+        .language select { width: 6.25rem; padding-inline: .75rem 1.875rem; }
+        .field select { padding-inline: 2.625rem 1.5rem; font-size: .875rem; }
+        .sheet { padding-inline: .375rem; }
+        .month-bar { flex-wrap: wrap; justify-content: flex-end; }
+        .month-label { flex: 1 0 100%; }
+        .icon-button { width: 44px; min-width: 44px; }
+        .weekday { font-size: .5625rem; letter-spacing: -.05em; }
+        .day { font-size: .75rem; }
+        .day-number { width: 100%; max-width: 1.5rem; height: 1.5rem; }
+      }
       @media (prefers-reduced-motion: no-preference) {
         html { scroll-behavior: smooth; }
         .entry::after { transition: transform .16s ease; }
