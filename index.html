@@ -9,10 +9,10 @@
       content="National and federal public holidays for South Korea, the United States, Japan, China, Vietnam, Malaysia, Thailand, Canada, Brazil and Taiwan, as a Flutter package and a static JSON API."
     />
     <link rel="canonical" href="https://beomq.github.io/world_holidays/" />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232151d4' stroke='%23ffffff' stroke-width='4'/%3E%3Cpath d='M2 32h60M32 2c12 12 12 48 0 60M32 2C20 14 20 50 32 62' fill='none' stroke='%23ffffff' stroke-width='3'/%3E%3C/svg%3E"
-    />
+    <link rel="icon" href="brand/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="brand/favicon.png" type="image/png" sizes="96x96" />
+    <link rel="icon" href="brand/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="brand/apple-touch-icon.png" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="World Holidays" />
     <meta
@@ -156,7 +156,8 @@
         text-decoration: none;
         min-width: 0;
       }
-      .brand svg { color: var(--blue); flex: none; }
+      .brand picture { flex: none; }
+      .brand img { display: block; }
       .brand:hover { color: var(--blue); }
       .topnav { gap: clamp(1.125rem, 2.6vw, 2rem); flex: none; }
       .topnav a {
@@ -563,7 +564,7 @@
         .wrap { width: calc(100% - 2rem); }
         .topbar { min-height: 3.875rem; gap: .5rem; }
         .brand { font-size: 1.0625rem; gap: .375rem; }
-        .brand svg { width: 1.875rem; height: 1.875rem; }
+        .brand img { width: 1.875rem; height: 1.875rem; }
         .topnav a { display: none; }
         .topnav { gap: .25rem; }
         .topnav .developer-link { display: inline-flex; color: var(--ink); }
@@ -598,7 +599,7 @@
         .wrap { width: calc(100% - 1.75rem); }
         .sheet { padding-inline: .5rem; }
         .brand { font-size: .9375rem; }
-        .brand svg { width: 1.6rem; height: 1.6rem; }
+        .brand img { width: 1.6rem; height: 1.6rem; }
         .topbar, .topnav { gap: 0; }
         .month-bar { margin-inline: 0; gap: 0; }
         .month-label { font-size: 1rem; }
@@ -617,14 +618,10 @@
     <header>
       <div class="wrap topbar">
         <a class="brand" href="./">
-          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-            <circle cx="17" cy="19" r="14" fill="currentColor"/>
-            <g transform="rotate(-24 17 19)" stroke="var(--paper)" stroke-width="1.6">
-              <ellipse cx="17" cy="19" rx="6.6" ry="14"/>
-              <path d="M3 19h28M5 12q12 4 24 0M5 26q12-4 24 0"/>
-            </g>
-            <path d="M28 0c1 6 2 7 8 8-6 1-7 2-8 8-1-6-2-7-8-8 6-1 7-2 8-8Z" fill="#ff7447" stroke="var(--paper)" stroke-width="1.5"/>
-          </svg>
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="brand/logo-dark.svg" />
+            <img src="brand/logo-light.svg" width="36" height="36" alt="" />
+          </picture>
           World Holidays
         </a>
         <nav class="topnav">

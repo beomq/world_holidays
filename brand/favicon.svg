@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="World Holidays">
+  <style>
+    .frame { fill: #132649; }
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #F4F7FF; }
+    }
+  </style>
+  <path class="frame" d="M40 32H216A40 40 0 0 1 256 72V216A40 40 0 0 1 216 256H40A40 40 0 0 1 0 216V72A40 40 0 0 1 40 32Z"/>
+  <path fill="#2F62E0" d="M40 48H216A24 24 0 0 1 240 72V96H16V72A24 24 0 0 1 40 48Z"/>
+  <path fill="#FFFFFF" d="M16 112H240V216A24 24 0 0 1 216 240H40A24 24 0 0 1 16 216V112Z"/>
+  <path class="frame" d="M64 0A16 16 0 0 1 80 16V64A16 16 0 0 1 64 80A16 16 0 0 1 48 64V16A16 16 0 0 1 64 0ZM192 0A16 16 0 0 1 208 16V64A16 16 0 0 1 192 80A16 16 0 0 1 176 64V16A16 16 0 0 1 192 0Z"/>
+  <path fill="#FFC04D" d="M16 208H240V216A24 24 0 0 1 216 240H40A24 24 0 0 1 16 216V208Z"/>
+  <path fill="#132649" d="M112 176H128V224H112V176Z"/>
+  <path fill="#FF7447" d="M48 176A72 60 0 0 1 192 176Z"/>
+</svg>
