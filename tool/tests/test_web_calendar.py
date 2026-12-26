@@ -1660,7 +1660,7 @@ console.log(JSON.stringify({
 def test_markup_has_no_blank_runs_and_nav_targets_are_sized() -> None:
     html = Path("index.html").read_text(encoding="utf-8")
     assert "\n\n\n" not in html
-    brand = html[html.index("      .brand {") : html.index("      .brand svg {")]
+    brand = html[html.index("      .brand {") : html.index("      .brand picture {")]
     assert "min-height: 2.75rem;" in brand
     start = html.index("      .topnav a {")
     nav_link = html[start : html.index("      .topnav a:hover")]

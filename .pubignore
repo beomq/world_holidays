@@ -1,5 +1,6 @@
 # Exclude files from pub.dev package but keep for GitHub Pages
 api/
+brand/
 index.html
 robots.txt
 sitemap.xml
