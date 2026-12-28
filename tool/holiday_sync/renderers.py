@@ -24,6 +24,7 @@ _COVERAGE_TAG = re.compile(
 )
 _SCRIPT_CLOSE = re.compile(r"</script\s*>", re.IGNORECASE)
 _TIMESTAMP = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$")
+_DART_LINE_LENGTH = 80
 _HTML_JSON_ESCAPES = {
     "<": "\\u003c",
     ">": "\\u003e",
@@ -54,6 +55,15 @@ def _dart_string(value: str) -> str:
     )
 
 
+def _dart_entry(indent: str, key: str, value: str) -> str:
+    """Write one string entry the way ``dart format`` lays it out."""
+    text = f"'{_dart_string(value)}',"
+    line = f"{indent}{key}: {text}"
+    if len(line) <= _DART_LINE_LENGTH:
+        return line
+    return f"{indent}{key}:\n{indent}    {text}"
+
+
 def render_dart(
     records: Mapping[str, tuple[HolidayRecord, ...]],
     years: tuple[int, ...],
@@ -77,7 +87,7 @@ def render_dart(
             lines.extend(
                 [
                     "    Holiday(",
-                    f"      name: '{_dart_string(holiday.name)}',",
+                    _dart_entry("      ", "name", holiday.name),
                     (
                         "      date: DateTime("
                         f"{holiday.date.year}, {holiday.date.month}, "
@@ -85,8 +95,8 @@ def render_dart(
                     ),
                     f"      type: HolidayType.{holiday.type.value.lower()},",
                     "      description: const <String, String>{",
-                    (f"        'en': '{_dart_string(holiday.description.en)}',"),
-                    (f"        'ko': '{_dart_string(holiday.description.ko)}',"),
+                    _dart_entry("        ", "'en'", holiday.description.en),
+                    _dart_entry("        ", "'ko'", holiday.description.ko),
                     "      },",
                     "    ),",
                 ]

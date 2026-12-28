@@ -141,13 +141,9 @@ require_unchanged_tree() {
   echo "working tree, untracked files and index unchanged"
 }
 
-# Hand-written Dart: every lib file except generated output, plus test/ and example/.
+# pub.dev also scores the format of the generated data in lib/src/generated.
 format_dart() {
-  local list="$CHECK_TMP/dart-sources" path sources=(test example)
-  find lib -name '*.dart' ! -path 'lib/src/generated/*' -print0 >"$list"
-  while IFS= read -r -d '' path; do sources+=("$path"); done <"$list"
-  ((${#sources[@]} > 2)) || die "no hand-written Dart sources under lib" 1
-  "$FVM" dart format --output=none --set-exit-if-changed "${sources[@]}"
+  "$FVM" dart format --output=none --set-exit-if-changed lib test example
 }
 
 # Copy the candidate's deliverables (tracked files as on disk plus untracked,
@@ -274,7 +270,7 @@ main() {
   run_step "flutter pub get (package)" "$FVM" flutter pub get --enforce-lockfile
   run_step "flutter pub get (example)" \
     "$FVM" flutter pub get --enforce-lockfile --directory example
-  run_step "dart format (hand-written lib, test, example)" format_dart
+  run_step "dart format (lib, test, example)" format_dart
   run_step "flutter analyze (package)" "$FVM" flutter analyze --no-pub
   run_step "flutter test (package)" "$FVM" flutter test --no-pub
   run_step "flutter analyze (example)" in_example "$FVM" flutter analyze --no-pub

@@ -4622,7 +4622,8 @@ final bundledHolidayData = <String, List<Holiday>>{
       date: DateTime(2028, 1, 27),
       type: HolidayType.national,
       description: const <String, String>{
-        'en': 'Chinese New Year (Second Day) (estimated; not in Kelantan and Terengganu)',
+        'en':
+            'Chinese New Year (Second Day) (estimated; not in Kelantan and Terengganu)',
         'ko': '춘절 둘째 날 (클란탄·트렝가누 제외) (추정)',
       },
     ),
@@ -5353,7 +5354,8 @@ final bundledHolidayData = <String, List<Holiday>>{
       date: DateTime(2026, 8, 12),
       type: HolidayType.national,
       description: const <String, String>{
-        'en': 'Queen Sirikit The Queen Mother\'s Birthday Anniversary and Mother\'s Day',
+        'en':
+            'Queen Sirikit The Queen Mother\'s Birthday Anniversary and Mother\'s Day',
         'ko': '시리낏 왕대비 탄신 기념일 및 어머니의 날',
       },
     ),
@@ -5407,7 +5409,8 @@ final bundledHolidayData = <String, List<Holiday>>{
       date: DateTime(2026, 12, 16),
       type: HolidayType.national,
       description: const <String, String>{
-        'en': 'Special holiday for the Royal Cremation of Queen Sirikit The Queen Mother',
+        'en':
+            'Special holiday for the Royal Cremation of Queen Sirikit The Queen Mother',
         'ko': '시리낏 왕대비 국장(다비식) 특별 휴일',
       },
     ),
@@ -5538,11 +5541,13 @@ final bundledHolidayData = <String, List<Holiday>>{
       },
     ),
     Holiday(
-      name: 'HM Queen Sirikit The Queen Mother\'s Birthday; National Mother\'s Day',
+      name:
+          'HM Queen Sirikit The Queen Mother\'s Birthday; National Mother\'s Day',
       date: DateTime(2027, 8, 12),
       type: HolidayType.national,
       description: const <String, String>{
-        'en': 'HM Queen Sirikit The Queen Mother\'s Birthday Anniversary; National Mother\'s Day',
+        'en':
+            'HM Queen Sirikit The Queen Mother\'s Birthday Anniversary; National Mother\'s Day',
         'ko': '시리낏 왕대비 탄신 기념일; 어머니의 날',
       },
     ),
@@ -5574,20 +5579,24 @@ final bundledHolidayData = <String, List<Holiday>>{
       },
     ),
     Holiday(
-      name: 'HM King Bhumibol Adulyadej the Great\'s Birthday; National Day; National Father\'s Day',
+      name:
+          'HM King Bhumibol Adulyadej the Great\'s Birthday; National Day; National Father\'s Day',
       date: DateTime(2027, 12, 5),
       type: HolidayType.national,
       description: const <String, String>{
-        'en': 'HM King Bhumibol Adulyadej the Great\'s Birthday; National Day; National Father\'s Day',
+        'en':
+            'HM King Bhumibol Adulyadej the Great\'s Birthday; National Day; National Father\'s Day',
         'ko': '푸미폰 국왕 생일; 국가의 날; 아버지의 날',
       },
     ),
     Holiday(
-      name: 'HM King Bhumibol Adulyadej the Great\'s Birthday (in lieu); National Day (in lieu); National Father\'s Day (in lieu)',
+      name:
+          'HM King Bhumibol Adulyadej the Great\'s Birthday (in lieu); National Day (in lieu); National Father\'s Day (in lieu)',
       date: DateTime(2027, 12, 6),
       type: HolidayType.national,
       description: const <String, String>{
-        'en': 'HM King Bhumibol Adulyadej the Great\'s Birthday (in lieu); National Day (in lieu); National Father\'s Day (in lieu)',
+        'en':
+            'HM King Bhumibol Adulyadej the Great\'s Birthday (in lieu); National Day (in lieu); National Father\'s Day (in lieu)',
         'ko': '푸미폰 국왕 생일 대체 휴일; 국가의 날 대체 휴일; 아버지의 날 대체 휴일',
       },
     ),
@@ -5745,20 +5754,24 @@ final bundledHolidayData = <String, List<Holiday>>{
       },
     ),
     Holiday(
-      name: 'HM Queen Sirikit The Queen Mother\'s Birthday; National Mother\'s Day',
+      name:
+          'HM Queen Sirikit The Queen Mother\'s Birthday; National Mother\'s Day',
       date: DateTime(2028, 8, 12),
       type: HolidayType.national,
       description: const <String, String>{
-        'en': 'HM Queen Sirikit The Queen Mother\'s Birthday Anniversary; National Mother\'s Day',
+        'en':
+            'HM Queen Sirikit The Queen Mother\'s Birthday Anniversary; National Mother\'s Day',
         'ko': '시리낏 왕대비 탄신 기념일; 어머니의 날',
       },
     ),
     Holiday(
-      name: 'HM Queen Sirikit The Queen Mother\'s Birthday (in lieu); National Mother\'s Day (in lieu)',
+      name:
+          'HM Queen Sirikit The Queen Mother\'s Birthday (in lieu); National Mother\'s Day (in lieu)',
       date: DateTime(2028, 8, 14),
       type: HolidayType.national,
       description: const <String, String>{
-        'en': 'HM Queen Sirikit The Queen Mother\'s Birthday Anniversary (in lieu); National Mother\'s Day (in lieu)',
+        'en':
+            'HM Queen Sirikit The Queen Mother\'s Birthday Anniversary (in lieu); National Mother\'s Day (in lieu)',
         'ko': '시리낏 왕대비 탄신 기념일 대체 휴일; 어머니의 날 대체 휴일',
       },
     ),
@@ -5781,11 +5794,13 @@ final bundledHolidayData = <String, List<Holiday>>{
       },
     ),
     Holiday(
-      name: 'HM King Bhumibol Adulyadej the Great\'s Birthday; National Day; National Father\'s Day',
+      name:
+          'HM King Bhumibol Adulyadej the Great\'s Birthday; National Day; National Father\'s Day',
       date: DateTime(2028, 12, 5),
       type: HolidayType.national,
       description: const <String, String>{
-        'en': 'HM King Bhumibol Adulyadej the Great\'s Birthday; National Day; National Father\'s Day',
+        'en':
+            'HM King Bhumibol Adulyadej the Great\'s Birthday; National Day; National Father\'s Day',
         'ko': '푸미폰 국왕 생일; 국가의 날; 아버지의 날',
       },
     ),

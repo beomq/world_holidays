@@ -313,3 +313,25 @@ def test_dart_descriptions_are_const_maps() -> None:
     assert "'ko': '추석; 개천절'," in dart
     assert "final bundledHolidayData = <String, List<Holiday>>{" in dart
     assert "const bundledSupportedYears = <int>[2024, 2025, 2026, 2027, 2028];" in dart
+
+
+def test_dart_entry_breaks_only_past_the_line_length() -> None:
+    fits = "가" * 65
+    records = {
+        "KR": tuple(
+            HolidayRecord(
+                name=name,
+                date=date(2028, 10, 3),
+                type=HolidayType.NATIONAL,
+                description=Description(en="Chuseok", ko="추석"),
+            )
+            for name in (fits, fits + "가")
+        )
+    }
+
+    lines = render_dart(records, YEARS, "0.111").splitlines()
+
+    assert f"      name: '{fits}'," in lines
+    assert len(f"      name: '{fits}',") == 80
+    broken = lines.index("      name:")
+    assert lines[broken + 1] == f"          '{fits}가',"
