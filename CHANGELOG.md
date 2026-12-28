@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Treat a cache saved later than the current device time as expired and use
   the bundled data instead. After the clock was set back, such a cache could
   stay in use for more than seven days.
+- Lay out the bundled holiday data the way `dart format` does. No date, name or
+  description changes.
 
 ## [2.2.1] - 2026-12-21
 
