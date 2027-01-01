@@ -283,9 +283,11 @@ employer, so it is not recorded; the only statutory move is Canada Day to
 
 ## BR: Brazil
 
-Review: [reviews/br.json](reviews/br.json). 2024–2026 verified against the
-federal laws and the annual MGI ordinances, 2027 and 2028 provisional (no
-annual MGI ordinance verified for either year as of 2026-12-20). Only
+Review: [reviews/br.json](reviews/br.json). 2024–2027 verified against the
+federal laws and the annual MGI calendars. Only 2028 remains provisional.
+The [2027 calendar (Portaria MGI 10.334/2026)](https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027)
+confirms all ten dates without changes. The two Brasília-only dates,
+28 May and the 1 November observance instead of 28 October are excluded. Only
 *feriados nacionais* count. Days marked *ponto facultativo* are optional.
 
 | Change | Dates | Details and reason | Source |
