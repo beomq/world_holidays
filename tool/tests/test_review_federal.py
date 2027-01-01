@@ -349,13 +349,14 @@ def by_date(code: str) -> dict[dt.date, list[HolidayRecord]]:
 
 
 @pytest.mark.parametrize("code", COUNTRIES)
-def test_review_years_cover_window_with_future_marked_provisional(code: str) -> None:
+def test_review_years_cover_window_through_latest_calendar(code: str) -> None:
     review = load_review(code)
+    verified_through = {"US": 2028, "CA": 2026, "BR": 2027}
     assert review.country == code
     assert sorted(review.years) == [str(year) for year in YEARS]
     for key, year in review.years.items():
         assert all(source.url.startswith("https://") for source in year.sources)
-        if code != "US" and int(key) >= 2027:  # no first-party dated list yet
+        if int(key) > verified_through[code]:
             assert year.status is ReviewStatus.PROVISIONAL, key
         else:
             assert year.status is ReviewStatus.VERIFIED, key
@@ -428,6 +429,11 @@ def test_br_feriado_nacional_without_ponto_facultativo() -> None:
         assert not br_facultativo(year) & set(rows)
         assert easter(year) - dt.timedelta(days=2) in rows
         assert dt.date(year, 11, 20) in rows
+
+    # MGI 10.334/2026: bridge day and the moved civil servants' observance.
+    excluded = load_review("BR").years["2027"].excluded_dates
+    assert {dt.date(2027, 5, 28), dt.date(2027, 11, 1)} <= excluded
+    assert excluded.isdisjoint(rows)
 
 
 def test_production_check_has_no_federal_issue() -> None:

@@ -232,7 +232,7 @@
       ]
     },
     "2027": {
-      "status": "provisional",
+      "status": "verified",
       "sources": [
         {
           "url": "https://www.planalto.gov.br/ccivil_03/leis/l0662.htm",
@@ -250,9 +250,9 @@
           "scope": "Lei 14.759/2023: 20/11 Dia Nacional de Zumbi e da Consciência Negra"
         },
         {
-          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias",
-          "verifiedOn": "2026-12-20",
-          "scope": "2027: MGI portaria for 2027 not located on gov.br/in.gov.br as of 2026-12-20; law-fixed dates + Paixão de Cristo (Easter-2) are calculated, Paixão de Cristo national status rests on the future portaria"
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027",
+          "verifiedOn": "2027-01-01",
+          "scope": "MGI, 2026-12-29, Confira o calendário oficial de feriados nacionais e pontos facultativos em 2027 (Portaria MGI nº 10.334/2026): ten feriados nacionais including Paixão de Cristo on 26/3; ten optional days including two limited to Brasília. The 28/10 observance moves to 1/11."
         }
       ],
       "dates": [
@@ -269,32 +269,48 @@
       ],
       "excluded": [
         {
+          "date": "2027-01-04",
+          "reason": "Preparação para Posse Presidencial: ponto facultativo only for federal units on the Esplanada dos Ministérios in Brasília"
+        },
+        {
+          "date": "2027-01-05",
+          "reason": "Posse Presidencial: ponto facultativo only for federal units in Brasília"
+        },
+        {
           "date": "2027-02-08",
-          "reason": "Carnaval Monday: no federal law makes it a feriado nacional; designated ponto facultativo in every MGI portaria 2024-2026"
+          "reason": "Carnaval Monday: ponto facultativo"
         },
         {
           "date": "2027-02-09",
-          "reason": "Carnaval Tuesday: no federal law makes it a feriado nacional; ponto facultativo in MGI portarias 2024-2026"
+          "reason": "Carnaval Tuesday: ponto facultativo"
         },
         {
           "date": "2027-02-10",
-          "reason": "Quarta-Feira de Cinzas: half-day ponto facultativo, not feriado nacional"
+          "reason": "Quarta-feira de Cinzas: ponto facultativo until 14:00"
         },
         {
           "date": "2027-05-27",
           "reason": "Corpus Christi: ponto facultativo federally (municipal religious holiday under Lei 9.093/1995)"
         },
         {
+          "date": "2027-05-28",
+          "reason": "Day after Corpus Christi: ponto facultativo"
+        },
+        {
           "date": "2027-10-28",
-          "reason": "Dia do Servidor Público: ponto facultativo for federal servants only"
+          "reason": "Dia do Servidor Público federal: observance moved to 1/11, not a day off on 28/10"
+        },
+        {
+          "date": "2027-11-01",
+          "reason": "Dia do Servidor Público federal, observed instead of 28/10: ponto facultativo"
         },
         {
           "date": "2027-12-24",
-          "reason": "Véspera do Natal: afternoon ponto facultativo only"
+          "reason": "Véspera do Natal: ponto facultativo after 13:00"
         },
         {
           "date": "2027-12-31",
-          "reason": "Véspera do Ano Novo: afternoon ponto facultativo only"
+          "reason": "Véspera do Ano Novo: ponto facultativo after 13:00"
         }
       ]
     },
